@@ -1,12 +1,12 @@
 # DSH 插件安全监控日报 📊
 
-> DeepSeek Harness 插件生态每日静态安全扫描 — 自动化启发式，非人工审计，可能存在误报。
+> DSH 插件生态每日静态安全扫描 — 自动化启发式，非人工审计，可能存在误报。
 
 [English](./README.md)
 
-![Plugins](https://img.shields.io/badge/plugins-10607-brightgreen) ![Scanned](https://img.shields.io/badge/scanned-10358-blue) ![Critical](https://img.shields.io/badge/critical-7-red) ![High](https://img.shields.io/badge/high-0-orange) ![Medium](https://img.shields.io/badge/medium-784-yellow) ![Low](https://img.shields.io/badge/low-9567-green)
+![Plugins](https://img.shields.io/badge/plugins-10693-brightgreen) ![Scanned](https://img.shields.io/badge/scanned-10444-blue) ![Critical](https://img.shields.io/badge/critical-7-red) ![High](https://img.shields.io/badge/high-0-orange) ![Medium](https://img.shields.io/badge/medium-812-yellow) ![Low](https://img.shields.io/badge/low-9625-green)
 
-**扫描日期：2026-08-22** · 收录 10607 个插件 · 已扫描 10358（98%）
+**扫描日期：2026-08-23** · 收录 10693 个插件 · 已扫描 10444（98%）
 
 ## 最新全量扫描
 
@@ -14,8 +14,8 @@
 |---|---|
 | 🔴 Critical 严重 | 7 |
 | 🟠 High 高风险 | 0 |
-| 🟡 Medium 中风险 | 784 |
-| 🟢 Low 低风险 | 9567 |
+| 🟡 Medium 中风险 | 812 |
+| 🟢 Low 低风险 | 9625 |
 | ⏳ Pending 待扫描 | 249 |
 
 ## 🔴 严重风险 — 7 个
@@ -34,34 +34,34 @@
 
 _无_
 
-## 🟡 中风险 — 784 个
+## 🟡 中风险 — 812 个
 
-共 784 个插件存在中等级别发现（完整清单见 [reports/full/2026-08-22.md](./reports/full/2026-08-22.md)）。
+共 812 个插件存在中等级别发现（完整清单见 [reports/full/2026-08-23.md](./reports/full/2026-08-23.md)）。
 
-## 🟢 低风险 — 9567 个
+## 🟢 低风险 — 9625 个
 
-共 9567 个插件未发现明显风险（完整清单见 [reports/full/2026-08-22.md](./reports/full/2026-08-22.md)）。
+共 9625 个插件未发现明显风险（完整清单见 [reports/full/2026-08-23.md](./reports/full/2026-08-23.md)）。
 
 ## 今日变化（对比昨日）
 
 - 新增严重风险：5
-- 中风险：692
+- 中风险：698
 
 ## 最近 7 天趋势
 
 | 日期 | Critical | High | Medium | Low |
 |---|---|---|---|---|
-| 2026-08-22 | 7 | 0 | 784 | 9567 |
+| 2026-08-23 | 7 | 0 | 812 | 9625 |
 
 ## 报告档案
 
-- 📦 全量扫描（含按功能分类）：[reports/full/](./reports/full/) — 最新：[2026-08-22.md](./reports/full/2026-08-22.md)，分类：[by-category.md](./reports/full/by-category.md)
-- 📅 每日报告：[reports/daily/](./reports/daily/) — 最新：[2026-08-22.md](./reports/daily/2026-08-22.md)
+- 📦 全量扫描（含按功能分类）：[reports/full/](./reports/full/) — 最新：[2026-08-23.md](./reports/full/2026-08-23.md)，分类：[by-category.md](./reports/full/by-category.md)
+- 📅 每日报告：[reports/daily/](./reports/daily/) — 最新：[2026-08-23.md](./reports/daily/2026-08-23.md)
 - 🗓️ 每周报告：[reports/weekly/](./reports/weekly/) — 本周：[2026-W34.md](./reports/weekly/2026-W34.md)
 
 ## 关于 dsh.so
 
-**dsh.so** 是 DeepSeek Harness 插件注册中心，收录 10607 个插件，每一条都通过 GitHub API 验证真实存在，并从验证 / 安全 / 健康 / 信任四个维度评估。
+**dsh.so** 是 DSH 插件注册中心，收录 10693 个插件，每一条都通过 GitHub API 验证真实存在，并从验证 / 安全 / 健康 / 信任四个维度评估。
 
 👉 [浏览全部插件](https://www.dsh.so/artifacts/) · [安全审计](https://www.dsh.so/security/) · [扫描报告](https://www.dsh.so/security-report/) · [GitHub](https://github.com/ihuajiu/dsh.so)
 

@@ -1,12 +1,12 @@
 # DSH Plugin Security Scan Daily Report 📊
 
-> Daily static security scan of the DeepSeek Harness plugin ecosystem — automated heuristics, not a manual review.
+> Daily static security scan of the DSH plugin ecosystem — automated heuristics, not a manual review.
 
 [中文版 (Chinese)](./README.zh-CN.md)
 
-![Plugins](https://img.shields.io/badge/plugins-10607-brightgreen) ![Scanned](https://img.shields.io/badge/scanned-10358-blue) ![Critical](https://img.shields.io/badge/critical-7-red) ![High](https://img.shields.io/badge/high-0-orange) ![Medium](https://img.shields.io/badge/medium-784-yellow) ![Low](https://img.shields.io/badge/low-9567-green)
+![Plugins](https://img.shields.io/badge/plugins-10693-brightgreen) ![Scanned](https://img.shields.io/badge/scanned-10444-blue) ![Critical](https://img.shields.io/badge/critical-7-red) ![High](https://img.shields.io/badge/high-0-orange) ![Medium](https://img.shields.io/badge/medium-812-yellow) ![Low](https://img.shields.io/badge/low-9625-green)
 
-**Scan date: 2026-08-22** · 10607 plugins indexed · 10358 scanned (98%)
+**Scan date: 2026-08-23** · 10693 plugins indexed · 10444 scanned (98%)
 
 ## Latest Full Scan
 
@@ -14,8 +14,8 @@
 |---|---|
 | 🔴 Critical | 7 |
 | 🟠 High | 0 |
-| 🟡 Medium | 784 |
-| 🟢 Low | 9567 |
+| 🟡 Medium | 812 |
+| 🟢 Low | 9625 |
 | ⏳ Pending | 249 |
 
 ## 🔴 Critical Risk — 7 plugins
@@ -34,34 +34,34 @@
 
 _None_
 
-## 🟡 Medium Risk — 784 plugins
+## 🟡 Medium Risk — 812 plugins
 
-784 plugins with moderate findings. Full list: [reports/full/2026-08-22.md](./reports/full/2026-08-22.md)
+812 plugins with moderate findings. Full list: [reports/full/2026-08-23.md](./reports/full/2026-08-23.md)
 
-## 🟢 Low Risk — 9567 plugins
+## 🟢 Low Risk — 9625 plugins
 
-9567 plugins with no significant findings. Full list: [reports/full/2026-08-22.md](./reports/full/2026-08-22.md)
+9625 plugins with no significant findings. Full list: [reports/full/2026-08-23.md](./reports/full/2026-08-23.md)
 
 ## Today's Changes vs Yesterday
 
 - New critical-risk plugins: 5
-- Medium-risk plugins: 692
+- Medium-risk plugins: 698
 
 ## 7-Day Trend
 
 | Date | Critical | High | Medium | Low |
 |---|---|---|---|---|
-| 2026-08-22 | 7 | 0 | 784 | 9567 |
+| 2026-08-23 | 7 | 0 | 812 | 9625 |
 
 ## Report Archive
 
-- 📦 Full scan list (by category): [reports/full/](./reports/full/) — latest: [2026-08-22.md](./reports/full/2026-08-22.md), categories: [by-category.md](./reports/full/by-category.md)
-- 📅 Daily reports: [reports/daily/](./reports/daily/) — latest: [2026-08-22.md](./reports/daily/2026-08-22.md)
+- 📦 Full scan list (by category): [reports/full/](./reports/full/) — latest: [2026-08-23.md](./reports/full/2026-08-23.md), categories: [by-category.md](./reports/full/by-category.md)
+- 📅 Daily reports: [reports/daily/](./reports/daily/) — latest: [2026-08-23.md](./reports/daily/2026-08-23.md)
 - 🗓️ Weekly reports: [reports/weekly/](./reports/weekly/) — this week: [2026-W34.md](./reports/weekly/2026-W34.md)
 
 ## About dsh.so
 
-**dsh.so** is the DeepSeek Harness plugin registry — 10607 plugins, each verified against the GitHub API and scored across **Verification / Security / Health / Trust**.
+**dsh.so** is the DSH plugin registry — 10693 plugins, each verified against the GitHub API and scored across **Verification / Security / Health / Trust**.
 
 👉 [Browse all plugins](https://www.dsh.so/artifacts/) · [Security audit](https://www.dsh.so/security/) · [Scan report](https://www.dsh.so/security-report/) · [GitHub](https://github.com/ihuajiu/dsh.so)
 
