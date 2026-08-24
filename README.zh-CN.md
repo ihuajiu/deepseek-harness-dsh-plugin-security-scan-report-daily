@@ -4,29 +4,30 @@
 
 [English](./README.md)
 
-![Plugins](https://img.shields.io/badge/plugins-10693-brightgreen) ![Scanned](https://img.shields.io/badge/scanned-10444-blue) ![Critical](https://img.shields.io/badge/critical-7-red) ![High](https://img.shields.io/badge/high-0-orange) ![Medium](https://img.shields.io/badge/medium-812-yellow) ![Low](https://img.shields.io/badge/low-9625-green)
+![Plugins](https://img.shields.io/badge/plugins-11066-brightgreen) ![Scanned](https://img.shields.io/badge/scanned-10446-blue) ![Critical](https://img.shields.io/badge/critical-8-red) ![High](https://img.shields.io/badge/high-0-orange) ![Medium](https://img.shields.io/badge/medium-767-yellow) ![Low](https://img.shields.io/badge/low-9671-green)
 
-**扫描日期：2026-08-23** · 收录 10693 个插件 · 已扫描 10444（98%）
+**扫描日期：2026-08-24** · 收录 11066 个插件 · 已扫描 10446（94%）
 
 ## 最新全量扫描
 
 | 等级 | 数量 |
 |---|---|
-| 🔴 Critical 严重 | 7 |
+| 🔴 Critical 严重 | 8 |
 | 🟠 High 高风险 | 0 |
-| 🟡 Medium 中风险 | 812 |
-| 🟢 Low 低风险 | 9625 |
-| ⏳ Pending 待扫描 | 249 |
+| 🟡 Medium 中风险 | 767 |
+| 🟢 Low 低风险 | 9671 |
+| ⏳ Pending 待扫描 | 620 |
 
-## 🔴 严重风险 — 7 个
+## 🔴 严重风险 — 8 个
 
 | 插件 | 星级 | 命中 |
 |---|---|---|
+| [dsh-file-viewer](https://www.dsh.so/artifact/dsh-file-viewer/) | 3 | 4 warning · 5 info |
+| [dsh-plugin-security-review](https://www.dsh.so/artifact/dsh-plugin-security-review/) | 2 | 4 critical · 14 info |
 | [dsh-report-studio](https://www.dsh.so/artifact/dsh-report-studio/) | 1 | 5 info |
-| [dsh-file-viewer](https://www.dsh.so/artifact/dsh-file-viewer/) | 1 | 4 warning · 5 info |
+| [dsh-prompt-templates](https://www.dsh.so/artifact/dsh-prompt-templates/) | 1 | 1 critical · 3 info |
 | [DSH_VsCodeMode](https://www.dsh.so/artifact/dsh-vscodemode/) | 1 | 1 info |
 | [dsh-themes](https://www.dsh.so/artifact/dsh-themes-2/) | 1 | 3 warning · 4 info |
-| [dsh-injection-guard](https://www.dsh.so/artifact/dsh-injection-guard/) | 1 | 2 critical |
 | [dsh-lmstudio-router](https://www.dsh.so/artifact/dsh-lmstudio-router/) | 0 | 1 critical · 1 warning · 6 info |
 | [plugin-manager](https://www.dsh.so/artifact/plugin-manager/) | 0 | 3 warning · 1 info |
 
@@ -34,34 +35,34 @@
 
 _无_
 
-## 🟡 中风险 — 812 个
+## 🟡 中风险 — 767 个
 
-共 812 个插件存在中等级别发现（完整清单见 [reports/full/2026-08-23.md](./reports/full/2026-08-23.md)）。
+共 767 个插件存在中等级别发现（完整清单见 [reports/full/2026-08-24.md](./reports/full/2026-08-24.md)）。
 
-## 🟢 低风险 — 9625 个
+## 🟢 低风险 — 9671 个
 
-共 9625 个插件未发现明显风险（完整清单见 [reports/full/2026-08-23.md](./reports/full/2026-08-23.md)）。
+共 9671 个插件未发现明显风险（完整清单见 [reports/full/2026-08-24.md](./reports/full/2026-08-24.md)）。
 
 ## 今日变化（对比昨日）
 
-- 新增严重风险：5
-- 中风险：698
+- 新增严重风险：8
+- 中风险：767
 
 ## 最近 7 天趋势
 
 | 日期 | Critical | High | Medium | Low |
 |---|---|---|---|---|
-| 2026-08-23 | 7 | 0 | 812 | 9625 |
+| 2026-08-24 | 8 | 0 | 767 | 9671 |
 
 ## 报告档案
 
-- 📦 全量扫描（含按功能分类）：[reports/full/](./reports/full/) — 最新：[2026-08-23.md](./reports/full/2026-08-23.md)，分类：[by-category.md](./reports/full/by-category.md)
-- 📅 每日报告：[reports/daily/](./reports/daily/) — 最新：[2026-08-23.md](./reports/daily/2026-08-23.md)
-- 🗓️ 每周报告：[reports/weekly/](./reports/weekly/) — 本周：[2026-W34.md](./reports/weekly/2026-W34.md)
+- 📦 全量扫描（含按功能分类）：[reports/full/](./reports/full/) — 最新：[2026-08-24.md](./reports/full/2026-08-24.md)，分类：[by-category.md](./reports/full/by-category.md)
+- 📅 每日报告：[reports/daily/](./reports/daily/) — 最新：[2026-08-24.md](./reports/daily/2026-08-24.md)
+- 🗓️ 每周报告：[reports/weekly/](./reports/weekly/) — 本周：[2026-W35.md](./reports/weekly/2026-W35.md)
 
 ## 关于 dsh.so
 
-**dsh.so** 是 DSH 插件注册中心，收录 10693 个插件，每一条都通过 GitHub API 验证真实存在，并从验证 / 安全 / 健康 / 信任四个维度评估。
+**dsh.so** 是 DSH 插件注册中心，收录 11066 个插件，每一条都通过 GitHub API 验证真实存在，并从验证 / 安全 / 健康 / 信任四个维度评估。
 
 👉 [浏览全部插件](https://www.dsh.so/artifacts/) · [安全审计](https://www.dsh.so/security/) · [扫描报告](https://www.dsh.so/security-report/) · [GitHub](https://github.com/ihuajiu/dsh.so)
 
