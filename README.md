@@ -6,7 +6,7 @@
 
 ![Plugins](https://img.shields.io/badge/plugins-11066-brightgreen) ![Scanned](https://img.shields.io/badge/scanned-10446-blue) ![Critical](https://img.shields.io/badge/critical-8-red) ![High](https://img.shields.io/badge/high-0-orange) ![Medium](https://img.shields.io/badge/medium-767-yellow) ![Low](https://img.shields.io/badge/low-9671-green)
 
-**Scan date: 2026-08-25** · 11066 plugins indexed · 10446 scanned (94%)
+**Scan date: 2026-08-26** · 11066 plugins indexed · 10446 scanned (94%)
 
 ## Latest Full Scan
 
@@ -37,11 +37,11 @@ _None_
 
 ## 🟡 Medium Risk — 767 plugins
 
-767 plugins with moderate findings. Full list: [reports/full/2026-08-25.md](./reports/full/2026-08-25.md)
+767 plugins with moderate findings. Full list: [reports/full/2026-08-26.md](./reports/full/2026-08-26.md)
 
 ## 🟢 Low Risk — 9671 plugins
 
-9671 plugins with no significant findings. Full list: [reports/full/2026-08-25.md](./reports/full/2026-08-25.md)
+9671 plugins with no significant findings. Full list: [reports/full/2026-08-26.md](./reports/full/2026-08-26.md)
 
 ## Today's Changes vs Yesterday
 
@@ -52,12 +52,12 @@ _None_
 
 | Date | Critical | High | Medium | Low |
 |---|---|---|---|---|
-| 2026-08-25 | 8 | 0 | 767 | 9671 |
+| 2026-08-26 | 8 | 0 | 767 | 9671 |
 
 ## Report Archive
 
-- 📦 Full scan list (by category): [reports/full/](./reports/full/) — latest: [2026-08-25.md](./reports/full/2026-08-25.md), categories: [by-category.md](./reports/full/by-category.md)
-- 📅 Daily reports: [reports/daily/](./reports/daily/) — latest: [2026-08-25.md](./reports/daily/2026-08-25.md)
+- 📦 Full scan list (by category): [reports/full/](./reports/full/) — latest: [2026-08-26.md](./reports/full/2026-08-26.md), categories: [by-category.md](./reports/full/by-category.md)
+- 📅 Daily reports: [reports/daily/](./reports/daily/) — latest: [2026-08-26.md](./reports/daily/2026-08-26.md)
 - 🗓️ Weekly reports: [reports/weekly/](./reports/weekly/) — this week: [2026-W35.md](./reports/weekly/2026-W35.md)
 
 ## About dsh.so
