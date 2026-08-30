@@ -4,26 +4,25 @@
 
 [中文版 (Chinese)](./README.zh-CN.md)
 
-![Plugins](https://img.shields.io/badge/plugins-13004-brightgreen) ![Scanned](https://img.shields.io/badge/scanned-12609-blue) ![Critical](https://img.shields.io/badge/critical-11-red) ![High](https://img.shields.io/badge/high-0-orange) ![Medium](https://img.shields.io/badge/medium-937-yellow) ![Low](https://img.shields.io/badge/low-11661-green)
+![Plugins](https://img.shields.io/badge/plugins-13004-brightgreen) ![Scanned](https://img.shields.io/badge/scanned-12611-blue) ![Critical](https://img.shields.io/badge/critical-10-red) ![High](https://img.shields.io/badge/high-0-orange) ![Medium](https://img.shields.io/badge/medium-956-yellow) ![Low](https://img.shields.io/badge/low-11645-green)
 
-**Scan date: 2026-08-29** · 13004 plugins indexed · 12609 scanned (97%)
+**Scan date: 2026-08-30** · 13004 plugins indexed · 12611 scanned (97%)
 
 ## Latest Full Scan
 
 | Level | Count |
 |---|---|
-| 🔴 Critical | 11 |
+| 🔴 Critical | 10 |
 | 🟠 High | 0 |
-| 🟡 Medium | 937 |
-| 🟢 Low | 11661 |
-| ⏳ Pending | 395 |
+| 🟡 Medium | 956 |
+| 🟢 Low | 11645 |
+| ⏳ Pending | 393 |
 
-## 🔴 Critical Risk — 11 plugins
+## 🔴 Critical Risk — 10 plugins
 
 | Plugin | Stars | Hits |
 |---|---|---|
-| [DSH-FormatForge](https://www.dsh.so/artifact/dsh-formatforge/) | 4 | 1 warning · 4 info |
-| [dsh-prompt-templates](https://www.dsh.so/artifact/dsh-prompt-templates/) | 3 | 7 info |
+| [dsh-file-viewer](https://www.dsh.so/artifact/dsh-file-viewer/) | 3 | 4 warning · 3 info |
 | [DSH_VsCodeMode](https://www.dsh.so/artifact/dsh-vscodemode/) | 3 | 1 info |
 | [dsh-report-studio](https://www.dsh.so/artifact/dsh-report-studio/) | 2 | 4 info |
 | [dsh-plugin-security-review](https://www.dsh.so/artifact/dsh-plugin-security-review/) | 2 | 4 critical · 12 info |
@@ -38,29 +37,29 @@
 
 _None_
 
-## 🟡 Medium Risk — 937 plugins
+## 🟡 Medium Risk — 956 plugins
 
-937 plugins with moderate findings. Full list: [reports/full/2026-08-29.md](./reports/full/2026-08-29.md)
+956 plugins with moderate findings. Full list: [reports/full/2026-08-30.md](./reports/full/2026-08-30.md)
 
-## 🟢 Low Risk — 11661 plugins
+## 🟢 Low Risk — 11645 plugins
 
-11661 plugins with no significant findings. Full list: [reports/full/2026-08-29.md](./reports/full/2026-08-29.md)
+11645 plugins with no significant findings. Full list: [reports/full/2026-08-30.md](./reports/full/2026-08-30.md)
 
 ## Today's Changes vs Yesterday
 
-- New critical-risk plugins: 9
-- Medium-risk plugins: 880
+- New critical-risk plugins: 8
+- Medium-risk plugins: 899
 
 ## 7-Day Trend
 
 | Date | Critical | High | Medium | Low |
 |---|---|---|---|---|
-| 2026-08-29 | 11 | 0 | 937 | 11661 |
+| 2026-08-30 | 10 | 0 | 956 | 11645 |
 
 ## Report Archive
 
-- 📦 Full scan list (by category): [reports/full/](./reports/full/) — latest: [2026-08-29.md](./reports/full/2026-08-29.md), categories: [by-category.md](./reports/full/by-category.md)
-- 📅 Daily reports: [reports/daily/](./reports/daily/) — latest: [2026-08-29.md](./reports/daily/2026-08-29.md)
+- 📦 Full scan list (by category): [reports/full/](./reports/full/) — latest: [2026-08-30.md](./reports/full/2026-08-30.md), categories: [by-category.md](./reports/full/by-category.md)
+- 📅 Daily reports: [reports/daily/](./reports/daily/) — latest: [2026-08-30.md](./reports/daily/2026-08-30.md)
 - 🗓️ Weekly reports: [reports/weekly/](./reports/weekly/) — this week: [2026-W35.md](./reports/weekly/2026-W35.md)
 
 ## About dsh.so
