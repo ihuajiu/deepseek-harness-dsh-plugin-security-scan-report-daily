@@ -4,9 +4,9 @@
 
 [中文版 (Chinese)](./README.zh-CN.md)
 
-![Plugins](https://img.shields.io/badge/plugins-13004-brightgreen) ![Scanned](https://img.shields.io/badge/scanned-12611-blue) ![Critical](https://img.shields.io/badge/critical-10-red) ![High](https://img.shields.io/badge/high-0-orange) ![Medium](https://img.shields.io/badge/medium-956-yellow) ![Low](https://img.shields.io/badge/low-11645-green)
+![Plugins](https://img.shields.io/badge/plugins-13150-brightgreen) ![Scanned](https://img.shields.io/badge/scanned-12769-blue) ![Critical](https://img.shields.io/badge/critical-10-red) ![High](https://img.shields.io/badge/high-0-orange) ![Medium](https://img.shields.io/badge/medium-959-yellow) ![Low](https://img.shields.io/badge/low-11800-green)
 
-**Scan date: 2026-08-30** · 13004 plugins indexed · 12611 scanned (97%)
+**Scan date: 2026-08-30** · 13150 plugins indexed · 12769 scanned (97%)
 
 ## Latest Full Scan
 
@@ -14,9 +14,9 @@
 |---|---|
 | 🔴 Critical | 10 |
 | 🟠 High | 0 |
-| 🟡 Medium | 956 |
-| 🟢 Low | 11645 |
-| ⏳ Pending | 393 |
+| 🟡 Medium | 959 |
+| 🟢 Low | 11800 |
+| ⏳ Pending | 381 |
 
 ## 🔴 Critical Risk — 10 plugins
 
@@ -37,34 +37,34 @@
 
 _None_
 
-## 🟡 Medium Risk — 956 plugins
+## 🟡 Medium Risk — 959 plugins
 
-956 plugins with moderate findings. Full list: [reports/full/2026-08-30.md](./reports/full/2026-08-30.md)
+959 plugins with moderate findings. Full list: [reports/full/2026-08-30.md](./reports/full/2026-08-30.md)
 
-## 🟢 Low Risk — 11645 plugins
+## 🟢 Low Risk — 11800 plugins
 
-11645 plugins with no significant findings. Full list: [reports/full/2026-08-30.md](./reports/full/2026-08-30.md)
+11800 plugins with no significant findings. Full list: [reports/full/2026-08-30.md](./reports/full/2026-08-30.md)
 
 ## Today's Changes vs Yesterday
 
-- New critical-risk plugins: 8
-- Medium-risk plugins: 899
+- New critical-risk plugins: 9
+- Medium-risk plugins: 884
 
 ## 7-Day Trend
 
 | Date | Critical | High | Medium | Low |
 |---|---|---|---|---|
-| 2026-08-30 | 10 | 0 | 956 | 11645 |
+| 2026-08-30 | 10 | 0 | 959 | 11800 |
 
 ## Report Archive
 
 - 📦 Full scan list (by category): [reports/full/](./reports/full/) — latest: [2026-08-30.md](./reports/full/2026-08-30.md), categories: [by-category.md](./reports/full/by-category.md)
 - 📅 Daily reports: [reports/daily/](./reports/daily/) — latest: [2026-08-30.md](./reports/daily/2026-08-30.md)
-- 🗓️ Weekly reports: [reports/weekly/](./reports/weekly/) — this week: [2026-W35.md](./reports/weekly/2026-W35.md)
+- 🗓️ Weekly reports: [reports/weekly/](./reports/weekly/) — this week: [2026-W36.md](./reports/weekly/2026-W36.md)
 
 ## About dsh.so
 
-**dsh.so** is the DSH plugin registry — 13004 plugins, each verified against the GitHub API and scored across **Verification / Security / Health / Trust**.
+**dsh.so** is the DSH plugin registry — 13150 plugins, each verified against the GitHub API and scored across **Verification / Security / Health / Trust**.
 
 👉 [Browse all plugins](https://www.dsh.so/artifacts/) · [Security audit](https://www.dsh.so/security/) · [Scan report](https://www.dsh.so/security-report/) · [GitHub](https://github.com/ihuajiu/dsh.so)
 
