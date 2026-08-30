@@ -4,9 +4,9 @@
 
 [中文版 (Chinese)](./README.zh-CN.md)
 
-![Plugins](https://img.shields.io/badge/plugins-13150-brightgreen) ![Scanned](https://img.shields.io/badge/scanned-12769-blue) ![Critical](https://img.shields.io/badge/critical-10-red) ![High](https://img.shields.io/badge/high-0-orange) ![Medium](https://img.shields.io/badge/medium-959-yellow) ![Low](https://img.shields.io/badge/low-11800-green)
+![Plugins](https://img.shields.io/badge/plugins-13169-brightgreen) ![Scanned](https://img.shields.io/badge/scanned-12767-blue) ![Critical](https://img.shields.io/badge/critical-10-red) ![High](https://img.shields.io/badge/high-0-orange) ![Medium](https://img.shields.io/badge/medium-957-yellow) ![Low](https://img.shields.io/badge/low-11800-green)
 
-**Scan date: 2026-08-30** · 13150 plugins indexed · 12769 scanned (97%)
+**Scan date: 2026-08-30** · 13169 plugins indexed · 12767 scanned (97%)
 
 ## Latest Full Scan
 
@@ -14,9 +14,9 @@
 |---|---|
 | 🔴 Critical | 10 |
 | 🟠 High | 0 |
-| 🟡 Medium | 959 |
+| 🟡 Medium | 957 |
 | 🟢 Low | 11800 |
-| ⏳ Pending | 381 |
+| ⏳ Pending | 402 |
 
 ## 🔴 Critical Risk — 10 plugins
 
@@ -37,9 +37,9 @@
 
 _None_
 
-## 🟡 Medium Risk — 959 plugins
+## 🟡 Medium Risk — 957 plugins
 
-959 plugins with moderate findings. Full list: [reports/full/2026-08-30.md](./reports/full/2026-08-30.md)
+957 plugins with moderate findings. Full list: [reports/full/2026-08-30.md](./reports/full/2026-08-30.md)
 
 ## 🟢 Low Risk — 11800 plugins
 
@@ -48,13 +48,13 @@ _None_
 ## Today's Changes vs Yesterday
 
 - New critical-risk plugins: 9
-- Medium-risk plugins: 884
+- Medium-risk plugins: 871
 
 ## 7-Day Trend
 
 | Date | Critical | High | Medium | Low |
 |---|---|---|---|---|
-| 2026-08-30 | 10 | 0 | 959 | 11800 |
+| 2026-08-30 | 10 | 0 | 957 | 11800 |
 
 ## Report Archive
 
@@ -64,7 +64,7 @@ _None_
 
 ## About dsh.so
 
-**dsh.so** is the DSH plugin registry — 13150 plugins, each verified against the GitHub API and scored across **Verification / Security / Health / Trust**.
+**dsh.so** is the DSH plugin registry — 13169 plugins, each verified against the GitHub API and scored across **Verification / Security / Health / Trust**.
 
 👉 [Browse all plugins](https://www.dsh.so/artifacts/) · [Security audit](https://www.dsh.so/security/) · [Scan report](https://www.dsh.so/security-report/) · [GitHub](https://github.com/ihuajiu/dsh.so)
 
