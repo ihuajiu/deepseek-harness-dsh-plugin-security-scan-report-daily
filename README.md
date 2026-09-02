@@ -4,21 +4,21 @@
 
 [中文版 (Chinese)](./README.zh-CN.md)
 
-![Plugins](https://img.shields.io/badge/plugins-13160-brightgreen) ![Scanned](https://img.shields.io/badge/scanned-12611-blue) ![Critical](https://img.shields.io/badge/critical-11-red) ![High](https://img.shields.io/badge/high-0-orange) ![Medium](https://img.shields.io/badge/medium-993-yellow) ![Low](https://img.shields.io/badge/low-11607-green)
+![Plugins](https://img.shields.io/badge/plugins-13304-brightgreen) ![Scanned](https://img.shields.io/badge/scanned-12955-blue) ![Critical](https://img.shields.io/badge/critical-12-red) ![High](https://img.shields.io/badge/high-0-orange) ![Medium](https://img.shields.io/badge/medium-1025-yellow) ![Low](https://img.shields.io/badge/low-11918-green)
 
-**Scan date: 2026-09-01** · 13160 plugins indexed · 12611 scanned (96%)
+**Scan date: 2026-09-02** · 13304 plugins indexed · 12955 scanned (97%)
 
 ## Latest Full Scan
 
 | Level | Count |
 |---|---|
-| 🔴 Critical | 11 |
+| 🔴 Critical | 12 |
 | 🟠 High | 0 |
-| 🟡 Medium | 993 |
-| 🟢 Low | 11607 |
-| ⏳ Pending | 549 |
+| 🟡 Medium | 1025 |
+| 🟢 Low | 11918 |
+| ⏳ Pending | 349 |
 
-## 🔴 Critical Risk — 11 plugins
+## 🔴 Critical Risk — 12 plugins
 
 | Plugin | Stars | Hits |
 |---|---|---|
@@ -28,6 +28,7 @@
 | [dsh-report-studio](https://www.dsh.so/artifact/dsh-report-studio/) | 2 | 5 info |
 | [dsh-plugin-security-review](https://www.dsh.so/artifact/dsh-plugin-security-review/) | 2 | 4 critical · 12 info |
 | [dsh-themes](https://www.dsh.so/artifact/dsh-themes-2/) | 2 | 3 warning · 4 info |
+| [dsh-vscode-workbench](https://www.dsh.so/artifact/dsh-vscode-workbench/) | 2 | 1 info |
 | [plugin-manager](https://www.dsh.so/artifact/plugin-manager/) | 1 | 3 warning · 1 info |
 | [dsh-qrcode-hassle-free](https://www.dsh.so/artifact/dsh-qrcode-hassle-free/) | 1 | 1 critical · 1 warning · 8 info |
 | [dsh-lmstudio-router](https://www.dsh.so/artifact/dsh-lmstudio-router/) | 0 | 1 critical · 1 warning · 6 info |
@@ -38,34 +39,34 @@
 
 _None_
 
-## 🟡 Medium Risk — 993 plugins
+## 🟡 Medium Risk — 1025 plugins
 
-993 plugins with moderate findings. Full list: [reports/full/2026-09-01.md](./reports/full/2026-09-01.md)
+1025 plugins with moderate findings. Full list: [reports/full/2026-09-02.md](./reports/full/2026-09-02.md)
 
-## 🟢 Low Risk — 11607 plugins
+## 🟢 Low Risk — 11918 plugins
 
-11607 plugins with no significant findings. Full list: [reports/full/2026-09-01.md](./reports/full/2026-09-01.md)
+11918 plugins with no significant findings. Full list: [reports/full/2026-09-02.md](./reports/full/2026-09-02.md)
 
 ## Today's Changes vs Yesterday
 
-- New critical-risk plugins: 9
-- Medium-risk plugins: 909
+- New critical-risk plugins: 11
+- Medium-risk plugins: 913
 
 ## 7-Day Trend
 
 | Date | Critical | High | Medium | Low |
 |---|---|---|---|---|
-| 2026-09-01 | 11 | 0 | 993 | 11607 |
+| 2026-09-02 | 12 | 0 | 1025 | 11918 |
 
 ## Report Archive
 
-- 📦 Full scan list (by category): [reports/full/](./reports/full/) — latest: [2026-09-01.md](./reports/full/2026-09-01.md), categories: [by-category.md](./reports/full/by-category.md)
-- 📅 Daily reports: [reports/daily/](./reports/daily/) — latest: [2026-09-01.md](./reports/daily/2026-09-01.md)
+- 📦 Full scan list (by category): [reports/full/](./reports/full/) — latest: [2026-09-02.md](./reports/full/2026-09-02.md), categories: [by-category.md](./reports/full/by-category.md)
+- 📅 Daily reports: [reports/daily/](./reports/daily/) — latest: [2026-09-02.md](./reports/daily/2026-09-02.md)
 - 🗓️ Weekly reports: [reports/weekly/](./reports/weekly/) — this week: [2026-W36.md](./reports/weekly/2026-W36.md)
 
 ## About dsh.so
 
-**dsh.so** is the DSH plugin registry — 13160 plugins, each verified against the GitHub API and scored across **Verification / Security / Health / Trust**.
+**dsh.so** is the DSH plugin registry — 13304 plugins, each verified against the GitHub API and scored across **Verification / Security / Health / Trust**.
 
 👉 [Browse all plugins](https://www.dsh.so/artifacts/) · [Security audit](https://www.dsh.so/security/) · [Scan report](https://www.dsh.so/security-report/) · [GitHub](https://github.com/ihuajiu/dsh.so)
 
