@@ -4,9 +4,9 @@
 
 [中文版 (Chinese)](./README.zh-CN.md)
 
-![Plugins](https://img.shields.io/badge/plugins-16327-brightgreen) ![Scanned](https://img.shields.io/badge/scanned-15766-blue) ![Critical](https://img.shields.io/badge/critical-8-red) ![High](https://img.shields.io/badge/high-0-orange) ![Medium](https://img.shields.io/badge/medium-163-yellow) ![Low](https://img.shields.io/badge/low-15595-green)
+![Plugins](https://img.shields.io/badge/plugins-16362-brightgreen) ![Scanned](https://img.shields.io/badge/scanned-15766-blue) ![Critical](https://img.shields.io/badge/critical-8-red) ![High](https://img.shields.io/badge/high-0-orange) ![Medium](https://img.shields.io/badge/medium-163-yellow) ![Low](https://img.shields.io/badge/low-15595-green)
 
-**Scan date: 2026-09-20** · 16327 plugins indexed · 15766 scanned (97%)
+**Scan date: 2026-09-20** · 16362 plugins indexed · 15766 scanned (96%)
 
 ## Latest Full Scan
 
@@ -16,7 +16,7 @@
 | 🟠 High | 0 |
 | 🟡 Medium | 163 |
 | 🟢 Low | 15595 |
-| ⏳ Pending | 561 |
+| ⏳ Pending | 596 |
 
 ## 🔴 Critical Risk — 8 plugins
 
@@ -58,11 +58,11 @@ _None_
 
 - 📦 Full scan list (by category): [reports/full/](./reports/full/) — latest: [2026-09-20.md](./reports/full/2026-09-20.md), categories: [by-category.md](./reports/full/by-category.md)
 - 📅 Daily reports: [reports/daily/](./reports/daily/) — latest: [2026-09-20.md](./reports/daily/2026-09-20.md)
-- 🗓️ Weekly reports: [reports/weekly/](./reports/weekly/) — this week: [2026-W38.md](./reports/weekly/2026-W38.md)
+- 🗓️ Weekly reports: [reports/weekly/](./reports/weekly/) — this week: [2026-W39.md](./reports/weekly/2026-W39.md)
 
 ## About dsh.so
 
-**dsh.so** is the DSH plugin registry — 16327 plugins, each verified against the GitHub API and scored across **Verification / Security / Health / Trust**.
+**dsh.so** is the DSH plugin registry — 16362 plugins, each verified against the GitHub API and scored across **Verification / Security / Health / Trust**.
 
 👉 [Browse all plugins](https://www.dsh.so/artifacts/) · [Security audit](https://www.dsh.so/security/) · [Scan report](https://www.dsh.so/security-report/) · [GitHub](https://github.com/ihuajiu/dsh.so)
 
