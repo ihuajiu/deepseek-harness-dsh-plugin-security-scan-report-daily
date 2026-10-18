@@ -4,9 +4,9 @@
 
 [中文版 (Chinese)](./README.zh-CN.md)
 
-![Plugins](https://img.shields.io/badge/plugins-21904-brightgreen) ![Scanned](https://img.shields.io/badge/scanned-20668-blue) ![Critical](https://img.shields.io/badge/critical-8-red) ![High](https://img.shields.io/badge/high-0-orange) ![Medium](https://img.shields.io/badge/medium-198-yellow) ![Low](https://img.shields.io/badge/low-20462-green)
+![Plugins](https://img.shields.io/badge/plugins-21954-brightgreen) ![Scanned](https://img.shields.io/badge/scanned-20719-blue) ![Critical](https://img.shields.io/badge/critical-8-red) ![High](https://img.shields.io/badge/high-0-orange) ![Medium](https://img.shields.io/badge/medium-191-yellow) ![Low](https://img.shields.io/badge/low-20520-green)
 
-**Scan date: 2026-10-18** · 21904 plugins indexed · 20668 scanned (94%)
+**Scan date: 2026-10-18** · 21954 plugins indexed · 20719 scanned (94%)
 
 ## Latest Full Scan
 
@@ -14,9 +14,9 @@
 |---|---|
 | 🔴 Critical | 8 |
 | 🟠 High | 0 |
-| 🟡 Medium | 198 |
-| 🟢 Low | 20462 |
-| ⏳ Pending | 1236 |
+| 🟡 Medium | 191 |
+| 🟢 Low | 20520 |
+| ⏳ Pending | 1235 |
 
 ## 🔴 Critical Risk — 8 plugins
 
@@ -35,13 +35,13 @@
 
 _None_
 
-## 🟡 Medium Risk — 198 plugins
+## 🟡 Medium Risk — 191 plugins
 
-198 plugins with moderate findings. Full list: [reports/full/2026-10-18.md](./reports/full/2026-10-18.md)
+191 plugins with moderate findings. Full list: [reports/full/2026-10-18.md](./reports/full/2026-10-18.md)
 
-## 🟢 Low Risk — 20462 plugins
+## 🟢 Low Risk — 20520 plugins
 
-20462 plugins with no significant findings. Full list: [reports/full/2026-10-18.md](./reports/full/2026-10-18.md)
+20520 plugins with no significant findings. Full list: [reports/full/2026-10-18.md](./reports/full/2026-10-18.md)
 
 ## Today's Changes vs Yesterday
 
@@ -52,7 +52,7 @@ _None_
 
 | Date | Critical | High | Medium | Low |
 |---|---|---|---|---|
-| 2026-10-18 | 8 | 0 | 198 | 20462 |
+| 2026-10-18 | 8 | 0 | 191 | 20520 |
 
 ## Report Archive
 
@@ -62,7 +62,7 @@ _None_
 
 ## About dsh.so
 
-**dsh.so** is the DSH plugin registry — 21904 plugins, each verified against the GitHub API and scored across **Verification / Security / Health / Trust**.
+**dsh.so** is the DSH plugin registry — 21954 plugins, each verified against the GitHub API and scored across **Verification / Security / Health / Trust**.
 
 👉 [Browse all plugins](https://www.dsh.so/artifacts/) · [Security audit](https://www.dsh.so/security/) · [Scan report](https://www.dsh.so/security-report/) · [GitHub](https://github.com/ihuajiu/dsh.so)
 

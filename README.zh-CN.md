@@ -4,9 +4,9 @@
 
 [English](./README.md)
 
-![Plugins](https://img.shields.io/badge/plugins-21904-brightgreen) ![Scanned](https://img.shields.io/badge/scanned-20668-blue) ![Critical](https://img.shields.io/badge/critical-8-red) ![High](https://img.shields.io/badge/high-0-orange) ![Medium](https://img.shields.io/badge/medium-198-yellow) ![Low](https://img.shields.io/badge/low-20462-green)
+![Plugins](https://img.shields.io/badge/plugins-21954-brightgreen) ![Scanned](https://img.shields.io/badge/scanned-20719-blue) ![Critical](https://img.shields.io/badge/critical-8-red) ![High](https://img.shields.io/badge/high-0-orange) ![Medium](https://img.shields.io/badge/medium-191-yellow) ![Low](https://img.shields.io/badge/low-20520-green)
 
-**扫描日期：2026-10-18** · 收录 21904 个插件 · 已扫描 20668（94%）
+**扫描日期：2026-10-18** · 收录 21954 个插件 · 已扫描 20719（94%）
 
 ## 最新全量扫描
 
@@ -14,9 +14,9 @@
 |---|---|
 | 🔴 Critical 严重 | 8 |
 | 🟠 High 高风险 | 0 |
-| 🟡 Medium 中风险 | 198 |
-| 🟢 Low 低风险 | 20462 |
-| ⏳ Pending 待扫描 | 1236 |
+| 🟡 Medium 中风险 | 191 |
+| 🟢 Low 低风险 | 20520 |
+| ⏳ Pending 待扫描 | 1235 |
 
 ## 🔴 严重风险 — 8 个
 
@@ -35,13 +35,13 @@
 
 _无_
 
-## 🟡 中风险 — 198 个
+## 🟡 中风险 — 191 个
 
-共 198 个插件存在中等级别发现（完整清单见 [reports/full/2026-10-18.md](./reports/full/2026-10-18.md)）。
+共 191 个插件存在中等级别发现（完整清单见 [reports/full/2026-10-18.md](./reports/full/2026-10-18.md)）。
 
-## 🟢 低风险 — 20462 个
+## 🟢 低风险 — 20520 个
 
-共 20462 个插件未发现明显风险（完整清单见 [reports/full/2026-10-18.md](./reports/full/2026-10-18.md)）。
+共 20520 个插件未发现明显风险（完整清单见 [reports/full/2026-10-18.md](./reports/full/2026-10-18.md)）。
 
 ## 今日变化（对比昨日）
 
@@ -52,7 +52,7 @@ _无_
 
 | 日期 | Critical | High | Medium | Low |
 |---|---|---|---|---|
-| 2026-10-18 | 8 | 0 | 198 | 20462 |
+| 2026-10-18 | 8 | 0 | 191 | 20520 |
 
 ## 报告档案
 
@@ -62,7 +62,7 @@ _无_
 
 ## 关于 dsh.so
 
-**dsh.so** 是 DSH 插件注册中心，收录 21904 个插件，每一条都通过 GitHub API 验证真实存在，并从验证 / 安全 / 健康 / 信任四个维度评估。
+**dsh.so** 是 DSH 插件注册中心，收录 21954 个插件，每一条都通过 GitHub API 验证真实存在，并从验证 / 安全 / 健康 / 信任四个维度评估。
 
 👉 [浏览全部插件](https://www.dsh.so/artifacts/) · [安全审计](https://www.dsh.so/security/) · [扫描报告](https://www.dsh.so/security-report/) · [GitHub](https://github.com/ihuajiu/dsh.so)
 
