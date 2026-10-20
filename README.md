@@ -4,9 +4,9 @@
 
 [中文版 (Chinese)](./README.zh-CN.md)
 
-![Plugins](https://img.shields.io/badge/plugins-22977-brightgreen) ![Scanned](https://img.shields.io/badge/scanned-21981-blue) ![Critical](https://img.shields.io/badge/critical-266-red) ![High](https://img.shields.io/badge/high-0-orange) ![Medium](https://img.shields.io/badge/medium-193-yellow) ![Low](https://img.shields.io/badge/low-21522-green)
+![Plugins](https://img.shields.io/badge/plugins-23382-brightgreen) ![Scanned](https://img.shields.io/badge/scanned-22003-blue) ![Critical](https://img.shields.io/badge/critical-266-red) ![High](https://img.shields.io/badge/high-0-orange) ![Medium](https://img.shields.io/badge/medium-192-yellow) ![Low](https://img.shields.io/badge/low-21545-green)
 
-**Scan date: 2026-10-19** · 22977 plugins indexed · 21981 scanned (96%)
+**Scan date: 2026-10-20** · 23382 plugins indexed · 22003 scanned (94%)
 
 ## Latest Full Scan
 
@@ -14,40 +14,40 @@
 |---|---|
 | 🔴 Critical | 266 |
 | 🟠 High | 0 |
-| 🟡 Medium | 193 |
-| 🟢 Low | 21522 |
-| ⏳ Pending | 996 |
+| 🟡 Medium | 192 |
+| 🟢 Low | 21545 |
+| ⏳ Pending | 1379 |
 
 ## 🔴 Critical Risk — 266 plugins
 
 | Plugin | Stars | Hits |
 |---|---|---|
-| [dsh-tavern](https://www.dsh.so/artifact/dsh-tavern-2/) | 1102 | clean |
-| [dsh-worktable](https://www.dsh.so/artifact/dsh-worktable/) | 766 | 9 warning · 10 info |
-| [claude-paper](https://www.dsh.so/artifact/claude-paper/) | 348 | 5 warning · 2 info |
-| [dsh-skill-mcp-panel](https://www.dsh.so/artifact/dsh-skill-mcp-panel/) | 211 | 2 critical · 1 warning · 7 info |
+| [dsh-tavern](https://www.dsh.so/artifact/dsh-tavern-2/) | 1135 | clean |
+| [dsh-worktable](https://www.dsh.so/artifact/dsh-worktable/) | 770 | 9 warning · 10 info |
+| [claude-paper](https://www.dsh.so/artifact/claude-paper/) | 349 | 5 warning · 2 info |
+| [dsh-skill-mcp-panel](https://www.dsh.so/artifact/dsh-skill-mcp-panel/) | 216 | 2 critical · 1 warning · 7 info |
 | [MakoCode](https://www.dsh.so/artifact/makocode/) | 158 | 22 warning · 25 info |
-| [dsh-raw-html-v2](https://www.dsh.so/artifact/dsh-raw-html-v2/) | 76 | 1 critical · 4 warning · 5 info |
-| [deepseek-harness-fnos](https://www.dsh.so/artifact/deepseek-harness-fnos/) | 64 | 1 critical · 9 warning · 10 info |
+| [dsh-raw-html-v2](https://www.dsh.so/artifact/dsh-raw-html-v2/) | 77 | 1 critical · 4 warning · 5 info |
+| [deepseek-harness-fnos](https://www.dsh.so/artifact/deepseek-harness-fnos/) | 66 | 1 critical · 9 warning · 13 info |
 | [dsh-balance-plugin](https://www.dsh.so/artifact/dsh-balance-plugin-6/) | 62 | 1 critical · 2 warning · 5 info |
+| [dsh-remote](https://www.dsh.so/artifact/dsh-remote-7/) | 57 | 8 warning · 20 info |
 | [dsh-pentester](https://www.dsh.so/artifact/dsh-pentester/) | 57 | 5 critical · 3 info |
-| [dsh-remote](https://www.dsh.so/artifact/dsh-remote-7/) | 56 | 8 warning · 20 info |
 | [dsh-tavern](https://www.dsh.so/artifact/dsh-tavern-3/) | 36 | 1 critical · 3 warning · 1 info |
-| [dsh-free-models-hub](https://www.dsh.so/artifact/dsh-free-models-hub/) | 26 | 5 warning · 14 info |
+| [dsh-free-models-hub](https://www.dsh.so/artifact/dsh-free-models-hub/) | 27 | 5 warning · 14 info |
 | [DeepSeekHarnessRemoteGateway](https://www.dsh.so/artifact/deepseekharnessremotegateway/) | 24 | 5 warning · 15 info |
 | [dsh-LorebookMD](https://www.dsh.so/artifact/dsh-lorebookmd/) | 23 | 6 warning · 2 info |
-| [dsh-agnes-studio](https://www.dsh.so/artifact/dsh-agnes-studio/) | 20 | 3 critical · 1 warning · 6 info |
+| [dsh-agnes-studio](https://www.dsh.so/artifact/dsh-agnes-studio/) | 21 | 3 critical · 1 warning · 6 info |
 | [dsh-sentinel](https://www.dsh.so/artifact/dsh-sentinel/) | 18 | 2 critical · 2 warning · 20 info |
 | [deepseek-harness-android-app](https://www.dsh.so/artifact/deepseek-harness-android-app/) | 18 | 7 warning · 4 info |
+| [dsh-web-remote](https://www.dsh.so/artifact/dsh-web-remote/) | 17 | 8 warning · 25 info |
 | [dsh-memory-eternal](https://www.dsh.so/artifact/dsh-memory-eternal/) | 17 | 3 critical · 11 warning · 20 info |
-| [dsh-web-remote](https://www.dsh.so/artifact/dsh-web-remote/) | 16 | 5 warning · 17 info |
 | [dsh-freeroute](https://www.dsh.so/artifact/dsh-freeroute/) | 15 | 6 warning · 8 info |
 | [dsh-change-review](https://www.dsh.so/artifact/dsh-change-review/) | 13 | 3 critical · 6 info |
+| [dsh-logcat](https://www.dsh.so/artifact/dsh-logcat/) | 13 | 7 warning · 11 info |
 | [dsh-LAN](https://www.dsh.so/artifact/dsh-lan-2/) | 12 | 7 warning · 20 info |
+| [dsh-anchored-monitor](https://www.dsh.so/artifact/dsh-anchored-monitor/) | 12 | 4 warning · 10 info |
+| [@dpskk2/dsh-chatsync](https://www.dsh.so/artifact/dsh-chatsync/) | 12 | 1 critical · 12 warning · 8 info |
 | [dsh-science-workbench](https://www.dsh.so/artifact/dsh-science-workbench/) | 11 | 1 critical · 3 info |
-| [dsh-anchored-monitor](https://www.dsh.so/artifact/dsh-anchored-monitor/) | 11 | 4 warning · 10 info |
-| [dsh-logcat](https://www.dsh.so/artifact/dsh-logcat/) | 11 | 7 warning · 11 info |
-| [@dpskk2/dsh-chatsync](https://www.dsh.so/artifact/dsh-chatsync/) | 11 | 1 critical · 12 warning · 8 info |
 | [dsh-mc-agent](https://www.dsh.so/artifact/dsh-mc-agent/) | 10 | 10 warning · 11 info |
 | [dshscan](https://www.dsh.so/artifact/dshscan/) | 9 | 5 warning · 10 info |
 | [paperlab](https://www.dsh.so/artifact/paperlab/) | 8 | 1 critical · 5 warning · 5 info |
@@ -65,6 +65,7 @@
 | [dsh-toolbox-web](https://www.dsh.so/artifact/dsh-toolbox-web/) | 5 | 17 warning · 15 info |
 | [dsh-minecraft-theme](https://www.dsh.so/artifact/dsh-minecraft-theme/) | 5 | 3 critical · 2 info |
 | [dsh-plugin-offline-packager](https://www.dsh.so/artifact/dsh-plugin-offline-packager/) | 5 | 3 critical · 2 warning · 1 info |
+| [@muze63096/dsh-draw-plugin](https://www.dsh.so/artifact/dsh-draw-plugin/) | 5 | 10 warning · 23 info |
 | [@lyd123qw2008/pi-control-chrome](https://www.dsh.so/artifact/pi-control-chrome/) | 5 | 5 warning · 23 info |
 | [DSH-for-VSC](https://www.dsh.so/artifact/dsh-for-vsc/) | 4 | 1 critical · 4 warning · 2 info |
 | [Living-Dream-DSH](https://www.dsh.so/artifact/living-dream-dsh/) | 4 | 6 warning · 11 info |
@@ -74,7 +75,6 @@
 | [dsh-store](https://www.dsh.so/artifact/dsh-store/) | 4 | 7 warning · 9 info |
 | [dsh-lanchat](https://www.dsh.so/artifact/dsh-lanchat/) | 4 | 11 warning · 27 info |
 | [dsh-token-pulse](https://www.dsh.so/artifact/dsh-token-pulse/) | 4 | 1 critical · 5 info |
-| [@muze63096/dsh-draw-plugin](https://www.dsh.so/artifact/dsh-draw-plugin/) | 4 | 10 warning · 23 info |
 | [ds-web-ui](https://www.dsh.so/artifact/ds-web-ui/) | 3 | 6 warning · 15 info |
 | [DeepSeek-Harness-Desktop](https://www.dsh.so/artifact/deepseek-harness-desktop-7/) | 3 | 9 warning · 7 info |
 | [dsh-file-panel](https://www.dsh.so/artifact/dsh-file-panel/) | 3 | 6 warning · 13 info |
@@ -90,6 +90,7 @@
 | [dsh-session-progress](https://www.dsh.so/artifact/dsh-session-progress/) | 3 | 8 warning · 14 info |
 | [dsh-cad-viewer](https://www.dsh.so/artifact/dsh-cad-viewer/) | 3 | 1 critical · 1 warning · 3 info |
 | [@Mzy123l/dsh-remote-access-cidr](https://www.dsh.so/artifact/dsh-remote-access-cidr/) | 3 | 5 warning · 10 info |
+| [@mzzsfy/dsh-plugin](https://www.dsh.so/artifact/dsh-plugin-30/) | 3 | 1 critical · 4 warning |
 | [pi-mm-vision](https://www.dsh.so/artifact/pi-mm-vision/) | 2 | 9 warning · 7 info |
 | [dsh-plugin-manager](https://www.dsh.so/artifact/dsh-plugin-manager/) | 2 | 9 warning · 6 info |
 | [dsh-plugin-market](https://www.dsh.so/artifact/dsh-plugin-market-5/) | 2 | 1 critical · 3 warning · 16 info |
@@ -110,10 +111,10 @@
 | [dsh-remote-file-system](https://www.dsh.so/artifact/dsh-remote-file-system/) | 2 | 2 critical · 2 warning |
 | [dsh-sidebar-plus](https://www.dsh.so/artifact/dsh-sidebar-plus/) | 2 | 2 critical · 3 warning · 11 info |
 | [@SFLAQiu/dsh-waker](https://www.dsh.so/artifact/dsh-waker/) | 2 | 12 warning · 32 info |
-| [@18477514055/dsh-ledger-memory](https://www.dsh.so/artifact/dsh-ledger-memory/) | 2 | 14 warning · 3 info |
+| [@18477514055/dsh-ledger-memory](https://www.dsh.so/artifact/dsh-ledger-memory/) | 2 | 15 warning · 4 info |
 | [@NINKCH/dsh-artcraft](https://www.dsh.so/artifact/dsh-artcraft/) | 2 | 6 warning · 9 info |
 | [@Shuffle-1992/zcode-dispatch](https://www.dsh.so/artifact/zcode-dispatch/) | 2 | 2 critical · 1 warning · 9 info |
-| [@mzzsfy/dsh-plugin](https://www.dsh.so/artifact/dsh-plugin-30/) | 2 | 1 critical · 4 warning |
+| [@571242/dsh-armor-switch](https://www.dsh.so/artifact/dsh-armor-switch/) | 2 | 5 warning · 12 info |
 | [@Ln1m/dsh-tool-suite](https://www.dsh.so/artifact/dsh-tool-suite/) | 2 | 1 critical · 5 info |
 | [@lll-77777777/dsh-bili-scroll](https://www.dsh.so/artifact/dsh-bili-scroll-2/) | 2 | 4 warning · 16 info |
 | [@Shuffle-1992/dsh-dispatch](https://www.dsh.so/artifact/dsh-dispatch-2/) | 2 | 1 critical · 9 info |
@@ -121,7 +122,7 @@
 | [dsh-review-loop](https://www.dsh.so/artifact/dsh-review-loop/) | 1 | 1 critical · 2 warning · 6 info |
 | [dsh-plugin-verify](https://www.dsh.so/artifact/dsh-plugin-verify/) | 1 | 7 warning · 13 info |
 | [dsh-hotswap](https://www.dsh.so/artifact/dsh-hotswap/) | 1 | 3 critical · 3 info |
-| [DSH-Design-Studio](https://www.dsh.so/artifact/dsh-design-studio/) | 1 | 13 warning · 1 info |
+| [DSH-Design-Studio](https://www.dsh.so/artifact/dsh-design-studio/) | 1 | 1 info |
 | [dsh-tailscale-console](https://www.dsh.so/artifact/dsh-tailscale-console/) | 1 | 1 critical · 6 warning · 7 info |
 | [dhs-theme-plugin](https://www.dsh.so/artifact/dhs-theme-plugin/) | 1 | 1 critical · 3 info |
 | [dsh-auth-gate](https://www.dsh.so/artifact/dsh-auth-gate/) | 1 | 5 warning · 8 info |
@@ -180,10 +181,10 @@
 | [@Dingpenghui-good/dsh-obsidian-sync](https://www.dsh.so/artifact/dsh-obsidian-sync-2/) | 1 | 6 critical |
 | [@weibaohui/dsh-git-server](https://www.dsh.so/artifact/dsh-git-server/) | 1 | 1 critical · 10 warning · 21 info |
 | [@ns-zzj/dsh-android-scrcpy](https://www.dsh.so/artifact/dsh-android-scrcpy/) | 1 | 6 warning · 15 info |
-| [@571242/dsh-armor-switch](https://www.dsh.so/artifact/dsh-armor-switch/) | 1 | 5 warning · 12 info |
 | [@erzhe-lume/dsh-tool-mathfig](https://www.dsh.so/artifact/dsh-tool-mathfig/) | 1 | 1 critical · 1 warning |
 | [@Qingzhu093/dsh-latex-studio](https://www.dsh.so/artifact/dsh-latex-studio/) | 1 | 5 warning · 12 info |
 | [@Shushushu-whn/dsh-brand-text](https://www.dsh.so/artifact/dsh-brand-text/) | 1 | 5 warning · 10 info |
+| [@HAN102300/dsh-opencode-free](https://www.dsh.so/artifact/dsh-opencode-free-3/) | 1 | 1 critical · 1 warning · 4 info |
 | [@renger185/dsh-phone-remote](https://www.dsh.so/artifact/dsh-phone-remote-2/) | 1 | 10 warning · 15 info |
 | [dsh-fff](https://www.dsh.so/artifact/dsh-fff/) | 0 | 1 critical |
 | [deepseek-harness-plugins](https://www.dsh.so/artifact/deepseek-harness-plugins/) | 0 | 1 critical |
@@ -227,7 +228,7 @@
 | [dsh-inline-images](https://www.dsh.so/artifact/dsh-inline-images-2/) | 0 | 6 warning · 6 info |
 | [dsh-community-plugins](https://www.dsh.so/artifact/dsh-community-plugins-2/) | 0 | 2 critical · 2 warning · 13 info |
 | [dsh-process-board](https://www.dsh.so/artifact/dsh-process-board/) | 0 | 5 warning · 10 info |
-| [dsh-suhuang-scroll](https://www.dsh.so/artifact/dsh-suhuang-scroll/) | 0 | 6 warning · 15 info |
+| [dsh-suhuang-scroll](https://www.dsh.so/artifact/dsh-suhuang-scroll/) | 0 | 6 warning · 17 info |
 | [dsh-bg-plugin](https://www.dsh.so/artifact/dsh-bg-plugin/) | 0 | 11 warning · 14 info |
 | [dsh-sandbox-permissions-not-strictly-wider-justification-empty-fix](https://www.dsh.so/artifact/dsh-sandbox-permissions-not-strictly-wider-justification-empty-fix/) | 0 | 3 critical · 1 warning · 6 info |
 | [dsh-applauncher](https://www.dsh.so/artifact/dsh-applauncher/) | 0 | 4 warning · 4 info |
@@ -274,7 +275,7 @@
 | [@MoyaMryia/dsh-steal-code](https://www.dsh.so/artifact/dsh-steal-code/) | 0 | 23 warning · 20 info |
 | [@nmhwsygxb/dsh-tools](https://www.dsh.so/artifact/dsh-tools-5/) | 0 | 7 warning · 30 info |
 | [@x102201/dsh-helper-plugin-workspace-browser](https://www.dsh.so/artifact/dsh-helper-plugin-workspace-browser/) | 0 | 6 warning · 9 info |
-| [@ChenJun25/dsh-console-plugin](https://www.dsh.so/artifact/dsh-console-plugin/) | 0 | 11 warning · 17 info |
+| [@ChenJun25/dsh-console-plugin](https://www.dsh.so/artifact/dsh-console-plugin/) | 0 | 12 warning · 14 info |
 | [@MacilyDots/dsh-olivia-bridge](https://www.dsh.so/artifact/dsh-olivia-bridge/) | 0 | 8 warning · 18 info |
 | [@temotee2103/dsh-remote-gui](https://www.dsh.so/artifact/dsh-remote-gui/) | 0 | 8 warning · 20 info |
 | [@wasteoneslife/dsh-skill-creator](https://www.dsh.so/artifact/dsh-skill-creator-5/) | 0 | 8 warning · 7 info |
@@ -286,20 +287,19 @@
 | [@bigk5780/dsh](https://www.dsh.so/artifact/dsh-6/) | 0 | 1 critical · 3 warning · 18 info |
 | [@mindie-agent/mindie-agent-dsh](https://www.dsh.so/artifact/mindie-agent-dsh/) | 0 | 1 warning · 2 info |
 | [@songjongdevsecops/wa-agent](https://www.dsh.so/artifact/wa-agent/) | 0 | 6 warning · 14 info |
-| [@HAN102300/dsh-opencode-free](https://www.dsh.so/artifact/dsh-opencode-free-3/) | 0 | 1 critical · 1 warning · 4 info |
 | [@Lovepeace-art/dsh-android-phone](https://www.dsh.so/artifact/dsh-android-phone/) | 0 | 7 warning · 15 info |
 
 ## 🟠 High Risk — 0 plugins (Top 20)
 
 _None_
 
-## 🟡 Medium Risk — 193 plugins
+## 🟡 Medium Risk — 192 plugins
 
-193 plugins with moderate findings. Full list: [reports/full/2026-10-19.md](./reports/full/2026-10-19.md)
+192 plugins with moderate findings. Full list: [reports/full/2026-10-20.md](./reports/full/2026-10-20.md)
 
-## 🟢 Low Risk — 21522 plugins
+## 🟢 Low Risk — 21545 plugins
 
-21522 plugins with no significant findings. Full list: [reports/full/2026-10-19.md](./reports/full/2026-10-19.md)
+21545 plugins with no significant findings. Full list: [reports/full/2026-10-20.md](./reports/full/2026-10-20.md)
 
 ## Today's Changes vs Yesterday
 
@@ -310,17 +310,17 @@ _None_
 
 | Date | Critical | High | Medium | Low |
 |---|---|---|---|---|
-| 2026-10-19 | 266 | 0 | 193 | 21522 |
+| 2026-10-20 | 266 | 0 | 192 | 21545 |
 
 ## Report Archive
 
-- 📦 Full scan list (by category): [reports/full/](./reports/full/) — latest: [2026-10-19.md](./reports/full/2026-10-19.md), categories: [by-category.md](./reports/full/by-category.md)
-- 📅 Daily reports: [reports/daily/](./reports/daily/) — latest: [2026-10-19.md](./reports/daily/2026-10-19.md)
+- 📦 Full scan list (by category): [reports/full/](./reports/full/) — latest: [2026-10-20.md](./reports/full/2026-10-20.md), categories: [by-category.md](./reports/full/by-category.md)
+- 📅 Daily reports: [reports/daily/](./reports/daily/) — latest: [2026-10-20.md](./reports/daily/2026-10-20.md)
 - 🗓️ Weekly reports: [reports/weekly/](./reports/weekly/) — this week: [2026-W43.md](./reports/weekly/2026-W43.md)
 
 ## About dsh.so
 
-**dsh.so** is the DSH plugin registry — 22977 plugins, each verified against the GitHub API and scored across **Verification / Security / Health / Trust**.
+**dsh.so** is the DSH plugin registry — 23382 plugins, each verified against the GitHub API and scored across **Verification / Security / Health / Trust**.
 
 👉 [Browse all plugins](https://www.dsh.so/artifacts/) · [Security audit](https://www.dsh.so/security/) · [Scan report](https://www.dsh.so/security-report/) · [GitHub](https://github.com/ihuajiu/dsh.so)
 
