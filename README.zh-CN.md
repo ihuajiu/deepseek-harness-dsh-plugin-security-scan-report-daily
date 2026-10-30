@@ -4,19 +4,19 @@
 
 [English](./README.md)
 
-![Plugins](https://img.shields.io/badge/plugins-26896-brightgreen) ![Scanned](https://img.shields.io/badge/scanned-25969-blue) ![Critical](https://img.shields.io/badge/critical-19-red) ![High](https://img.shields.io/badge/high-355-orange) ![Medium](https://img.shields.io/badge/medium-1196-yellow) ![Low](https://img.shields.io/badge/low-24399-green)
+![Plugins](https://img.shields.io/badge/plugins-27268-brightgreen) ![Scanned](https://img.shields.io/badge/scanned-26387-blue) ![Critical](https://img.shields.io/badge/critical-19-red) ![High](https://img.shields.io/badge/high-358-orange) ![Medium](https://img.shields.io/badge/medium-1196-yellow) ![Low](https://img.shields.io/badge/low-24814-green)
 
-**扫描日期：2026-10-29** · 收录 26896 个插件 · 已扫描 25969（97%）
+**扫描日期：2026-10-30** · 收录 27268 个插件 · 已扫描 26387（97%）
 
 ## 最新全量扫描
 
 | 等级 | 数量 |
 |---|---|
 | 🔴 Critical 严重 | 19 |
-| 🟠 High 高风险 | 355 |
+| 🟠 High 高风险 | 358 |
 | 🟡 Medium 中风险 | 1196 |
-| 🟢 Low 低风险 | 24399 |
-| ⏳ Pending 待扫描 | 927 |
+| 🟢 Low 低风险 | 24814 |
+| ⏳ Pending 待扫描 | 881 |
 
 ## 🔴 严重风险 — 19 个
 
@@ -42,61 +42,61 @@
 | [@Guuu16/dsh-remote](https://www.dsh.so/artifact/dsh-remote-13/) | 0 | 5 warning · 27 info |
 | [@AlannerFranklin/dsh-relay-isolation](https://www.dsh.so/artifact/dsh-relay-isolation/) | 0 | 2 warning · 4 info |
 
-## 🟠 高风险 — 355 个（Top 20）
+## 🟠 高风险 — 358 个（Top 20）
 
 | 插件 | 星级 | 命中 |
 |---|---|---|
-| [engram](https://www.dsh.so/artifact/engram/) | 1465 | 1 critical · 1 warning · 8 info |
-| [dsh-tavern](https://www.dsh.so/artifact/dsh-tavern-2/) | 1365 | clean |
-| [PiDeck](https://www.dsh.so/artifact/pideck/) | 1165 | clean |
-| [dsh-worktable](https://www.dsh.so/artifact/dsh-worktable/) | 812 | 4 warning · 9 info |
+| [engram](https://www.dsh.so/artifact/engram/) | 1466 | 1 critical · 1 warning · 8 info |
+| [dsh-tavern](https://www.dsh.so/artifact/dsh-tavern-2/) | 1385 | clean |
+| [PiDeck](https://www.dsh.so/artifact/pideck/) | 1169 | clean |
+| [dsh-worktable](https://www.dsh.so/artifact/dsh-worktable/) | 817 | 4 warning · 9 info |
 | [dsh-work](https://www.dsh.so/artifact/dsh-work/) | 485 | 2 info |
 | [deepseek-harness-desktop-app](https://www.dsh.so/artifact/deepseek-harness-desktop-app/) | 485 | 2 info |
-| [agentguard](https://www.dsh.so/artifact/agentguard/) | 482 | 2 critical · 1 info |
+| [agentguard](https://www.dsh.so/artifact/agentguard/) | 483 | 2 critical · 1 info |
 | [claude-paper](https://www.dsh.so/artifact/claude-paper/) | 353 | 5 warning · 2 info |
-| [dsh-computer-use-win](https://www.dsh.so/artifact/dsh-computer-use-win/) | 294 | 6 warning · 16 info |
+| [dsh-computer-use-win](https://www.dsh.so/artifact/dsh-computer-use-win/) | 326 | 6 warning · 16 info |
 | [CreatPPT](https://www.dsh.so/artifact/creatppt/) | 171 | 1 warning · 7 info |
 | [MakoCode](https://www.dsh.so/artifact/makocode/) | 158 | 22 warning · 25 info |
 | [bibigpt-skill](https://www.dsh.so/artifact/bibigpt-skill/) | 133 | 1 warning |
-| [dsh-raw-html-v2](https://www.dsh.so/artifact/dsh-raw-html-v2/) | 88 | 1 critical · 4 warning · 5 info |
-| [dsh-pentester](https://www.dsh.so/artifact/dsh-pentester/) | 82 | 5 critical · 3 info |
-| [deepseek-harness-fnos](https://www.dsh.so/artifact/deepseek-harness-fnos/) | 79 | 1 critical · 9 warning · 13 info |
+| [dsh-raw-html-v2](https://www.dsh.so/artifact/dsh-raw-html-v2/) | 91 | 1 critical · 4 warning · 5 info |
+| [dsh-pentester](https://www.dsh.so/artifact/dsh-pentester/) | 84 | 5 critical · 3 info |
+| [deepseek-harness-fnos](https://www.dsh.so/artifact/deepseek-harness-fnos/) | 82 | 1 critical · 9 warning · 13 info |
 | [dsh-balance-plugin](https://www.dsh.so/artifact/dsh-balance-plugin/) | 62 | 1 critical · 2 warning · 5 info |
 | [dsh-balance-plugin](https://www.dsh.so/artifact/dsh-balance-plugin-6/) | 62 | 1 critical · 2 warning · 5 info |
 | [dsh-gov-portal](https://www.dsh.so/artifact/dsh-gov-portal/) | 54 | 4 warning · 18 info |
+| [dsh-remote](https://www.dsh.so/artifact/dsh-remote-7/) | 48 | 8 warning · 20 info |
 | [dsh-science](https://www.dsh.so/artifact/dsh-science/) | 45 | 2 critical · 3 warning · 8 info |
-| [dsh-remote](https://www.dsh.so/artifact/dsh-remote-7/) | 45 | 8 warning · 20 info |
 
 ## 🟡 中风险 — 1196 个
 
-共 1196 个插件存在中等级别发现（完整清单见 [reports/full/2026-10-29.md](./reports/full/2026-10-29.md)）。
+共 1196 个插件存在中等级别发现（完整清单见 [reports/full/2026-10-30.md](./reports/full/2026-10-30.md)）。
 
-## 🟢 低风险 — 24399 个
+## 🟢 低风险 — 24814 个
 
-共 24399 个插件未发现明显风险（完整清单见 [reports/full/2026-10-29.md](./reports/full/2026-10-29.md)）。
+共 24814 个插件未发现明显风险（完整清单见 [reports/full/2026-10-30.md](./reports/full/2026-10-30.md)）。
 
 ## 今日变化（对比昨日）
 
 - 严重风险：18
-- 高风险：288
+- 高风险：291
 - 中风险：1097
-- 口径：生效档（有动态审计结论时以动态结论为准，可升可降；无结论沿用静态扫描档）—— 动态结论生效 2098 条（上调 1301 / 下调 143）
+- 口径：生效档（有动态审计结论时以动态结论为准，可升可降；无结论沿用静态扫描档）—— 动态结论生效 2097 条（上调 1301 / 下调 142）
 
 ## 最近 7 天趋势
 
 | 日期 | Critical | High | Medium | Low |
 |---|---|---|---|---|
-| 2026-10-29 | 19 | 355 | 1196 | 24399 |
+| 2026-10-30 | 19 | 358 | 1196 | 24814 |
 
 ## 报告档案
 
-- 📦 全量扫描（含按功能分类）：[reports/full/](./reports/full/) — 最新：[2026-10-29.md](./reports/full/2026-10-29.md)，分类：[by-category.md](./reports/full/by-category.md)
-- 📅 每日报告：[reports/daily/](./reports/daily/) — 最新：[2026-10-29.md](./reports/daily/2026-10-29.md)
+- 📦 全量扫描（含按功能分类）：[reports/full/](./reports/full/) — 最新：[2026-10-30.md](./reports/full/2026-10-30.md)，分类：[by-category.md](./reports/full/by-category.md)
+- 📅 每日报告：[reports/daily/](./reports/daily/) — 最新：[2026-10-30.md](./reports/daily/2026-10-30.md)
 - 🗓️ 每周报告：[reports/weekly/](./reports/weekly/) — 本周：[2026-W44.md](./reports/weekly/2026-W44.md)
 
 ## 关于 dsh.so
 
-**dsh.so** 是 DSH 插件注册中心，收录 26896 个插件，每一条都通过 GitHub API 验证真实存在，并从验证 / 安全 / 健康 / 信任四个维度评估。
+**dsh.so** 是 DSH 插件注册中心，收录 27268 个插件，每一条都通过 GitHub API 验证真实存在，并从验证 / 安全 / 健康 / 信任四个维度评估。
 
 👉 [浏览全部插件](https://www.dsh.so/artifacts/) · [安全审计](https://www.dsh.so/security/) · [扫描报告](https://www.dsh.so/security-report/) · [GitHub](https://github.com/ihuajiu/dsh.so)
 
