@@ -1,8 +1,8 @@
-# 全量扫描清单（按功能分类）— 2026-11-02
+# 全量扫描清单（按功能分类）— 2026-11-03
 
-> dsh.so 插件生态静态安全扫描 · 收录 28578 · 已扫描 27611
+> dsh.so 插件生态静态安全扫描 · 收录 28590 · 已扫描 27709
 
-## developer — 7224 个
+## developer — 7227 个
 
 | 插件 | 星级 | 风险 | 命中 |
 |---|---|---|---|
@@ -129,7 +129,7 @@
 | [@mindie-agent/mindie-agent-dsh](https://www.dsh.so/artifact/mindie-agent-dsh/) | 0 | 🟠 High | 1 warning · 3 info |
 | [@dingchenhui0618-arch/dsh-ship-receipt](https://www.dsh.so/artifact/dsh-ship-receipt/) | 0 | 🟠 High | 2 critical · 4 info |
 | [@qftuftfutg/apk-devkit](https://www.dsh.so/artifact/apk-devkit/) | 0 | 🟠 High | 6 critical · 1 info |
-| [@fengzhiyushui/dsh-plugins-update](https://www.dsh.so/artifact/dsh-plugins-update/) | 0 | 🟠 High | 4 info |
+| [@fengzhiyushui/dsh-plugins-update](https://www.dsh.so/artifact/dsh-plugins-update/) | 0 | 🟠 High | 7 info |
 | [@LLL-lyh0/dsh-github-manager](https://www.dsh.so/artifact/dsh-github-manager-2/) | 0 | 🟠 High | 5 warning · 15 info |
 | [OpenBitFun](https://www.dsh.so/artifact/openbitfun/) | 3446 | 🟡 Medium | 9 warning |
 | [argo](https://www.dsh.so/artifact/argo/) | 221 | 🟡 Medium | clean |
@@ -541,7 +541,7 @@
 | [anolisa](https://www.dsh.so/artifact/anolisa/) | 650 | 🟢 Low | clean |
 | [@agentic-os-org/ANOLISA](https://www.dsh.so/artifact/anolisa-2/) | 650 | 🟢 Low | clean |
 | [sandbase-harness](https://www.dsh.so/artifact/sandbase-harness/) | 639 | 🟢 Low | 1 info |
-| [dsh-cost-meter](https://www.dsh.so/artifact/dsh-cost-meter/) | 596 | 🟢 Low | 3 info |
+| [dsh-cost-meter](https://www.dsh.so/artifact/dsh-cost-meter/) | 596 | 🟢 Low | 2 info |
 | [dsh-at-file](https://www.dsh.so/artifact/dsh-at-file/) | 559 | 🟢 Low | clean |
 | [dsh-at-file](https://www.dsh.so/artifact/dsh-at-file-3/) | 558 | 🟢 Low | clean |
 | [Invoice-Downloader](https://www.dsh.so/artifact/invoice-downloader/) | 532 | 🟢 Low | 1 warning · 1 info |
@@ -748,7 +748,7 @@
 | [@Imzl-zl/dsh-toolbox-ui](https://www.dsh.so/artifact/dsh-toolbox-ui/) | 41 | 🟢 Low | 5 info |
 | [mnemosyne](https://www.dsh.so/artifact/mnemosyne/) | 40 | 🟢 Low | clean |
 | [dsh-minimal-turbo](https://www.dsh.so/artifact/dsh-minimal-turbo/) | 39 | 🟢 Low | clean |
-| [minecraft-dev](https://www.dsh.so/artifact/minecraft-dev/) | 39 | 🟢 Low | 3 info |
+| [minecraft-dev](https://www.dsh.so/artifact/minecraft-dev/) | 39 | 🟢 Low | 1 info |
 | [@songoao25/dsh-chatgpt-sub](https://www.dsh.so/artifact/dsh-chatgpt-sub/) | 39 | 🟢 Low | 12 info |
 | [@MnemosyneOS/mnemosyne](https://www.dsh.so/artifact/mnemosyne-2/) | 39 | 🟢 Low | clean |
 | [dsh-usage-plugin](https://www.dsh.so/artifact/dsh-usage-plugin-2/) | 38 | 🟢 Low | 10 info |
@@ -771,7 +771,7 @@
 | [dsh-plugin-marketplace](https://www.dsh.so/artifact/dsh-plugin-marketplace-3/) | 33 | 🟢 Low | 3 warning · 11 info |
 | [dsh-qa](https://www.dsh.so/artifact/dsh-qa/) | 33 | 🟢 Low | 1 warning · 5 info |
 | [DeepSeek-Balance-Whale-Widget-Bowl](https://www.dsh.so/artifact/deepseek-balance-whale-widget-bowl/) | 33 | 🟢 Low | 2 info |
-| [@BillCx330/dsh-plugin-notify-sounds](https://www.dsh.so/artifact/dsh-plugin-notify-sounds/) | 33 | 🟢 Low | 1 warning · 10 info |
+| [@BillCx330/dsh-plugin-notify-sounds](https://www.dsh.so/artifact/dsh-plugin-notify-sounds/) | 33 | 🟢 Low | 2 warning · 10 info |
 | [dsh-usage-stats](https://www.dsh.so/artifact/dsh-usage-stats-3/) | 32 | 🟢 Low | 3 info |
 | [dsh-memory](https://www.dsh.so/artifact/dsh-memory-28/) | 32 | 🟢 Low | 2 info |
 | [@SuperWheel/dsh-cliworker-now](https://www.dsh.so/artifact/dsh-cliworker-now/) | 32 | 🟢 Low | clean |
@@ -869,7 +869,7 @@
 | [dsh-plugin-oauth-subs](https://www.dsh.so/artifact/dsh-plugin-oauth-subs/) | 21 | 🟢 Low | 1 warning |
 | [dsh-mcp-manager-plus](https://www.dsh.so/artifact/dsh-mcp-manager-plus/) | 21 | 🟢 Low | 1 warning · 7 info |
 | [@InariNGT-Ofiicial/dsh-plugin-updates](https://www.dsh.so/artifact/dsh-plugin-updates/) | 21 | 🟢 Low | 1 warning · 6 info |
-| [dsh-hdc-bridge](https://www.dsh.so/artifact/dsh-hdc-bridge/) | 20 | 🟢 Low | 4 info |
+| [dsh-hdc-bridge](https://www.dsh.so/artifact/dsh-hdc-bridge/) | 20 | 🟢 Low | 5 info |
 | [dsh-vsc-integration](https://www.dsh.so/artifact/dsh-vsc-integration/) | 20 | 🟢 Low | 1 warning · 3 info |
 | [dsh-plugin-product-subagents](https://www.dsh.so/artifact/dsh-plugin-product-subagents/) | 20 | 🟢 Low | 3 warning · 1 info |
 | [dsh-import-agents](https://www.dsh.so/artifact/dsh-import-agents/) | 20 | 🟢 Low | 9 info |
@@ -997,6 +997,7 @@
 | [dsh-plugins](https://www.dsh.so/artifact/dsh-plugins-97/) | 13 | 🟢 Low | clean |
 | [dsh-x-opencode-session](https://www.dsh.so/artifact/dsh-x-opencode-session/) | 13 | 🟢 Low | clean |
 | [dsh-workspace-mover](https://www.dsh.so/artifact/dsh-workspace-mover/) | 13 | 🟢 Low | 1 warning · 3 info |
+| [@yh4922/dsh-workspace](https://www.dsh.so/artifact/dsh-workspace-6/) | 13 | 🟢 Low | clean |
 | [@HaoyanZhang123/dsh-plugin-control-your-development](https://www.dsh.so/artifact/dsh-plugin-control-your-development/) | 13 | 🟢 Low | 5 info |
 | [@JerryLiu369/agent-web-search](https://www.dsh.so/artifact/agent-web-search/) | 13 | 🟢 Low | clean |
 | [@Innocent-children/TaskBelay](https://www.dsh.so/artifact/taskbelay/) | 13 | 🟢 Low | 1 warning · 1 info |
@@ -1076,7 +1077,7 @@
 | [dsh-rust-sdk](https://www.dsh.so/artifact/dsh-rust-sdk/) | 10 | 🟢 Low | clean |
 | [dsh-bridges](https://www.dsh.so/artifact/dsh-bridges/) | 10 | 🟢 Low | clean |
 | [dsh-commandcode-provider](https://www.dsh.so/artifact/dsh-commandcode-provider-2/) | 10 | 🟢 Low | clean |
-| [dsh-vscode-review](https://www.dsh.so/artifact/dsh-vscode-review/) | 10 | 🟢 Low | 6 warning · 10 info |
+| [dsh-vscode-review](https://www.dsh.so/artifact/dsh-vscode-review/) | 10 | 🟢 Low | 4 warning · 8 info |
 | [dsh-plugin-market](https://www.dsh.so/artifact/dsh-plugin-market-15/) | 10 | 🟢 Low | 3 warning · 5 info |
 | [dsh-file](https://www.dsh.so/artifact/dsh-file/) | 10 | 🟢 Low | 4 info |
 | [dsh-budget](https://www.dsh.so/artifact/dsh-budget/) | 10 | 🟢 Low | clean |
@@ -1111,7 +1112,7 @@
 | [dsh-deepseek-usage](https://www.dsh.so/artifact/dsh-deepseek-usage-3/) | 9 | 🟢 Low | 1 info |
 | [github-explore](https://www.dsh.so/artifact/github-explore/) | 9 | 🟢 Low | clean |
 | [dsh-nix](https://www.dsh.so/artifact/dsh-nix/) | 9 | 🟢 Low | 1 info |
-| [deepseek-harness-for-ide](https://www.dsh.so/artifact/deepseek-harness-for-ide/) | 9 | 🟢 Low | 4 info |
+| [deepseek-harness-for-ide](https://www.dsh.so/artifact/deepseek-harness-for-ide/) | 9 | 🟢 Low | 7 info |
 | [dsh-skills-market](https://www.dsh.so/artifact/dsh-skills-market/) | 9 | 🟢 Low | 6 info |
 | [dsh-plugin-template](https://www.dsh.so/artifact/dsh-plugin-template-5/) | 9 | 🟢 Low | clean |
 | [dsh-codex-migrate](https://www.dsh.so/artifact/dsh-codex-migrate/) | 9 | 🟢 Low | clean |
@@ -1127,7 +1128,7 @@
 | [agent-useful-skills](https://www.dsh.so/artifact/agent-useful-skills/) | 9 | 🟢 Low | 1 warning · 3 info |
 | [dsh-resume](https://www.dsh.so/artifact/dsh-resume-3/) | 9 | 🟢 Low | 1 warning |
 | [dsh-graphify-plugin](https://www.dsh.so/artifact/dsh-graphify-plugin/) | 9 | 🟢 Low | 3 info |
-| [dsh-soul](https://www.dsh.so/artifact/dsh-soul-2/) | 9 | 🟢 Low | 2 warning · 10 info |
+| [dsh-soul](https://www.dsh.so/artifact/dsh-soul-2/) | 9 | 🟢 Low | 1 warning · 5 info |
 | [dsh-server-deck](https://www.dsh.so/artifact/dsh-server-deck/) | 9 | 🟢 Low | 6 info |
 | [dsh-behavior-enhancer](https://www.dsh.so/artifact/dsh-behavior-enhancer/) | 9 | 🟢 Low | 3 info |
 | [@jackie-cqz/dsh-jev-plugin](https://www.dsh.so/artifact/dsh-jev-plugin/) | 9 | 🟢 Low | 4 info |
@@ -1171,7 +1172,7 @@
 | [dsh-gitbash](https://www.dsh.so/artifact/dsh-gitbash/) | 8 | 🟢 Low | 5 info |
 | [dsh-workspace-write-plus](https://www.dsh.so/artifact/dsh-workspace-write-plus/) | 8 | 🟢 Low | 2 info |
 | [dsh-workbuddy2api](https://www.dsh.so/artifact/dsh-workbuddy2api/) | 8 | 🟢 Low | 1 warning · 9 info |
-| [@DDDMUC/dsh-delete-turn](https://www.dsh.so/artifact/dsh-delete-turn/) | 8 | 🟢 Low | 7 info |
+| [@DDDMUC/dsh-delete-turn](https://www.dsh.so/artifact/dsh-delete-turn/) | 8 | 🟢 Low | 15 info |
 | [@DDDMUC/dsh-edit-turn](https://www.dsh.so/artifact/dsh-edit-turn/) | 8 | 🟢 Low | 1 warning · 3 info |
 | [@stushansusu/dsh-web-start-ui](https://www.dsh.so/artifact/dsh-web-start-ui/) | 8 | 🟢 Low | 1 info |
 | [@pavel-logachev/dsh-mobile](https://www.dsh.so/artifact/dsh-mobile-17/) | 8 | 🟢 Low | 7 info |
@@ -1278,7 +1279,7 @@
 | [dsh-ankh-guard](https://www.dsh.so/artifact/dsh-ankh-guard/) | 6 | 🟢 Low | 6 warning · 4 info |
 | [dsh-plugin-subhub](https://www.dsh.so/artifact/dsh-plugin-subhub/) | 6 | 🟢 Low | 1 warning · 22 info |
 | [Dsh-FileExplorer](https://www.dsh.so/artifact/dsh-fileexplorer/) | 6 | 🟢 Low | 3 warning |
-| [dsh-landscape](https://www.dsh.so/artifact/dsh-landscape/) | 6 | 🟢 Low | 3 info |
+| [dsh-landscape](https://www.dsh.so/artifact/dsh-landscape/) | 6 | 🟢 Low | 2 info |
 | [dsh-creator](https://www.dsh.so/artifact/dsh-creator/) | 6 | 🟢 Low | 1 info |
 | [dsh-companion](https://www.dsh.so/artifact/dsh-companion-3/) | 6 | 🟢 Low | clean |
 | [sprites-deepseek-plugin](https://www.dsh.so/artifact/sprites-deepseek-plugin/) | 6 | 🟢 Low | clean |
@@ -1338,7 +1339,7 @@
 | [dsh-odoo-sdd](https://www.dsh.so/artifact/dsh-odoo-sdd/) | 6 | 🟢 Low | clean |
 | [dsh-pocket-relay](https://www.dsh.so/artifact/dsh-pocket-relay/) | 6 | 🟢 Low | 2 warning · 11 info |
 | [whalegirl-deskpet](https://www.dsh.so/artifact/whalegirl-deskpet/) | 6 | 🟢 Low | 2 warning · 4 info |
-| [dsh-plugin-doctor](https://www.dsh.so/artifact/dsh-plugin-doctor-6/) | 6 | 🟢 Low | 1 warning · 10 info |
+| [dsh-plugin-doctor](https://www.dsh.so/artifact/dsh-plugin-doctor-6/) | 6 | 🟢 Low | 1 warning · 11 info |
 | [dsh-context-imports](https://www.dsh.so/artifact/dsh-context-imports/) | 6 | 🟢 Low | 2 info |
 | [@SAXEM1997/specpowers](https://www.dsh.so/artifact/specpowers/) | 6 | 🟢 Low | 3 info |
 | [@Plocr/dsh-commandcode-goat](https://www.dsh.so/artifact/dsh-commandcode-goat/) | 6 | 🟢 Low | 9 info |
@@ -1453,7 +1454,7 @@
 | [dsh-gitea](https://www.dsh.so/artifact/dsh-gitea/) | 5 | 🟢 Low | clean |
 | [dsh-context-lens](https://www.dsh.so/artifact/dsh-context-lens-3/) | 5 | 🟢 Low | clean |
 | [dsh-workspace-hygiene](https://www.dsh.so/artifact/dsh-workspace-hygiene/) | 5 | 🟢 Low | 1 warning · 6 info |
-| [dsh-ticktick](https://www.dsh.so/artifact/dsh-ticktick-2/) | 5 | 🟢 Low | clean |
+| [dsh-ticktick](https://www.dsh.so/artifact/dsh-ticktick-2/) | 5 | 🟢 Low | 1 warning · 8 info |
 | [dsh-model-info-fill](https://www.dsh.so/artifact/dsh-model-info-fill/) | 5 | 🟢 Low | 2 warning · 6 info |
 | [dsh-alpha](https://www.dsh.so/artifact/dsh-alpha/) | 5 | 🟢 Low | 4 warning · 20 info |
 | [rowel](https://www.dsh.so/artifact/rowel/) | 5 | 🟢 Low | 5 info |
@@ -1484,7 +1485,7 @@
 | [@hh719509125/dsh-preview-editor](https://www.dsh.so/artifact/dsh-preview-editor/) | 5 | 🟢 Low | 1 info |
 | [@zhaofeng130/dsh-rea](https://www.dsh.so/artifact/dsh-rea/) | 5 | 🟢 Low | 2 warning · 5 info |
 | [@hairyf/dsh-tool-activator](https://www.dsh.so/artifact/dsh-tool-activator/) | 5 | 🟢 Low | clean |
-| [@MoonlitDropOfBlood/dsh-deveco](https://www.dsh.so/artifact/dsh-deveco/) | 5 | 🟢 Low | 2 warning · 12 info |
+| [@MoonlitDropOfBlood/dsh-deveco](https://www.dsh.so/artifact/dsh-deveco/) | 5 | 🟢 Low | 4 warning · 28 info |
 | [@john-walks-slow/dsh-session-state](https://www.dsh.so/artifact/dsh-session-state-2/) | 5 | 🟢 Low | 3 warning · 8 info |
 | [@Fish-under-sea/dsh-fish](https://www.dsh.so/artifact/dsh-fish-2/) | 5 | 🟢 Low | clean |
 | [@TommyFang2077/dsh-linux-desktop](https://www.dsh.so/artifact/dsh-linux-desktop/) | 5 | 🟢 Low | 4 warning · 4 info |
@@ -1666,7 +1667,7 @@
 | [@MagicalYuYu/agent-operating-system](https://www.dsh.so/artifact/agent-operating-system/) | 4 | 🟢 Low | 1 warning |
 | [@Knight-Zjy/dsh-workspace-categories](https://www.dsh.so/artifact/dsh-workspace-categories/) | 4 | 🟢 Low | 3 info |
 | [@konnga/dsh-hud](https://www.dsh.so/artifact/dsh-hud-3/) | 4 | 🟢 Low | 2 warning · 2 info |
-| [@EasonMWS/dsh-plugin-health](https://www.dsh.so/artifact/dsh-plugin-health-2/) | 4 | 🟢 Low | 1 warning · 2 info |
+| [@EasonMWS/dsh-plugin-health](https://www.dsh.so/artifact/dsh-plugin-health-2/) | 4 | 🟢 Low | 1 info |
 | [@km5473/dsh-custom-theme](https://www.dsh.so/artifact/dsh-custom-theme/) | 4 | 🟢 Low | 1 warning · 3 info |
 | [@louifinn/dsh-tower](https://www.dsh.so/artifact/dsh-tower/) | 4 | 🟢 Low | 1 warning |
 | [@km5473/dsh-customizable-theme](https://www.dsh.so/artifact/dsh-customizable-theme/) | 4 | 🟢 Low | 1 warning · 3 info |
@@ -2002,11 +2003,11 @@
 | [@OrderG-X/dsh-mobile](https://www.dsh.so/artifact/dsh-mobile-19/) | 3 | 🟢 Low | 13 warning · 13 info |
 | [@xiciyang/inference-diagnose](https://www.dsh.so/artifact/inference-diagnose/) | 3 | 🟢 Low | clean |
 | [@AsterLuo/dsh-buddy-guard](https://www.dsh.so/artifact/dsh-buddy-guard/) | 3 | 🟢 Low | 3 info |
-| [@hxlog/dsh-mcp-tools](https://www.dsh.so/artifact/dsh-mcp-tools/) | 3 | 🟢 Low | 3 warning · 7 info |
+| [@hxlog/dsh-mcp-tools](https://www.dsh.so/artifact/dsh-mcp-tools/) | 3 | 🟢 Low | 3 warning · 6 info |
 | [@alccs/dsh-visual-intelligence-engine](https://www.dsh.so/artifact/dsh-visual-intelligence-engine/) | 3 | 🟢 Low | 6 info |
 | [@qrxf/dsh-workspace-graph](https://www.dsh.so/artifact/dsh-workspace-graph/) | 3 | 🟢 Low | clean |
 | [@arrow1031-dev/dsh-qq-bot](https://www.dsh.so/artifact/dsh-qq-bot-7/) | 3 | 🟢 Low | clean |
-| [@LiangshouX/dsh-ide-workbench](https://www.dsh.so/artifact/dsh-ide-workbench/) | 3 | 🟢 Low | 3 warning · 3 info |
+| [@LiangshouX/dsh-ide-workbench](https://www.dsh.so/artifact/dsh-ide-workbench/) | 3 | 🟢 Low | clean |
 | [@AaronKal-ECU/offline-ai-agent](https://www.dsh.so/artifact/offline-ai-agent/) | 3 | 🟢 Low | 1 warning · 3 info |
 | [@a740411040/dsh-assist](https://www.dsh.so/artifact/dsh-assist/) | 3 | 🟢 Low | 3 info |
 | [dsh-plugin-codex-bridge](https://www.dsh.so/artifact/dsh-plugin-codex-bridge/) | 2 | 🟢 Low | clean |
@@ -2193,7 +2194,6 @@
 | [dsh-skill-creator](https://www.dsh.so/artifact/dsh-skill-creator-2/) | 2 | 🟢 Low | clean |
 | [dsh-llm-local-token](https://www.dsh.so/artifact/dsh-llm-local-token/) | 2 | 🟢 Low | 1 critical · 5 info |
 | [dsh-service-console](https://www.dsh.so/artifact/dsh-service-console/) | 2 | 🟢 Low | clean |
-| [dsh-qingagent](https://www.dsh.so/artifact/dsh-qingagent/) | 2 | 🟢 Low | clean |
 | [dsh-a2a](https://www.dsh.so/artifact/dsh-a2a-2/) | 2 | 🟢 Low | clean |
 | [deepseek-peak-blocker](https://www.dsh.so/artifact/deepseek-peak-blocker/) | 2 | 🟢 Low | 4 info |
 | [dsh-profile-multica](https://www.dsh.so/artifact/dsh-profile-multica/) | 2 | 🟢 Low | clean |
@@ -2346,7 +2346,7 @@
 | [dsh-plugin-copilot](https://www.dsh.so/artifact/dsh-plugin-copilot/) | 2 | 🟢 Low | 3 info |
 | [ponytail](https://www.dsh.so/artifact/ponytail/) | 2 | 🟢 Low | 10 info |
 | [dsh-trace](https://www.dsh.so/artifact/dsh-trace-2/) | 2 | 🟢 Low | clean |
-| [bright-drift](https://www.dsh.so/artifact/bright-drift/) | 2 | 🟢 Low | 2 warning · 1 info |
+| [bright-drift](https://www.dsh.so/artifact/bright-drift/) | 2 | 🟢 Low | 1 warning · 1 info |
 | [dsh-anyrouter](https://www.dsh.so/artifact/dsh-anyrouter/) | 2 | 🟢 Low | 1 warning · 5 info |
 | [dsh-plugin-zerone](https://www.dsh.so/artifact/dsh-plugin-zerone/) | 2 | 🟢 Low | clean |
 | [dsh-mcp-workspace-scope](https://www.dsh.so/artifact/dsh-mcp-workspace-scope/) | 2 | 🟢 Low | 2 info |
@@ -2378,10 +2378,11 @@
 | [dsh-vsc](https://www.dsh.so/artifact/dsh-vsc-2/) | 2 | 🟢 Low | 1 warning · 5 info |
 | [dsh-session-management](https://www.dsh.so/artifact/dsh-session-management-2/) | 2 | 🟢 Low | clean |
 | [dsh-flyout-sidebar](https://www.dsh.so/artifact/dsh-flyout-sidebar/) | 2 | 🟢 Low | clean |
-| [dsh-plugin-kit](https://www.dsh.so/artifact/dsh-plugin-kit-4/) | 2 | 🟢 Low | clean |
+| [dsh-plugin-kit](https://www.dsh.so/artifact/dsh-plugin-kit-4/) | 2 | 🟢 Low | 2 info |
 | [dsh-acp](https://www.dsh.so/artifact/dsh-acp-3/) | 2 | 🟢 Low | 4 info |
 | [dsh-plugin-rdk](https://www.dsh.so/artifact/dsh-plugin-rdk/) | 2 | 🟢 Low | clean |
 | [workspace-metabolism](https://www.dsh.so/artifact/workspace-metabolism/) | 2 | 🟢 Low | 3 info |
+| [dsh-file-manager](https://www.dsh.so/artifact/dsh-file-manager/) | 2 | 🟢 Low | clean |
 | [dsh-netassist](https://www.dsh.so/artifact/dsh-netassist/) | 2 | 🟢 Low | 18 info |
 | [dsh-error-audit](https://www.dsh.so/artifact/dsh-error-audit/) | 2 | 🟢 Low | 2 info |
 | [DSH-Feedback-Bridge](https://www.dsh.so/artifact/dsh-feedback-bridge/) | 2 | 🟢 Low | 1 warning · 7 info |
@@ -2413,7 +2414,7 @@
 | [dsh-diff-card](https://www.dsh.so/artifact/dsh-diff-card/) | 2 | 🟢 Low | 3 warning · 4 info |
 | [dsh-archive-sessions](https://www.dsh.so/artifact/dsh-archive-sessions/) | 2 | 🟢 Low | 1 info |
 | [dsh-harmonyos](https://www.dsh.so/artifact/dsh-harmonyos/) | 2 | 🟢 Low | 1 warning · 9 info |
-| [dsh-plugin-upgrade](https://www.dsh.so/artifact/dsh-plugin-upgrade/) | 2 | 🟢 Low | 3 warning · 4 info |
+| [dsh-plugin-upgrade](https://www.dsh.so/artifact/dsh-plugin-upgrade/) | 2 | 🟢 Low | clean |
 | [dsh-update-status](https://www.dsh.so/artifact/dsh-update-status/) | 2 | 🟢 Low | 3 warning · 14 info |
 | [dsh-markitdown](https://www.dsh.so/artifact/dsh-markitdown/) | 2 | 🟢 Low | 1 warning · 4 info |
 | [dsh-git-update-notifier](https://www.dsh.so/artifact/dsh-git-update-notifier/) | 2 | 🟢 Low | 1 warning · 9 info |
@@ -2559,7 +2560,7 @@
 | [@JianhangLy/dsh-prompt-library](https://www.dsh.so/artifact/dsh-prompt-library-4/) | 2 | 🟢 Low | 7 info |
 | [@cccchensy/dsh-bubble](https://www.dsh.so/artifact/dsh-bubble/) | 2 | 🟢 Low | 1 warning · 5 info |
 | [@russeell/job-search](https://www.dsh.so/artifact/job-search/) | 2 | 🟢 Low | clean |
-| [@dryw/dsh-egm](https://www.dsh.so/artifact/dsh-egm-2/) | 2 | 🟢 Low | 5 info |
+| [@dryw/dsh-egm](https://www.dsh.so/artifact/dsh-egm-2/) | 2 | 🟢 Low | 1 warning · 6 info |
 | [@gosomea/dsh-sidecar-conversation](https://www.dsh.so/artifact/dsh-sidecar-conversation/) | 2 | 🟢 Low | clean |
 | [@easychen/dsh-workspace-recent-sort](https://www.dsh.so/artifact/dsh-workspace-recent-sort/) | 2 | 🟢 Low | 2 info |
 | [@stilla-maris/dsh-quote-ask](https://www.dsh.so/artifact/dsh-quote-ask/) | 2 | 🟢 Low | 6 info |
@@ -3297,6 +3298,7 @@
 | [dsh-concurrency-meter](https://www.dsh.so/artifact/dsh-concurrency-meter/) | 1 | 🟢 Low | clean |
 | [dsh-plugin-toggle](https://www.dsh.so/artifact/dsh-plugin-toggle-5/) | 1 | 🟢 Low | 8 info |
 | [dsh-preset-switch](https://www.dsh.so/artifact/dsh-preset-switch-3/) | 1 | 🟢 Low | 1 info |
+| [dsh-artifact-viewer](https://www.dsh.so/artifact/dsh-artifact-viewer/) | 1 | 🟢 Low | clean |
 | [dsh-maestro-memory](https://www.dsh.so/artifact/dsh-maestro-memory/) | 1 | 🟢 Low | clean |
 | [dsh-dynamic-agents](https://www.dsh.so/artifact/dsh-dynamic-agents/) | 1 | 🟢 Low | 3 info |
 | [dsh-harmonyos-market](https://www.dsh.so/artifact/dsh-harmonyos-market/) | 1 | 🟢 Low | 3 warning · 9 info |
@@ -3527,6 +3529,7 @@
 | [dsh-livedocs](https://www.dsh.so/artifact/dsh-livedocs/) | 1 | 🟢 Low | 3 info |
 | [dsh-review-gate](https://www.dsh.so/artifact/dsh-review-gate/) | 1 | 🟢 Low | 7 info |
 | [dsh-mcp-servers-panel](https://www.dsh.so/artifact/dsh-mcp-servers-panel/) | 1 | 🟢 Low | 5 info |
+| [dsh-mdvault](https://www.dsh.so/artifact/dsh-mdvault/) | 1 | 🟢 Low | 5 info |
 | [yt-research-skill](https://www.dsh.so/artifact/yt-research-skill/) | 1 | 🟢 Low | clean |
 | [dsh-terminal-plugin](https://www.dsh.so/artifact/dsh-terminal-plugin/) | 1 | 🟢 Low | 1 info |
 | [dsh-codebase-chat](https://www.dsh.so/artifact/dsh-codebase-chat/) | 1 | 🟢 Low | 1 warning · 15 info |
@@ -3535,6 +3538,7 @@
 | [dsh-mermaid-comm](https://www.dsh.so/artifact/dsh-mermaid-comm/) | 1 | 🟢 Low | clean |
 | [dsh-plugin-vllm-ascend-profiler](https://www.dsh.so/artifact/dsh-plugin-vllm-ascend-profiler/) | 1 | 🟢 Low | 4 info |
 | [dsh-rtk](https://www.dsh.so/artifact/dsh-rtk-3/) | 1 | 🟢 Low | clean |
+| [dsh-file-explorer](https://www.dsh.so/artifact/dsh-file-explorer-9/) | 1 | 🟢 Low | clean |
 | [dsh-obsidian-plugin](https://www.dsh.so/artifact/dsh-obsidian-plugin/) | 1 | 🟢 Low | 1 warning · 4 info |
 | [dsh-chat-cost](https://www.dsh.so/artifact/dsh-chat-cost/) | 1 | 🟢 Low | 2 warning · 8 info |
 | [dsh-desktop-shell](https://www.dsh.so/artifact/dsh-desktop-shell-5/) | 1 | 🟢 Low | 2 warning · 9 info |
@@ -4015,6 +4019,7 @@
 | [@VictorKozachek/dsh-user-code-block](https://www.dsh.so/artifact/dsh-user-code-block/) | 1 | 🟢 Low | 2 warning |
 | [@seally-web/dsh-matlab-runner](https://www.dsh.so/artifact/dsh-matlab-runner/) | 1 | 🟢 Low | 4 warning · 15 info |
 | [@taoqizhang55-code/stockproof](https://www.dsh.so/artifact/stockproof/) | 1 | 🟢 Low | 3 info |
+| [@qianbkk/aardio-windows-mcp](https://www.dsh.so/artifact/aardio-windows-mcp/) | 1 | 🟢 Low | 3 warning · 6 info |
 | [@koi128bit/dsh-session-git](https://www.dsh.so/artifact/dsh-session-git-2/) | 1 | 🟢 Low | 2 warning · 5 info |
 | [@xiangshu2026/dsh-scheduled-reports](https://www.dsh.so/artifact/dsh-scheduled-reports/) | 1 | 🟢 Low | 1 warning · 3 info |
 | [@zhuweiyou/dsh-idea-git](https://www.dsh.so/artifact/dsh-idea-git/) | 1 | 🟢 Low | 5 warning · 4 info |
@@ -4040,11 +4045,13 @@
 | [@kangjiazhen/workbuddy2everything](https://www.dsh.so/artifact/workbuddy2everything/) | 1 | 🟢 Low | 18 warning · 44 info |
 | [@TongPeng-1/dsh-video-understanding](https://www.dsh.so/artifact/dsh-video-understanding/) | 1 | 🟢 Low | clean |
 | [@niobium617/dsh-vibecode-studio](https://www.dsh.so/artifact/dsh-vibecode-studio/) | 1 | 🟢 Low | clean |
+| [@sergey-akhalkov/dsh-setup](https://www.dsh.so/artifact/dsh-setup-4/) | 1 | 🟢 Low | clean |
 | [@YokosWY/dsh-guard](https://www.dsh.so/artifact/dsh-guard-3/) | 1 | 🟢 Low | 5 info |
 | [@AkviliAR26710/dsh-lossless-context](https://www.dsh.so/artifact/dsh-lossless-context-2/) | 1 | 🟢 Low | clean |
 | [@tan000tan/dsh-solidworks](https://www.dsh.so/artifact/dsh-solidworks-2/) | 1 | 🟢 Low | clean |
 | [@chenzhiya77/dsh-harness-rag](https://www.dsh.so/artifact/dsh-harness-rag/) | 1 | 🟢 Low | 4 info |
-| [@TLEWA/dsh-sidebar-row-menu](https://www.dsh.so/artifact/dsh-sidebar-row-menu/) | 1 | 🟢 Low | 2 warning · 7 info |
+| [@cmm00100/dsh-autocad-bridge](https://www.dsh.so/artifact/dsh-autocad-bridge/) | 1 | 🟢 Low | 2 warning · 8 info |
+| [@TLEWA/dsh-sidebar-row-menu](https://www.dsh.so/artifact/dsh-sidebar-row-menu/) | 1 | 🟢 Low | 2 warning · 12 info |
 | [@hanranCode/dsh-loopscope](https://www.dsh.so/artifact/dsh-loopscope/) | 1 | 🟢 Low | 4 info |
 | [@Sakura025/dsh-skill-picker](https://www.dsh.so/artifact/dsh-skill-picker-4/) | 1 | 🟢 Low | 2 critical · 11 info |
 | [@NEVSTOP-LAB/dsh-gfm-alerts](https://www.dsh.so/artifact/dsh-gfm-alerts/) | 1 | 🟢 Low | 2 info |
@@ -5523,7 +5530,7 @@
 | [dsh-updater](https://www.dsh.so/artifact/dsh-updater-6/) | 0 | 🟢 Low | 3 warning · 1 info |
 | [dsh-npm-runner](https://www.dsh.so/artifact/dsh-npm-runner/) | 0 | 🟢 Low | 3 warning · 4 info |
 | [dsh-darkplus-code](https://www.dsh.so/artifact/dsh-darkplus-code/) | 0 | 🟢 Low | 2 info |
-| [dsh-plugin-upgrade-015](https://www.dsh.so/artifact/dsh-plugin-upgrade-015/) | 0 | 🟢 Low | 1 warning · 4 info |
+| [dsh-plugin-upgrade-015](https://www.dsh.so/artifact/dsh-plugin-upgrade-015/) | 0 | 🟢 Low | 1 info |
 | [dsh-artifact-index](https://www.dsh.so/artifact/dsh-artifact-index/) | 0 | 🟢 Low | 1 warning · 4 info |
 | [dsh-acp-replay](https://www.dsh.so/artifact/dsh-acp-replay/) | 0 | 🟢 Low | clean |
 | [dsh-skills-mcp-cli-manager](https://www.dsh.so/artifact/dsh-skills-mcp-cli-manager/) | 0 | 🟢 Low | clean |
@@ -5688,7 +5695,7 @@
 | [@jackchen13755/dsh-jev-core](https://www.dsh.so/artifact/dsh-jev-core/) | 0 | 🟢 Low | clean |
 | [@Neptune810/dsh-power-button](https://www.dsh.so/artifact/dsh-power-button-4/) | 0 | 🟢 Low | 4 warning · 11 info |
 | [@XiaoBinGan/dsh-mermaid-fence](https://www.dsh.so/artifact/dsh-mermaid-fence/) | 0 | 🟢 Low | clean |
-| [@zhang-guo-wen/dsh-worktree](https://www.dsh.so/artifact/dsh-worktree-9/) | 0 | 🟢 Low | 1 warning · 1 info |
+| [@zhang-guo-wen/dsh-worktree](https://www.dsh.so/artifact/dsh-worktree-9/) | 0 | 🟢 Low | clean |
 | [@JD579g/dsh-mcp-hub](https://www.dsh.so/artifact/dsh-mcp-hub-2/) | 0 | 🟢 Low | 3 warning · 21 info |
 | [@wuenna/dsh-obsidian-bridge](https://www.dsh.so/artifact/dsh-obsidian-bridge-3/) | 0 | 🟢 Low | 1 warning · 1 info |
 | [@Yang-Spec-0202/hdsl-rs](https://www.dsh.so/artifact/hdsl-rs/) | 0 | 🟢 Low | 1 warning · 1 info |
@@ -5980,7 +5987,7 @@
 | [@mi-lu-uncle/dsh-skill-console](https://www.dsh.so/artifact/dsh-skill-console/) | 0 | 🟢 Low | 1 warning · 4 info |
 | [@icrefin/dsh-skill-mgr](https://www.dsh.so/artifact/dsh-skill-mgr/) | 0 | 🟢 Low | clean |
 | [@icrefin/dsh-mcp-mgr](https://www.dsh.so/artifact/dsh-mcp-mgr-2/) | 0 | 🟢 Low | 1 info |
-| [@XuezuoYS/dsh-prompt-inject](https://www.dsh.so/artifact/dsh-prompt-inject-3/) | 0 | 🟢 Low | 2 warning · 1 info |
+| [@XuezuoYS/dsh-prompt-inject](https://www.dsh.so/artifact/dsh-prompt-inject-3/) | 0 | 🟢 Low | 3 info |
 | [@zyfgood/dsh-web-search-tavily](https://www.dsh.so/artifact/dsh-web-search-tavily-12/) | 0 | 🟢 Low | 2 info |
 | [@Kerberos255/dsh-plugin-diagnostics](https://www.dsh.so/artifact/dsh-plugin-diagnostics/) | 0 | 🟢 Low | 1 warning |
 | [@lilinhua0413/dsh-undici-timeout-fix](https://www.dsh.so/artifact/dsh-undici-timeout-fix/) | 0 | 🟢 Low | clean |
@@ -6697,7 +6704,7 @@
 | [@yimeng-life/dsh-happy](https://www.dsh.so/artifact/dsh-happy-2/) | 0 | 🟢 Low | 3 info |
 | [@yuanshuoSY/dsh-coder-preset](https://www.dsh.so/artifact/dsh-coder-preset/) | 0 | 🟢 Low | 2 warning · 3 info |
 | [@lcx19970714/dsh-limob-runner](https://www.dsh.so/artifact/dsh-limob-runner/) | 0 | 🟢 Low | 1 warning · 8 info |
-| [@kirkchinese/DSH-Recollect](https://www.dsh.so/artifact/dsh-recollect/) | 0 | 🟢 Low | 2 info |
+| [@kirkchinese/DSH-Recollect](https://www.dsh.so/artifact/dsh-recollect/) | 0 | 🟢 Low | clean |
 | [@Willmylife/dsh-model-connection-test](https://www.dsh.so/artifact/dsh-model-connection-test/) | 0 | 🟢 Low | 2 info |
 | [@PinBoDHua/dsh-time-machine](https://www.dsh.so/artifact/dsh-time-machine-4/) | 0 | 🟢 Low | 5 warning · 13 info |
 | [@java-hue/dsh-census](https://www.dsh.so/artifact/dsh-census/) | 0 | 🟢 Low | 1 info |
@@ -6754,7 +6761,6 @@
 | [@cyrusgogogo/dsh-codeeek](https://www.dsh.so/artifact/dsh-codeeek/) | 0 | 🟢 Low | 1 info |
 | [@ACCSCI/dsh-plugins](https://www.dsh.so/artifact/dsh-plugins-174/) | 0 | 🟢 Low | 1 warning · 4 info |
 | [@mmw-devs/mmw-tools](https://www.dsh.so/artifact/mmw-tools/) | 0 | 🟢 Low | 10 info |
-| [@bosenok/dsh-mermaid](https://www.dsh.so/artifact/dsh-mermaid-6/) | 0 | 🟢 Low | 1 info |
 | [@lerwa2025-a11y/dsh-plugin-groups](https://www.dsh.so/artifact/dsh-plugin-groups-2/) | 0 | 🟢 Low | 6 info |
 | [@Milaro001/dsh-chat-source-tracer](https://www.dsh.so/artifact/dsh-chat-source-tracer/) | 0 | 🟢 Low | 1 info |
 | [@StudioPlatforms/aistupidlevel-sdk](https://www.dsh.so/artifact/aistupidlevel-sdk/) | 0 | 🟢 Low | clean |
@@ -6830,7 +6836,7 @@
 | [@Moon-Cold-Sir/dsh-plugin-star-radar](https://www.dsh.so/artifact/dsh-plugin-star-radar/) | 0 | 🟢 Low | 4 warning · 11 info |
 | [@liuleiyu121520/dsh-mcpserver-manager](https://www.dsh.so/artifact/dsh-mcpserver-manager-2/) | 0 | 🟢 Low | clean |
 | [@Sun-0306/dsh-code-runner](https://www.dsh.so/artifact/dsh-code-runner-2/) | 0 | 🟢 Low | 3 info |
-| [@dadazhangn/dsh-prompt-snippets](https://www.dsh.so/artifact/dsh-prompt-snippets/) | 0 | 🟢 Low | 3 info |
+| [@dadazhangn/dsh-prompt-snippets](https://www.dsh.so/artifact/dsh-prompt-snippets/) | 0 | 🟢 Low | 2 warning · 4 info |
 | [@Sun-0306/dsh-github-publisher](https://www.dsh.so/artifact/dsh-github-publisher/) | 0 | 🟢 Low | 6 warning · 9 info |
 | [@MYiYang/dsh-win-bash](https://www.dsh.so/artifact/dsh-win-bash/) | 0 | 🟢 Low | 2 warning · 3 info |
 | [@ttkxyglj/dsh-data-sync](https://www.dsh.so/artifact/dsh-data-sync/) | 0 | 🟢 Low | 2 warning · 8 info |
@@ -6905,10 +6911,11 @@
 | [@adil-bit-hub/dsh-credential-vault](https://www.dsh.so/artifact/dsh-credential-vault/) | 0 | 🟢 Low | 1 critical · 2 warning · 5 info |
 | [@lishicheng2054/dsh-flavor-memory](https://www.dsh.so/artifact/dsh-flavor-memory/) | 0 | 🟢 Low | 1 warning · 17 info |
 | [@3542967095/dsh-session-delete](https://www.dsh.so/artifact/dsh-session-delete-54/) | 0 | 🟢 Low | 7 info |
-| [@Github-Anderson/dsh-shanghaitech-genai](https://www.dsh.so/artifact/dsh-shanghaitech-genai/) | 0 | 🟢 Low | 1 warning · 6 info |
+| [@Github-Anderson/dsh-shanghaitech-genai](https://www.dsh.so/artifact/dsh-shanghaitech-genai/) | 0 | 🟢 Low | 1 warning · 7 info |
 | [@yuna78/dsh-plugin-dev-workflow](https://www.dsh.so/artifact/dsh-plugin-dev-workflow/) | 0 | 🟢 Low | 3 info |
 | [@Huangzihengcmd/dsh-wechat-assistant](https://www.dsh.so/artifact/dsh-wechat-assistant/) | 0 | 🟢 Low | 5 info |
 | [@xulei666a/dsh-rules](https://www.dsh.so/artifact/dsh-rules-4/) | 0 | 🟢 Low | 10 info |
+| [@Weihao654/dsh-workflow](https://www.dsh.so/artifact/dsh-workflow-7/) | 0 | 🟢 Low | 2 warning · 3 info |
 | [@ChencLi819/dsh-feed-scroll](https://www.dsh.so/artifact/dsh-feed-scroll/) | 0 | 🟢 Low | 2 warning · 15 info |
 | [@Wonderow666/dsh-computer-use](https://www.dsh.so/artifact/dsh-computer-use-26/) | 0 | 🟢 Low | 3 warning |
 | [@lengrufeng2008/dsh-mcp-doctor](https://www.dsh.so/artifact/dsh-mcp-doctor/) | 0 | 🟢 Low | 2 warning |
@@ -6932,7 +6939,10 @@
 | [@baiqieji-LuLu/DSH-DREAM](https://www.dsh.so/artifact/dsh-dream-3/) | 0 | 🟢 Low | clean |
 | [@zhxnix/dsh-madedown](https://www.dsh.so/artifact/dsh-madedown/) | 0 | 🟢 Low | 4 warning · 12 info |
 | [@Lumos-789/VoiceTranser](https://www.dsh.so/artifact/voicetranser/) | 0 | 🟢 Low | 1 warning · 1 info |
+| [@longbowzz/CodeGraph](https://www.dsh.so/artifact/codegraph-2/) | 0 | 🟢 Low | 1 warning · 10 info |
+| [@aisubei/CHAJIAN](https://www.dsh.so/artifact/chajian/) | 0 | 🟢 Low | 3 warning · 14 info |
 | [@WYR-233/dsh-memory-markdown](https://www.dsh.so/artifact/dsh-memory-markdown/) | 0 | 🟢 Low | 2 warning · 7 info |
+| [@Fioraen/My-code-warehouse](https://www.dsh.so/artifact/my-code-warehouse/) | 0 | 🟢 Low | 4 info |
 | [@dshapp/dsh-claude-subscription](https://www.dsh.so/artifact/dsh-claude-subscription-3/) | 0 | 🟢 Low | 1 warning · 4 info |
 | [@1283011852/dsh-plugin-research-charts-mode](https://www.dsh.so/artifact/dsh-plugin-research-charts-mode/) | 0 | 🟢 Low | 3 warning |
 | [@oxmumu3/dsh-workproof](https://www.dsh.so/artifact/dsh-workproof-2/) | 0 | 🟢 Low | 13 info |
@@ -6945,6 +6955,7 @@
 | [@ahhTou/dsh-mcp-bridge](https://www.dsh.so/artifact/dsh-mcp-bridge-7/) | 0 | 🟢 Low | 1 warning · 5 info |
 | [@milkly909-code/dsh-plugin-starlight-protocol](https://www.dsh.so/artifact/dsh-plugin-starlight-protocol/) | 0 | 🟢 Low | 2 warning · 11 info |
 | [@lcx19970714/dsh-runner](https://www.dsh.so/artifact/dsh-runner/) | 0 | 🟢 Low | 4 warning · 17 info |
+| [@degraw4/dsh-tool-discovery](https://www.dsh.so/artifact/dsh-tool-discovery/) | 0 | 🟢 Low | 4 info |
 | [@hulibuld/dsh-gitdeck](https://www.dsh.so/artifact/dsh-gitdeck/) | 0 | 🟢 Low | 3 warning · 13 info |
 | [@ousiqwq/dsh-capability-desk](https://www.dsh.so/artifact/dsh-capability-desk/) | 0 | 🟢 Low | 12 info |
 | [@ousiqwq/dsh-soul-desk](https://www.dsh.so/artifact/dsh-soul-desk/) | 0 | 🟢 Low | 5 info |
@@ -6953,6 +6964,7 @@
 | [@DeepCollaboration/DeepSeekCollaborationBoard-Plugin](https://www.dsh.so/artifact/deepseekcollaborationboard-plugin/) | 0 | 🟢 Low | 3 warning · 7 info |
 | [@MakeBlackSheepGreat/dsh-neural-workflow](https://www.dsh.so/artifact/dsh-neural-workflow/) | 0 | 🟢 Low | 2 warning · 1 info |
 | [@zengjunlin2022/dsh-basemind-plugin](https://www.dsh.so/artifact/dsh-basemind-plugin/) | 0 | 🟢 Low | 1 warning · 4 info |
+| [@dazhinian/code-standard-python](https://www.dsh.so/artifact/code-standard-python/) | 0 | 🟢 Low | clean |
 | [@zhxmt-xm/dsh-opencode-usage-dashboard](https://www.dsh.so/artifact/dsh-opencode-usage-dashboard/) | 0 | 🟢 Low | 5 warning · 8 info |
 | [@morehao/dsh-github-trending](https://www.dsh.so/artifact/dsh-github-trending-3/) | 0 | 🟢 Low | 1 info |
 | [@CHAAAAA/dsh-devbench-plugin](https://www.dsh.so/artifact/dsh-devbench-plugin/) | 0 | 🟢 Low | clean |
@@ -6960,6 +6972,7 @@
 | [@realhenrylan/dsh-plugin-outside-workspace](https://www.dsh.so/artifact/dsh-plugin-outside-workspace/) | 0 | 🟢 Low | clean |
 | [@ltfysl/dsh-plugin-sync](https://www.dsh.so/artifact/dsh-plugin-sync-2/) | 0 | 🟢 Low | 4 warning · 4 info |
 | [@PerryLink/dsh-eval-pack](https://www.dsh.so/artifact/dsh-eval-pack/) | 0 | 🟢 Low | clean |
+| [@hyzszyh/dsh-chem](https://www.dsh.so/artifact/dsh-chem-2/) | 0 | 🟢 Low | clean |
 | [@sol-ray/dsh-qa-jump](https://www.dsh.so/artifact/dsh-qa-jump/) | 0 | 🟢 Low | clean |
 | [@ltfysl/dsh-git-workbench](https://www.dsh.so/artifact/dsh-git-workbench-4/) | 0 | 🟢 Low | 5 warning · 5 info |
 | [@bulzz1233/dsh-chat-find](https://www.dsh.so/artifact/dsh-chat-find/) | 0 | 🟢 Low | 2 info |
@@ -6975,6 +6988,11 @@
 | [@wzciczw/dsh-worktree-toggle](https://www.dsh.so/artifact/dsh-worktree-toggle/) | 0 | 🟢 Low | 1 warning · 1 info |
 | [@zsenpro/DSH-Quickly-clear](https://www.dsh.so/artifact/dsh-quickly-clear/) | 0 | 🟢 Low | 3 info |
 | [@jwangkun/dsh-superagent](https://www.dsh.so/artifact/dsh-superagent/) | 0 | 🟢 Low | clean |
+| [@jiuwu02/dsh-token-ledger](https://www.dsh.so/artifact/dsh-token-ledger-6/) | 0 | 🟢 Low | 6 info |
+| [@ggxx001/dsh-bili-whale](https://www.dsh.so/artifact/dsh-bili-whale-2/) | 0 | 🟢 Low | 7 info |
+| [@AKhasa9ov/reviewd](https://www.dsh.so/artifact/reviewd/) | 0 | 🟢 Low | clean |
+| [@bingomu/readable-diagrams](https://www.dsh.so/artifact/readable-diagrams/) | 0 | 🟢 Low | clean |
+| [@XunWuJian/dsh-git-session-vault](https://www.dsh.so/artifact/dsh-git-session-vault/) | 0 | 🟢 Low | 1 warning · 6 info |
 | [@MemPalace/mempalace](https://www.dsh.so/artifact/mempalace/) | 60241 | unknown | — |
 | [@Hmbown/Codewhale](https://www.dsh.so/artifact/codewhale/) | 41169 | unknown | — |
 | [@codewhale-hq/Codewhale](https://www.dsh.so/artifact/codewhale-2/) | 41169 | unknown | — |
@@ -7000,7 +7018,6 @@
 | [dsh-plugin-skills](https://www.dsh.so/artifact/dsh-plugin-skills/) | 14 | unknown | clean |
 | [awesome-dsh-plugin](https://www.dsh.so/artifact/awesome-dsh-plugin-6/) | 14 | unknown | clean |
 | [deepseek-harness-whitepaper](https://www.dsh.so/artifact/deepseek-harness-whitepaper/) | 13 | unknown | clean |
-| [@yh4922/dsh-workspace](https://www.dsh.so/artifact/dsh-workspace-6/) | 13 | unknown | clean |
 | [skill](https://www.dsh.so/artifact/skill/) | 8 | unknown | clean |
 | [@JularDepick/AGENTS.md-Best-Practices](https://www.dsh.so/artifact/agents-md-best-practices/) | 7 | unknown | clean |
 | [awesome-dsh-bridges](https://www.dsh.so/artifact/awesome-dsh-bridges/) | 6 | unknown | clean |
@@ -7026,10 +7043,10 @@
 | [awesome-dsh-plugin](https://www.dsh.so/artifact/awesome-dsh-plugin-7/) | 2 | unknown | clean |
 | [dsh-tutorials](https://www.dsh.so/artifact/dsh-tutorials/) | 2 | unknown | clean |
 | [dsh-plugin-dev](https://www.dsh.so/artifact/dsh-plugin-dev-4/) | 2 | unknown | clean |
+| [dsh-qingagent](https://www.dsh.so/artifact/dsh-qingagent/) | 2 | unknown | clean |
 | [dsh-skills](https://www.dsh.so/artifact/dsh-skills-3/) | 2 | unknown | clean |
 | [daily-sanxing](https://www.dsh.so/artifact/daily-sanxing/) | 2 | unknown | clean |
 | [dsh-plugin-dev-agent-template](https://www.dsh.so/artifact/dsh-plugin-dev-agent-template/) | 2 | unknown | clean |
-| [dsh-file-manager](https://www.dsh.so/artifact/dsh-file-manager/) | 2 | unknown | clean |
 | [deepseek-harness-plugins](https://www.dsh.so/artifact/deepseek-harness-plugins-11/) | 2 | unknown | clean |
 | [@wula1223/dsh-plugin-dev](https://www.dsh.so/artifact/dsh-plugin-dev-8/) | 2 | unknown | clean |
 | [@zhang66633/.dsh-plugin-installer](https://www.dsh.so/artifact/dsh-plugin-installer-6/) | 2 | unknown | — |
@@ -7054,24 +7071,20 @@
 | [persona-auditor](https://www.dsh.so/artifact/persona-auditor/) | 1 | unknown | clean |
 | [Shimmering-dsh-plugins](https://www.dsh.so/artifact/shimmering-dsh-plugins/) | 1 | unknown | clean |
 | [dsh-market-skill](https://www.dsh.so/artifact/dsh-market-skill/) | 1 | unknown | clean |
-| [dsh-artifact-viewer](https://www.dsh.so/artifact/dsh-artifact-viewer/) | 1 | unknown | clean |
 | [wilsonix-studio](https://www.dsh.so/artifact/wilsonix-studio/) | 1 | unknown | clean |
 | [dsh-mulanci](https://www.dsh.so/artifact/dsh-mulanci/) | 1 | unknown | — |
 | [dsh-plugin-authoring-guide](https://www.dsh.so/artifact/dsh-plugin-authoring-guide/) | 1 | unknown | clean |
 | [dsh-maestro-ci](https://www.dsh.so/artifact/dsh-maestro-ci/) | 1 | unknown | — |
 | [@dsh-so/dsh-plugin-finder](https://www.dsh.so/artifact/dsh-plugin-finder-2/) | 1 | unknown | — |
-| [dsh-mdvault](https://www.dsh.so/artifact/dsh-mdvault/) | 1 | unknown | 5 info |
-| [dsh-file-explorer](https://www.dsh.so/artifact/dsh-file-explorer-9/) | 1 | unknown | clean |
 | [dsh-code-poem](https://www.dsh.so/artifact/dsh-code-poem/) | 1 | unknown | — |
 | [@ClapEcho233/dsh-cli-provider](https://www.dsh.so/artifact/dsh-cli-provider/) | 1 | unknown | — |
 | [@ddtcorex/maestro-ci](https://www.dsh.so/artifact/maestro-ci/) | 1 | unknown | — |
 | [@Ln1m/Ln1m](https://www.dsh.so/artifact/ln1m/) | 1 | unknown | clean |
 | [@Yaronluo/dsh-plugin-git](https://www.dsh.so/artifact/dsh-plugin-git-2/) | 1 | unknown | — |
 | [@weft-audit/dsh-market](https://www.dsh.so/artifact/dsh-market-3/) | 1 | unknown | clean |
-| [@qianbkk/aardio-windows-mcp](https://www.dsh.so/artifact/aardio-windows-mcp/) | 1 | unknown | — |
 | [@JosephHy/dsh-md-plus](https://www.dsh.so/artifact/dsh-md-plus/) | 1 | unknown | 4 info |
-| [@sergey-akhalkov/dsh-setup](https://www.dsh.so/artifact/dsh-setup-4/) | 1 | unknown | — |
-| [@cmm00100/dsh-autocad-bridge](https://www.dsh.so/artifact/dsh-autocad-bridge/) | 1 | unknown | — |
+| [@rebornace/dsh-composer-enhancer](https://www.dsh.so/artifact/dsh-composer-enhancer/) | 1 | unknown | — |
+| [@rebornace/dsh-agent-enhancer](https://www.dsh.so/artifact/dsh-agent-enhancer/) | 1 | unknown | — |
 | [dsh-agent-eval](https://www.dsh.so/artifact/dsh-agent-eval/) | 0 | unknown | — |
 | [git-skills](https://www.dsh.so/artifact/git-skills/) | 0 | unknown | clean |
 | [dsh-plugins](https://www.dsh.so/artifact/dsh-plugins-8/) | 0 | unknown | clean |
@@ -7211,27 +7224,17 @@
 | [@nwasvsad/dsh-plugin-market](https://www.dsh.so/artifact/dsh-plugin-market-32/) | 0 | unknown | clean |
 | [@bestlike093/dsh-gh-vault](https://www.dsh.so/artifact/dsh-gh-vault/) | 0 | unknown | — |
 | [@LCG24-ux/ds-skillmarket](https://www.dsh.so/artifact/ds-skillmarket/) | 0 | unknown | — |
+| [@bosenok/dsh-mermaid](https://www.dsh.so/artifact/dsh-mermaid-6/) | 0 | unknown | 1 info |
 | [@LOWRUI/google-rust-style](https://www.dsh.so/artifact/google-rust-style/) | 0 | unknown | clean |
 | [@phoenixlucky/dsh-plugin-doc](https://www.dsh.so/artifact/dsh-plugin-doc/) | 0 | unknown | clean |
 | [@gghyoo/dsh-copy-image-menu](https://www.dsh.so/artifact/dsh-copy-image-menu/) | 0 | unknown | — |
 | [@sunChargedd/dsh-mcp-skill-manager](https://www.dsh.so/artifact/dsh-mcp-skill-manager-2/) | 0 | unknown | — |
 | [@Cantarella-Fisalia/langcontour](https://www.dsh.so/artifact/langcontour/) | 0 | unknown | — |
 | [@rogue-raiders/arc-vista](https://www.dsh.so/artifact/arc-vista/) | 0 | unknown | — |
-| [@Weihao654/dsh-workflow](https://www.dsh.so/artifact/dsh-workflow-7/) | 0 | unknown | — |
-| [@longbowzz/CodeGraph](https://www.dsh.so/artifact/codegraph-2/) | 0 | unknown | 1 warning · 10 info |
 | [@EaveBounty/dsh-programmer-chatroom](https://www.dsh.so/artifact/dsh-programmer-chatroom/) | 0 | unknown | — |
-| [@aisubei/CHAJIAN](https://www.dsh.so/artifact/chajian/) | 0 | unknown | — |
-| [@Fioraen/My-code-warehouse](https://www.dsh.so/artifact/my-code-warehouse/) | 0 | unknown | — |
-| [@degraw4/dsh-tool-discovery](https://www.dsh.so/artifact/dsh-tool-discovery/) | 0 | unknown | — |
-| [@dazhinian/code-standard-python](https://www.dsh.so/artifact/code-standard-python/) | 0 | unknown | — |
-| [@hyzszyh/dsh-chem](https://www.dsh.so/artifact/dsh-chem-2/) | 0 | unknown | — |
-| [@jiuwu02/dsh-token-ledger](https://www.dsh.so/artifact/dsh-token-ledger-6/) | 0 | unknown | — |
-| [@ggxx001/dsh-bili-whale](https://www.dsh.so/artifact/dsh-bili-whale-2/) | 0 | unknown | — |
-| [@AKhasa9ov/reviewd](https://www.dsh.so/artifact/reviewd/) | 0 | unknown | — |
-| [@bingomu/readable-diagrams](https://www.dsh.so/artifact/readable-diagrams/) | 0 | unknown | — |
-| [@XunWuJian/dsh-git-session-vault](https://www.dsh.so/artifact/dsh-git-session-vault/) | 0 | unknown | — |
+| [dsh-git-changes](https://www.dsh.so/artifact/dsh-git-changes/) | 0 | unknown | — |
 
-## ai — 6698 个
+## ai — 6701 个
 
 | 插件 | 星级 | 风险 | 命中 |
 |---|---|---|---|
@@ -7699,7 +7702,7 @@
 | [@XDTrees/dsh-xdpool](https://www.dsh.so/artifact/dsh-xdpool/) | 375 | 🟢 Low | clean |
 | [tingly-box](https://www.dsh.so/artifact/tingly-box/) | 374 | 🟢 Low | clean |
 | [jacobian](https://www.dsh.so/artifact/jacobian/) | 350 | 🟢 Low | 3 warning · 4 info |
-| [@SAOS-3624/dsh-video-storyboard](https://www.dsh.so/artifact/dsh-video-storyboard/) | 350 | 🟢 Low | 1 warning · 1 info |
+| [@SAOS-3624/dsh-video-storyboard](https://www.dsh.so/artifact/dsh-video-storyboard/) | 350 | 🟢 Low | 1 warning · 4 info |
 | [dsh-router-standard](https://www.dsh.so/artifact/dsh-router-standard/) | 347 | 🟢 Low | 14 info |
 | [@acryldev/acryl](https://www.dsh.so/artifact/acryl/) | 339 | 🟢 Low | 3 warning · 8 info |
 | [nuphus-mcp](https://www.dsh.so/artifact/nuphus-mcp/) | 332 | 🟢 Low | 6 info |
@@ -7731,7 +7734,7 @@
 | [@huaguoxingkong/dsh-prompt-rewriter](https://www.dsh.so/artifact/dsh-prompt-rewriter/) | 209 | 🟢 Low | 4 info |
 | [mobius](https://www.dsh.so/artifact/mobius/) | 208 | 🟢 Low | clean |
 | [sandbase-skills](https://www.dsh.so/artifact/sandbase-skills/) | 206 | 🟢 Low | clean |
-| [dsh-agency-agents](https://www.dsh.so/artifact/dsh-agency-agents/) | 203 | 🟢 Low | 2 warning · 4 info |
+| [dsh-agency-agents](https://www.dsh.so/artifact/dsh-agency-agents/) | 203 | 🟢 Low | clean |
 | [@luobosibing2/deepseek-harness-jev](https://www.dsh.so/artifact/deepseek-harness-jev/) | 202 | 🟢 Low | 3 info |
 | [dsh-evolve-modes](https://www.dsh.so/artifact/dsh-evolve-modes/) | 201 | 🟢 Low | clean |
 | [@luobosibing2/dsh-jev-plugin](https://www.dsh.so/artifact/dsh-jev-plugin-3/) | 200 | 🟢 Low | 3 info |
@@ -7996,7 +7999,7 @@
 | [dsh-read-url](https://www.dsh.so/artifact/dsh-read-url/) | 24 | 🟢 Low | 2 warning · 5 info |
 | [dsh-click](https://www.dsh.so/artifact/dsh-click/) | 24 | 🟢 Low | clean |
 | [dsh-zen-remote](https://www.dsh.so/artifact/dsh-zen-remote/) | 24 | 🟢 Low | clean |
-| [sage-mem](https://www.dsh.so/artifact/sage-mem/) | 24 | 🟢 Low | 1 warning · 1 info |
+| [sage-mem](https://www.dsh.so/artifact/sage-mem/) | 24 | 🟢 Low | 1 warning |
 | [tarocub](https://www.dsh.so/artifact/tarocub/) | 24 | 🟢 Low | 1 info |
 | [@buberlo/dsh-jev](https://www.dsh.so/artifact/dsh-jev-2/) | 24 | 🟢 Low | clean |
 | [dsh-xiaoyao-skins](https://www.dsh.so/artifact/dsh-xiaoyao-skins/) | 23 | 🟢 Low | clean |
@@ -8061,7 +8064,7 @@
 | [dsh-zhihu-search](https://www.dsh.so/artifact/dsh-zhihu-search/) | 19 | 🟢 Low | clean |
 | [@drscrewdriver/dsh-prime-memory](https://www.dsh.so/artifact/dsh-prime-memory/) | 19 | 🟢 Low | clean |
 | [@dsh-plugin-lab/dsh-zhihu-search](https://www.dsh.so/artifact/dsh-zhihu-search-2/) | 19 | 🟢 Low | clean |
-| [@SAOS-3624/dsh-see-now](https://www.dsh.so/artifact/dsh-see-now/) | 19 | 🟢 Low | 11 info |
+| [@SAOS-3624/dsh-see-now](https://www.dsh.so/artifact/dsh-see-now/) | 19 | 🟢 Low | 9 info |
 | [dsh-plugin-yet-another-subagent](https://www.dsh.so/artifact/dsh-plugin-yet-another-subagent/) | 18 | 🟢 Low | 3 info |
 | [dsh-clawrouter](https://www.dsh.so/artifact/dsh-clawrouter/) | 18 | 🟢 Low | 1 critical · 5 info |
 | [mcp-server](https://www.dsh.so/artifact/mcp-server/) | 18 | 🟢 Low | clean |
@@ -8314,7 +8317,7 @@
 | [dsh-roleplay](https://www.dsh.so/artifact/dsh-roleplay-2/) | 9 | 🟢 Low | clean |
 | [dsh-router-codebuddy](https://www.dsh.so/artifact/dsh-router-codebuddy/) | 9 | 🟢 Low | 6 info |
 | [dsh-graphify-plugin](https://www.dsh.so/artifact/dsh-graphify-plugin/) | 9 | 🟢 Low | 3 info |
-| [dsh-soul](https://www.dsh.so/artifact/dsh-soul-2/) | 9 | 🟢 Low | 2 warning · 10 info |
+| [dsh-soul](https://www.dsh.so/artifact/dsh-soul-2/) | 9 | 🟢 Low | 1 warning · 5 info |
 | [llm-wiki](https://www.dsh.so/artifact/llm-wiki-2/) | 9 | 🟢 Low | 4 info |
 | [dsh-smart-title](https://www.dsh.so/artifact/dsh-smart-title/) | 9 | 🟢 Low | 5 info |
 | [dsh-prompt-optimizer](https://www.dsh.so/artifact/dsh-prompt-optimizer-11/) | 9 | 🟢 Low | 6 info |
@@ -8388,7 +8391,7 @@
 | [NimuQDock-dsh](https://www.dsh.so/artifact/nimuqdock-dsh/) | 8 | 🟢 Low | 2 warning · 1 info |
 | [dsh-peak-block](https://www.dsh.so/artifact/dsh-peak-block/) | 8 | 🟢 Low | clean |
 | [dsh-session-bridge](https://www.dsh.so/artifact/dsh-session-bridge-2/) | 8 | 🟢 Low | clean |
-| [dsh-clinebot](https://www.dsh.so/artifact/dsh-clinebot/) | 8 | 🟢 Low | 3 info |
+| [dsh-clinebot](https://www.dsh.so/artifact/dsh-clinebot/) | 8 | 🟢 Low | 2 info |
 | [dsh-think-ultra](https://www.dsh.so/artifact/dsh-think-ultra/) | 8 | 🟢 Low | 1 info |
 | [dsh-session-graph](https://www.dsh.so/artifact/dsh-session-graph/) | 8 | 🟢 Low | 1 info |
 | [avoid-ai-writing-cn](https://www.dsh.so/artifact/avoid-ai-writing-cn/) | 8 | 🟢 Low | 1 info |
@@ -8595,7 +8598,7 @@
 | [dsh-skills-anywhere](https://www.dsh.so/artifact/dsh-skills-anywhere/) | 6 | 🟢 Low | clean |
 | [dsh-luna-preset](https://www.dsh.so/artifact/dsh-luna-preset/) | 6 | 🟢 Low | 3 warning |
 | [whalegirl-deskpet](https://www.dsh.so/artifact/whalegirl-deskpet/) | 6 | 🟢 Low | 2 warning · 4 info |
-| [dsh-plugin-doctor](https://www.dsh.so/artifact/dsh-plugin-doctor-6/) | 6 | 🟢 Low | 1 warning · 10 info |
+| [dsh-plugin-doctor](https://www.dsh.so/artifact/dsh-plugin-doctor-6/) | 6 | 🟢 Low | 1 warning · 11 info |
 | [dsh-context-imports](https://www.dsh.so/artifact/dsh-context-imports/) | 6 | 🟢 Low | 2 info |
 | [dsh-vps-manager](https://www.dsh.so/artifact/dsh-vps-manager/) | 6 | 🟢 Low | 2 warning · 13 info |
 | [@SAXEM1997/specpowers](https://www.dsh.so/artifact/specpowers/) | 6 | 🟢 Low | 3 info |
@@ -8603,7 +8606,7 @@
 | [@Plocr/dsh-commandcode-goat](https://www.dsh.so/artifact/dsh-commandcode-goat/) | 6 | 🟢 Low | 9 info |
 | [@corlinniu/dsh-daily-chat](https://www.dsh.so/artifact/dsh-daily-chat/) | 6 | 🟢 Low | 5 info |
 | [@btsd321/dsh-remote-explorer](https://www.dsh.so/artifact/dsh-remote-explorer/) | 6 | 🟢 Low | 1 info |
-| [@xiseliuli/dsh-as-mcp](https://www.dsh.so/artifact/dsh-as-mcp/) | 6 | 🟢 Low | 3 warning · 19 info |
+| [@xiseliuli/dsh-as-mcp](https://www.dsh.so/artifact/dsh-as-mcp/) | 6 | 🟢 Low | 3 warning · 18 info |
 | [@ikun666666/dsh-groupchat](https://www.dsh.so/artifact/dsh-groupchat/) | 6 | 🟢 Low | 7 info |
 | [@lkhfrgc/scholar-llm-wiki](https://www.dsh.so/artifact/scholar-llm-wiki/) | 6 | 🟢 Low | 3 info |
 | [@zhang-tod/dsh-codebuddy](https://www.dsh.so/artifact/dsh-codebuddy-2/) | 6 | 🟢 Low | 1 info |
@@ -8699,7 +8702,7 @@
 | [dsh-hindsight](https://www.dsh.so/artifact/dsh-hindsight/) | 5 | 🟢 Low | 1 info |
 | [dsh-triad](https://www.dsh.so/artifact/dsh-triad/) | 5 | 🟢 Low | clean |
 | [dsh-suggest-ghost](https://www.dsh.so/artifact/dsh-suggest-ghost/) | 5 | 🟢 Low | clean |
-| [dsh-ticktick](https://www.dsh.so/artifact/dsh-ticktick-2/) | 5 | 🟢 Low | clean |
+| [dsh-ticktick](https://www.dsh.so/artifact/dsh-ticktick-2/) | 5 | 🟢 Low | 1 warning · 8 info |
 | [dsh-infinite-context](https://www.dsh.so/artifact/dsh-infinite-context/) | 5 | 🟢 Low | clean |
 | [maa-dsh-skill](https://www.dsh.so/artifact/maa-dsh-skill/) | 5 | 🟢 Low | 1 warning · 3 info |
 | [rowel](https://www.dsh.so/artifact/rowel/) | 5 | 🟢 Low | 5 info |
@@ -9208,7 +9211,7 @@
 | [@3likofj/dsh-anagenesis](https://www.dsh.so/artifact/dsh-anagenesis/) | 3 | 🟢 Low | 1 warning · 1 info |
 | [@kongbai9420/dsh-boss-worker](https://www.dsh.so/artifact/dsh-boss-worker/) | 3 | 🟢 Low | 1 warning · 4 info |
 | [@fqxxzyw/dsh-groupchat](https://www.dsh.so/artifact/dsh-groupchat-2/) | 3 | 🟢 Low | 1 warning · 10 info |
-| [@AIcivilization/dsh-model](https://www.dsh.so/artifact/dsh-model/) | 3 | 🟢 Low | 5 warning · 13 info |
+| [@AIcivilization/dsh-model](https://www.dsh.so/artifact/dsh-model/) | 3 | 🟢 Low | 5 warning · 14 info |
 | [@OrderG-X/dsh-video-preview](https://www.dsh.so/artifact/dsh-video-preview-2/) | 3 | 🟢 Low | 6 warning · 8 info |
 | [@Lutisure/cyrene-dsh-plugin](https://www.dsh.so/artifact/cyrene-dsh-plugin/) | 3 | 🟢 Low | clean |
 | [@BrethofAI/brethof-brain-client](https://www.dsh.so/artifact/brethof-brain-client/) | 3 | 🟢 Low | 3 warning · 2 info |
@@ -9217,7 +9220,7 @@
 | [@Mlte0907/dsh-teams-x](https://www.dsh.so/artifact/dsh-teams-x/) | 3 | 🟢 Low | clean |
 | [@SkanderBog/dsh-context-manager](https://www.dsh.so/artifact/dsh-context-manager/) | 3 | 🟢 Low | 1 warning · 11 info |
 | [@leolee9086/dsh-tool-image](https://www.dsh.so/artifact/dsh-tool-image/) | 3 | 🟢 Low | 2 info |
-| [@zhang-guo-wen/dsh-mcp-manager](https://www.dsh.so/artifact/dsh-mcp-manager-20/) | 3 | 🟢 Low | 3 info |
+| [@zhang-guo-wen/dsh-mcp-manager](https://www.dsh.so/artifact/dsh-mcp-manager-20/) | 3 | 🟢 Low | clean |
 | [@xuhao1/VibeWand](https://www.dsh.so/artifact/vibewand/) | 3 | 🟢 Low | 1 info |
 | [@yanwenzong1-pixel/xinlan-dsh-plugin](https://www.dsh.so/artifact/xinlan-dsh-plugin/) | 3 | 🟢 Low | 2 info |
 | [@itchenshi/dsh-ready-gui](https://www.dsh.so/artifact/dsh-ready-gui/) | 3 | 🟢 Low | 2 info |
@@ -9432,7 +9435,6 @@
 | [dsh-llm-local-token](https://www.dsh.so/artifact/dsh-llm-local-token/) | 2 | 🟢 Low | 1 critical · 5 info |
 | [dsh-web-search-ext](https://www.dsh.so/artifact/dsh-web-search-ext/) | 2 | 🟢 Low | 8 info |
 | [dsh-lan-memory](https://www.dsh.so/artifact/dsh-lan-memory/) | 2 | 🟢 Low | 1 warning · 14 info |
-| [dsh-qingagent](https://www.dsh.so/artifact/dsh-qingagent/) | 2 | 🟢 Low | clean |
 | [dsh-agentmail](https://www.dsh.so/artifact/dsh-agentmail/) | 2 | 🟢 Low | 1 info |
 | [dsh-llm-acp](https://www.dsh.so/artifact/dsh-llm-acp/) | 2 | 🟢 Low | clean |
 | [dsh-more-agent-presets](https://www.dsh.so/artifact/dsh-more-agent-presets/) | 2 | 🟢 Low | clean |
@@ -9624,7 +9626,7 @@
 | [dsh-character-studio](https://www.dsh.so/artifact/dsh-character-studio/) | 2 | 🟢 Low | 1 info |
 | [dsh-session-management](https://www.dsh.so/artifact/dsh-session-management-2/) | 2 | 🟢 Low | clean |
 | [dsh-partner](https://www.dsh.so/artifact/dsh-partner/) | 2 | 🟢 Low | clean |
-| [dsh-plugin-kit](https://www.dsh.so/artifact/dsh-plugin-kit-4/) | 2 | 🟢 Low | clean |
+| [dsh-plugin-kit](https://www.dsh.so/artifact/dsh-plugin-kit-4/) | 2 | 🟢 Low | 2 info |
 | [dsh-provider-veark](https://www.dsh.so/artifact/dsh-provider-veark/) | 2 | 🟢 Low | clean |
 | [dsh-role-manager](https://www.dsh.so/artifact/dsh-role-manager/) | 2 | 🟢 Low | clean |
 | [oh-my-dsh](https://www.dsh.so/artifact/oh-my-dsh-14/) | 2 | 🟢 Low | 3 warning |
@@ -9660,7 +9662,7 @@
 | [dsh-newapi-video](https://www.dsh.so/artifact/dsh-newapi-video/) | 2 | 🟢 Low | 9 info |
 | [dsh-memory-fortress](https://www.dsh.so/artifact/dsh-memory-fortress/) | 2 | 🟢 Low | clean |
 | [dsh-antigravity](https://www.dsh.so/artifact/dsh-antigravity-3/) | 2 | 🟢 Low | 3 warning · 10 info |
-| [dsh-plugin-upgrade](https://www.dsh.so/artifact/dsh-plugin-upgrade/) | 2 | 🟢 Low | 3 warning · 4 info |
+| [dsh-plugin-upgrade](https://www.dsh.so/artifact/dsh-plugin-upgrade/) | 2 | 🟢 Low | clean |
 | [dsh-model-pricing](https://www.dsh.so/artifact/dsh-model-pricing/) | 2 | 🟢 Low | 6 info |
 | [dsh-context-assembler](https://www.dsh.so/artifact/dsh-context-assembler/) | 2 | 🟢 Low | 3 warning · 8 info |
 | [dsh-branch-inbox-guard](https://www.dsh.so/artifact/dsh-branch-inbox-guard/) | 2 | 🟢 Low | clean |
@@ -9707,7 +9709,7 @@
 | [@overact/dsh-context-management](https://www.dsh.so/artifact/dsh-context-management-2/) | 2 | 🟢 Low | clean |
 | [@mrbeandev/dsh-hypercompact](https://www.dsh.so/artifact/dsh-hypercompact/) | 2 | 🟢 Low | 5 info |
 | [@john-walks-slow/dsh-live2d-voice](https://www.dsh.so/artifact/dsh-live2d-voice/) | 2 | 🟢 Low | 1 warning · 6 info |
-| [@HERO476/dsh-sidecard-ask](https://www.dsh.so/artifact/dsh-sidecard-ask/) | 2 | 🟢 Low | 1 warning · 4 info |
+| [@HERO476/dsh-sidecard-ask](https://www.dsh.so/artifact/dsh-sidecard-ask/) | 2 | 🟢 Low | 1 warning · 5 info |
 | [@Barricadetrecharm99/ruvnet-ruflo](https://www.dsh.so/artifact/ruvnet-ruflo/) | 2 | 🟢 Low | 2 warning · 3 info |
 | [@callqh/dsh-codex-oauth](https://www.dsh.so/artifact/dsh-codex-oauth-5/) | 2 | 🟢 Low | clean |
 | [@Lyrissonare/dsh-preset-bridge](https://www.dsh.so/artifact/dsh-preset-bridge/) | 2 | 🟢 Low | 2 info |
@@ -11216,7 +11218,7 @@
 | [@JiangHuai24/dsh-free-ai](https://www.dsh.so/artifact/dsh-free-ai/) | 1 | 🟢 Low | 2 warning · 4 info |
 | [@yinsang0910-star/dsh-feishu](https://www.dsh.so/artifact/dsh-feishu-11/) | 1 | 🟢 Low | 3 warning · 19 info |
 | [@GIT121995/dsh-feiyu-wardrobe](https://www.dsh.so/artifact/dsh-feiyu-wardrobe/) | 1 | 🟢 Low | 1 warning · 1 info |
-| [@STofone/dsh-agent-roster](https://www.dsh.so/artifact/dsh-agent-roster/) | 1 | 🟢 Low | 4 info |
+| [@STofone/dsh-agent-roster](https://www.dsh.so/artifact/dsh-agent-roster/) | 1 | 🟢 Low | 1 warning · 3 info |
 | [@ggfgfgf-on/dsh-mdl-promptboost](https://www.dsh.so/artifact/dsh-mdl-promptboost/) | 1 | 🟢 Low | clean |
 | [@1368546410qq/dsh-video-skills](https://www.dsh.so/artifact/dsh-video-skills/) | 1 | 🟢 Low | 3 warning · 7 info |
 | [@Romebody/dsh-docx-format](https://www.dsh.so/artifact/dsh-docx-format/) | 1 | 🟢 Low | 1 warning · 3 info |
@@ -11225,6 +11227,7 @@
 | [@L-Shy-P/dsh-preset-manager](https://www.dsh.so/artifact/dsh-preset-manager-2/) | 1 | 🟢 Low | 5 warning · 3 info |
 | [@Feiyu180/dsh-ntr-plus](https://www.dsh.so/artifact/dsh-ntr-plus/) | 1 | 🟢 Low | clean |
 | [@taoqizhang55-code/stockproof](https://www.dsh.so/artifact/stockproof/) | 1 | 🟢 Low | 3 info |
+| [@qianbkk/aardio-windows-mcp](https://www.dsh.so/artifact/aardio-windows-mcp/) | 1 | 🟢 Low | 3 warning · 6 info |
 | [@Apzx7/dsh-prompt-templates](https://www.dsh.so/artifact/dsh-prompt-templates-2/) | 1 | 🟢 Low | 1 warning · 4 info |
 | [@745403lkh/dsh-ai-browser](https://www.dsh.so/artifact/dsh-ai-browser/) | 1 | 🟢 Low | 10 warning · 11 info |
 | [@jayhchen/dsh-cc-auto-memory](https://www.dsh.so/artifact/dsh-cc-auto-memory/) | 1 | 🟢 Low | 3 info |
@@ -11247,6 +11250,8 @@
 | [@Burns1028/dsh-plugin-project-mode](https://www.dsh.so/artifact/dsh-plugin-project-mode/) | 1 | 🟢 Low | clean |
 | [@Sakura025/dsh-skill-picker](https://www.dsh.so/artifact/dsh-skill-picker-4/) | 1 | 🟢 Low | 2 critical · 11 info |
 | [@ZZZ234234234/dsh-workbuddy-cny](https://www.dsh.so/artifact/dsh-workbuddy-cny/) | 1 | 🟢 Low | 1 warning · 7 info |
+| [@bychance6600/dsh-fish-river](https://www.dsh.so/artifact/dsh-fish-river/) | 1 | 🟢 Low | 3 info |
+| [@Lumivox-wiz/memory-lattice](https://www.dsh.so/artifact/memory-lattice/) | 1 | 🟢 Low | 1 warning · 4 info |
 | [dsh-tiered-approval](https://www.dsh.so/artifact/dsh-tiered-approval/) | 0 | 🟢 Low | clean |
 | [ContextGate](https://www.dsh.so/artifact/contextgate/) | 0 | 🟢 Low | clean |
 | [dsh-all-search](https://www.dsh.so/artifact/dsh-all-search/) | 0 | 🟢 Low | clean |
@@ -12616,7 +12621,7 @@
 | [@Kerberos255/dsh-lossless-context](https://www.dsh.so/artifact/dsh-lossless-context/) | 0 | 🟢 Low | 2 warning |
 | [@zi7tian/dsh-deepseek-billing-period](https://www.dsh.so/artifact/dsh-deepseek-billing-period/) | 0 | 🟢 Low | 2 info |
 | [@zhangyy0423/dsh-veripipe](https://www.dsh.so/artifact/dsh-veripipe/) | 0 | 🟢 Low | 1 info |
-| [@ckanner/dsh-subagent-codex-pro](https://www.dsh.so/artifact/dsh-subagent-codex-pro/) | 0 | 🟢 Low | 1 info |
+| [@ckanner/dsh-subagent-codex-pro](https://www.dsh.so/artifact/dsh-subagent-codex-pro/) | 0 | 🟢 Low | 1 warning · 2 info |
 | [@letterk/dsh-adhd-mode](https://www.dsh.so/artifact/dsh-adhd-mode/) | 0 | 🟢 Low | 2 info |
 | [@iBobbyTS/dsh-zcode-bridge](https://www.dsh.so/artifact/dsh-zcode-bridge-2/) | 0 | 🟢 Low | 7 info |
 | [@zongyanbai/dsh-context-continuum](https://www.dsh.so/artifact/dsh-context-continuum/) | 0 | 🟢 Low | clean |
@@ -12664,7 +12669,7 @@
 | [@Nesarf/TastyLineOut](https://www.dsh.so/artifact/tastylineout/) | 0 | 🟢 Low | 11 info |
 | [@wenh56884-wq/dsh-llm-workbuddy](https://www.dsh.so/artifact/dsh-llm-workbuddy-3/) | 0 | 🟢 Low | clean |
 | [@buaaflyaway/dsh-question-note](https://www.dsh.so/artifact/dsh-question-note/) | 0 | 🟢 Low | clean |
-| [@XuezuoYS/dsh-prompt-inject](https://www.dsh.so/artifact/dsh-prompt-inject-3/) | 0 | 🟢 Low | 2 warning · 1 info |
+| [@XuezuoYS/dsh-prompt-inject](https://www.dsh.so/artifact/dsh-prompt-inject-3/) | 0 | 🟢 Low | 3 info |
 | [@rangercd67/dsh-prompt-polish](https://www.dsh.so/artifact/dsh-prompt-polish-5/) | 0 | 🟢 Low | 2 info |
 | [@zyfgood/dsh-a2a](https://www.dsh.so/artifact/dsh-a2a-5/) | 0 | 🟢 Low | 1 warning · 6 info |
 | [@Shiro-Design-16/dsh-preset-mixed](https://www.dsh.so/artifact/dsh-preset-mixed/) | 0 | 🟢 Low | 4 warning · 3 info |
@@ -13241,7 +13246,7 @@
 | [@awawuming/dsh-model-hub](https://www.dsh.so/artifact/dsh-model-hub-2/) | 0 | 🟢 Low | 6 info |
 | [@LyaxZ/dsh-goodies](https://www.dsh.so/artifact/dsh-goodies/) | 0 | 🟢 Low | 4 info |
 | [@xystudio889/dsh-chatmode](https://www.dsh.so/artifact/dsh-chatmode/) | 0 | 🟢 Low | clean |
-| [@GooDAnDReaDY/dsh-ollama-cloud-provider](https://www.dsh.so/artifact/dsh-ollama-cloud-provider/) | 0 | 🟢 Low | 1 warning · 8 info |
+| [@GooDAnDReaDY/dsh-ollama-cloud-provider](https://www.dsh.so/artifact/dsh-ollama-cloud-provider/) | 0 | 🟢 Low | 1 warning · 9 info |
 | [@oxygenforce/dsh-agent-activity](https://www.dsh.so/artifact/dsh-agent-activity/) | 0 | 🟢 Low | 2 info |
 | [@SouthernSibyl/dsh-quick-prompt](https://www.dsh.so/artifact/dsh-quick-prompt/) | 0 | 🟢 Low | 2 info |
 | [@GunjanPatel359/dsh-tool-search](https://www.dsh.so/artifact/dsh-tool-search-3/) | 0 | 🟢 Low | clean |
@@ -13387,7 +13392,7 @@
 | [@dd2003-460/dsh-structured-output](https://www.dsh.so/artifact/dsh-structured-output/) | 0 | 🟢 Low | 2 warning · 4 info |
 | [@ztan4706/dsh-sensorium](https://www.dsh.so/artifact/dsh-sensorium/) | 0 | 🟢 Low | 9 info |
 | [@saibei404/dsh-prompt-optimize](https://www.dsh.so/artifact/dsh-prompt-optimize-4/) | 0 | 🟢 Low | 1 info |
-| [@kirkchinese/DSH-Recollect](https://www.dsh.so/artifact/dsh-recollect/) | 0 | 🟢 Low | 2 info |
+| [@kirkchinese/DSH-Recollect](https://www.dsh.so/artifact/dsh-recollect/) | 0 | 🟢 Low | clean |
 | [@Plyhi/dsh-explain-note](https://www.dsh.so/artifact/dsh-explain-note/) | 0 | 🟢 Low | 3 info |
 | [@ly14278/dsh-prompt-brief](https://www.dsh.so/artifact/dsh-prompt-brief/) | 0 | 🟢 Low | clean |
 | [@ShiLaiM/dsh-persona-L](https://www.dsh.so/artifact/dsh-persona-l/) | 0 | 🟢 Low | 1 info |
@@ -13504,7 +13509,7 @@
 | [@zy666946/dsh-heartbeat-inner](https://www.dsh.so/artifact/dsh-heartbeat-inner/) | 0 | 🟢 Low | 3 warning · 14 info |
 | [@keeptrue/dsh-work-team](https://www.dsh.so/artifact/dsh-work-team/) | 0 | 🟢 Low | 20 warning · 40 info |
 | [@xuguangyao/dsh-prompt-deck](https://www.dsh.so/artifact/dsh-prompt-deck/) | 0 | 🟢 Low | 2 info |
-| [@dadazhangn/dsh-prompt-snippets](https://www.dsh.so/artifact/dsh-prompt-snippets/) | 0 | 🟢 Low | 3 info |
+| [@dadazhangn/dsh-prompt-snippets](https://www.dsh.so/artifact/dsh-prompt-snippets/) | 0 | 🟢 Low | 2 warning · 4 info |
 | [@prophetcrab/dsh-comfyui](https://www.dsh.so/artifact/dsh-comfyui-5/) | 0 | 🟢 Low | 7 warning · 19 info |
 | [@flowfire/dsh-plugin-agent-groups](https://www.dsh.so/artifact/dsh-plugin-agent-groups/) | 0 | 🟢 Low | 6 info |
 | [@123panbingsen/dsh-agent-dispatch](https://www.dsh.so/artifact/dsh-agent-dispatch-4/) | 0 | 🟢 Low | 5 warning · 12 info |
@@ -13616,6 +13621,7 @@
 | [@yxie15022-debug/dsh-wife-memory](https://www.dsh.so/artifact/dsh-wife-memory/) | 0 | 🟢 Low | 1 info |
 | [@yuyu297/dsh-screenshot](https://www.dsh.so/artifact/dsh-screenshot-11/) | 0 | 🟢 Low | 1 warning · 3 info |
 | [@devloom1024/dsh-agent-team-model-selection](https://www.dsh.so/artifact/dsh-agent-team-model-selection/) | 0 | 🟢 Low | clean |
+| [@Y-King666/my-dsh-plugins](https://www.dsh.so/artifact/my-dsh-plugins-5/) | 0 | 🟢 Low | 9 info |
 | [@xushilianzhuren/dsh-self-audit](https://www.dsh.so/artifact/dsh-self-audit/) | 0 | 🟢 Low | clean |
 | [@bvbhu/dsh-as-one](https://www.dsh.so/artifact/dsh-as-one/) | 0 | 🟢 Low | clean |
 | [@elfgzp/dsh-llm-minimax](https://www.dsh.so/artifact/dsh-llm-minimax/) | 0 | 🟢 Low | 2 info |
@@ -13655,14 +13661,16 @@
 | [@jediliu005/dsh-fairy-zzz-for-jediliu](https://www.dsh.so/artifact/dsh-fairy-zzz-for-jediliu/) | 0 | 🟢 Low | 4 warning · 14 info |
 | [@liaoli-hero/dsh-prompt-plus](https://www.dsh.so/artifact/dsh-prompt-plus/) | 0 | 🟢 Low | 1 info |
 | [@JohnnnSinaaa/dsh-report-fix](https://www.dsh.so/artifact/dsh-report-fix/) | 0 | 🟢 Low | clean |
+| [@SFology/dsh-paper-reader](https://www.dsh.so/artifact/dsh-paper-reader-5/) | 0 | 🟢 Low | 10 warning · 19 info |
 | [@ender-candle/dsh-llm-pi-ai-image-offload](https://www.dsh.so/artifact/dsh-llm-pi-ai-image-offload/) | 0 | 🟢 Low | clean |
 | [@TianzeLuo/dsh-super-agent](https://www.dsh.so/artifact/dsh-super-agent/) | 0 | 🟢 Low | 4 info |
 | [@zgq0106/dsh-agent-session-tools](https://www.dsh.so/artifact/dsh-agent-session-tools/) | 0 | 🟢 Low | clean |
 | [@Ariakage/dsh-claude-effort-slider](https://www.dsh.so/artifact/dsh-claude-effort-slider-2/) | 0 | 🟢 Low | 3 info |
 | [@Ren-xing/dsh-audio-tools](https://www.dsh.so/artifact/dsh-audio-tools/) | 0 | 🟢 Low | 2 warning · 10 info |
 | [@Lumos-789/VoiceTranser](https://www.dsh.so/artifact/voicetranser/) | 0 | 🟢 Low | 1 warning · 1 info |
-| [@1129742588/dsh-memory-tiers](https://www.dsh.so/artifact/dsh-memory-tiers/) | 0 | 🟢 Low | 8 info |
+| [@1129742588/dsh-memory-tiers](https://www.dsh.so/artifact/dsh-memory-tiers/) | 0 | 🟢 Low | 1 warning · 9 info |
 | [@tynacity/dsh-balance-display](https://www.dsh.so/artifact/dsh-balance-display-5/) | 0 | 🟢 Low | 5 info |
+| [@aisubei/CHAJIAN](https://www.dsh.so/artifact/chajian/) | 0 | 🟢 Low | 3 warning · 14 info |
 | [@lucagiftzek/DSH-Idle-Watchdog](https://www.dsh.so/artifact/dsh-idle-watchdog/) | 0 | 🟢 Low | 1 warning · 9 info |
 | [@dshapp/dsh-claude-subscription](https://www.dsh.so/artifact/dsh-claude-subscription-3/) | 0 | 🟢 Low | 1 warning · 4 info |
 | [@guhanfei-ai/dsh-innersense](https://www.dsh.so/artifact/dsh-innersense/) | 0 | 🟢 Low | 8 info |
@@ -13682,6 +13690,7 @@
 | [@ousiqwq/dsh-soul-desk](https://www.dsh.so/artifact/dsh-soul-desk/) | 0 | 🟢 Low | 5 info |
 | [@266767398/lingshu-skill](https://www.dsh.so/artifact/lingshu-skill/) | 0 | 🟢 Low | 3 warning · 4 info |
 | [@Reyzhiai/dsh-memory-console](https://www.dsh.so/artifact/dsh-memory-console-2/) | 0 | 🟢 Low | 5 warning · 4 info |
+| [@hunmer/dsh-team-control](https://www.dsh.so/artifact/dsh-team-control/) | 0 | 🟢 Low | 2 warning · 7 info |
 | [@wooden-tan/dsh-team-autopilot](https://www.dsh.so/artifact/dsh-team-autopilot-2/) | 0 | 🟢 Low | clean |
 | [@YarXVI/dsh-npu](https://www.dsh.so/artifact/dsh-npu/) | 0 | 🟢 Low | 10 warning · 14 info |
 | [@xushilianzhuren/dsh-anti-degrade-core](https://www.dsh.so/artifact/dsh-anti-degrade-core/) | 0 | 🟢 Low | clean |
@@ -13708,8 +13717,13 @@
 | [@simular-ai/box-plugin](https://www.dsh.so/artifact/box-plugin/) | 0 | 🟢 Low | clean |
 | [@wjlfish/dsh-subscription-sim](https://www.dsh.so/artifact/dsh-subscription-sim/) | 0 | 🟢 Low | 3 info |
 | [@xiachuyoufeng/dsh-soul-evolve](https://www.dsh.so/artifact/dsh-soul-evolve/) | 0 | 🟢 Low | 1 info |
-| [@Limtide/dsh-agent-lab](https://www.dsh.so/artifact/dsh-agent-lab/) | 0 | 🟢 Low | 4 info |
-| [@yukimiracle/dsh-vision-capability](https://www.dsh.so/artifact/dsh-vision-capability/) | 0 | 🟢 Low | 3 info |
+| [@Limtide/dsh-agent-lab](https://www.dsh.so/artifact/dsh-agent-lab/) | 0 | 🟢 Low | 5 info |
+| [@yukimiracle/dsh-vision-capability](https://www.dsh.so/artifact/dsh-vision-capability/) | 0 | 🟢 Low | 2 info |
+| [@shendao325/dsh-freebridge](https://www.dsh.so/artifact/dsh-freebridge/) | 0 | 🟢 Low | 3 warning · 6 info |
+| [@5ysy/dsh-jingle-notch](https://www.dsh.so/artifact/dsh-jingle-notch/) | 0 | 🟢 Low | 4 warning · 9 info |
+| [@AKhasa9ov/reviewd](https://www.dsh.so/artifact/reviewd/) | 0 | 🟢 Low | clean |
+| [@alexkwok213/dsh-computer-use](https://www.dsh.so/artifact/dsh-computer-use-27/) | 0 | 🟢 Low | 1 critical · 5 warning · 7 info |
+| [@bingomu/readable-diagrams](https://www.dsh.so/artifact/readable-diagrams/) | 0 | 🟢 Low | clean |
 | [@Hmbown/Codewhale](https://www.dsh.so/artifact/codewhale/) | 41169 | unknown | — |
 | [@codewhale-hq/Codewhale](https://www.dsh.so/artifact/codewhale-2/) | 41169 | unknown | — |
 | [dsh-routing-suite](https://www.dsh.so/artifact/dsh-routing-suite-2/) | 6995 | unknown | clean |
@@ -13759,6 +13773,7 @@
 | [dsh-plugin-dev-skill](https://www.dsh.so/artifact/dsh-plugin-dev-skill/) | 2 | unknown | clean |
 | [dsh-codex-agent-bridge](https://www.dsh.so/artifact/dsh-codex-agent-bridge/) | 2 | unknown | clean |
 | [WAM-Framework](https://www.dsh.so/artifact/wam-framework/) | 2 | unknown | clean |
+| [dsh-qingagent](https://www.dsh.so/artifact/dsh-qingagent/) | 2 | unknown | clean |
 | [daily-sanxing](https://www.dsh.so/artifact/daily-sanxing/) | 2 | unknown | clean |
 | [dsh-pdb](https://www.dsh.so/artifact/dsh-pdb/) | 2 | unknown | clean |
 | [dsh-modellix-web-tools](https://www.dsh.so/artifact/dsh-modellix-web-tools/) | 2 | unknown | clean |
@@ -13789,10 +13804,9 @@
 | [@CurrentRajAdapt/Deepseek-Harness-2026](https://www.dsh.so/artifact/deepseek-harness-2026/) | 1 | unknown | clean |
 | [@aliez656/pre-optimization-audit](https://www.dsh.so/artifact/pre-optimization-audit/) | 1 | unknown | clean |
 | [@bugtakue/ronge-skill-studio](https://www.dsh.so/artifact/ronge-skill-studio/) | 1 | unknown | — |
-| [@qianbkk/aardio-windows-mcp](https://www.dsh.so/artifact/aardio-windows-mcp/) | 1 | unknown | — |
 | [@dz3197578117-lab/dsh-deepseek-web-image](https://www.dsh.so/artifact/dsh-deepseek-web-image/) | 1 | unknown | — |
-| [@bychance6600/dsh-fish-river](https://www.dsh.so/artifact/dsh-fish-river/) | 1 | unknown | — |
-| [@Lumivox-wiz/memory-lattice](https://www.dsh.so/artifact/memory-lattice/) | 1 | unknown | — |
+| [@rebornace/dsh-composer-enhancer](https://www.dsh.so/artifact/dsh-composer-enhancer/) | 1 | unknown | — |
+| [@rebornace/dsh-agent-enhancer](https://www.dsh.so/artifact/dsh-agent-enhancer/) | 1 | unknown | — |
 | [git-skills](https://www.dsh.so/artifact/git-skills/) | 0 | unknown | clean |
 | [Asian-Parents_agent-style](https://www.dsh.so/artifact/asian-parents-agent-style/) | 0 | unknown | clean |
 | [challenge-project-methodology](https://www.dsh.so/artifact/challenge-project-methodology/) | 0 | unknown | clean |
@@ -13920,21 +13934,13 @@
 | [@sunChargedd/dsh-mcp-skill-manager](https://www.dsh.so/artifact/dsh-mcp-skill-manager-2/) | 0 | unknown | — |
 | [@QIUZAIYOU/dsh-prompt-vault](https://www.dsh.so/artifact/dsh-prompt-vault-2/) | 0 | unknown | — |
 | [@Cantarella-Fisalia/langcontour](https://www.dsh.so/artifact/langcontour/) | 0 | unknown | — |
-| [@Y-King666/my-dsh-plugins](https://www.dsh.so/artifact/my-dsh-plugins-5/) | 0 | unknown | — |
 | [@2090003781/dsh-bridge-connector](https://www.dsh.so/artifact/dsh-bridge-connector/) | 0 | unknown | — |
 | [@xwtxbzz/dsh-proof](https://www.dsh.so/artifact/dsh-proof-4/) | 0 | unknown | — |
 | [@CIBUDAYI3906/dsh-prompt-snippets](https://www.dsh.so/artifact/dsh-prompt-snippets-2/) | 0 | unknown | — |
-| [@SFology/dsh-paper-reader](https://www.dsh.so/artifact/dsh-paper-reader-5/) | 0 | unknown | — |
 | [@waterfish111/dsh-glance](https://www.dsh.so/artifact/dsh-glance/) | 0 | unknown | — |
-| [@aisubei/CHAJIAN](https://www.dsh.so/artifact/chajian/) | 0 | unknown | — |
-| [@hunmer/dsh-team-control](https://www.dsh.so/artifact/dsh-team-control/) | 0 | unknown | — |
-| [@shendao325/dsh-freebridge](https://www.dsh.so/artifact/dsh-freebridge/) | 0 | unknown | — |
-| [@5ysy/dsh-jingle-notch](https://www.dsh.so/artifact/dsh-jingle-notch/) | 0 | unknown | — |
-| [@AKhasa9ov/reviewd](https://www.dsh.so/artifact/reviewd/) | 0 | unknown | — |
-| [@alexkwok213/dsh-computer-use](https://www.dsh.so/artifact/dsh-computer-use-27/) | 0 | unknown | — |
-| [@bingomu/readable-diagrams](https://www.dsh.so/artifact/readable-diagrams/) | 0 | unknown | — |
+| [@voltarenyah/dsh-prompt-note](https://www.dsh.so/artifact/dsh-prompt-note/) | 0 | unknown | — |
 
-## desktop — 4738 个
+## desktop — 4743 个
 
 | 插件 | 星级 | 风险 | 命中 |
 |---|---|---|---|
@@ -13961,6 +13967,7 @@
 | [dsh-desktop-pet](https://www.dsh.so/artifact/dsh-desktop-pet-2/) | 7 | 🟠 High | 1 critical · 1 warning · 5 info |
 | [@ZhaoAndy821/dsh-zcode-connector](https://www.dsh.so/artifact/dsh-zcode-connector/) | 7 | 🟠 High | 7 warning · 30 info |
 | [@muze63096/dsh-draw-plugin](https://www.dsh.so/artifact/dsh-draw-plugin/) | 7 | 🟠 High | 10 warning · 23 info |
+| [dsh-open-a2a-net](https://www.dsh.so/artifact/dsh-open-a2a-net/) | 6 | 🟠 High | clean |
 | [dsh-desk](https://www.dsh.so/artifact/dsh-desk-2/) | 5 | 🟠 High | 1 warning · 3 info |
 | [dsh-nuphus-mcp](https://www.dsh.so/artifact/dsh-nuphus-mcp/) | 5 | 🟠 High | 2 critical · 1 info |
 | [dsh-svn-tools](https://www.dsh.so/artifact/dsh-svn-tools/) | 5 | 🟠 High | 15 warning · 17 info |
@@ -14206,7 +14213,7 @@
 | [@mengge237-labs/dsh-model-priority](https://www.dsh.so/artifact/dsh-model-priority-2/) | 1 | 🟡 Medium | 6 warning · 11 info |
 | [@z1223473749/dsh-QiuYaTools](https://www.dsh.so/artifact/dsh-qiuyatools/) | 1 | 🟡 Medium | 2 info |
 | [@kangjiazhen/dsh-workbuddy-stack](https://www.dsh.so/artifact/dsh-workbuddy-stack/) | 1 | 🟡 Medium | 9 warning · 21 info |
-| [@111xjyuan/dsh-desktop-sidecar](https://www.dsh.so/artifact/dsh-desktop-sidecar/) | 1 | 🟡 Medium | 5 warning · 2 info |
+| [@111xjyuan/dsh-desktop-sidecar](https://www.dsh.so/artifact/dsh-desktop-sidecar/) | 1 | 🟡 Medium | 6 warning · 2 info |
 | [@summersummer-liu/dsh-su](https://www.dsh.so/artifact/dsh-su/) | 1 | 🟡 Medium | 1 critical · 2 warning · 6 info |
 | [@chiqianyushao/dsh-service-status](https://www.dsh.so/artifact/dsh-service-status/) | 1 | 🟡 Medium | 3 warning · 15 info |
 | [@Moosphan/dsh-qq-farm](https://www.dsh.so/artifact/dsh-qq-farm/) | 1 | 🟡 Medium | 11 warning · 29 info |
@@ -14318,8 +14325,8 @@
 | [@zirscard/dsh-macos-signfix](https://www.dsh.so/artifact/dsh-macos-signfix/) | 0 | 🟡 Medium | 8 critical · 1 warning · 3 info |
 | [@ILoveHAKU/dsh-dialog-fence](https://www.dsh.so/artifact/dsh-dialog-fence/) | 0 | 🟡 Medium | 7 warning · 14 info |
 | [@fishcg/dsh-airpod-control](https://www.dsh.so/artifact/dsh-airpod-control/) | 0 | 🟡 Medium | 6 warning · 11 info |
-| [@vlln/dsh-video2text](https://www.dsh.so/artifact/dsh-video2text/) | 0 | 🟡 Medium | 9 warning · 18 info |
-| [@lixiangdong122333/dsh-notify](https://www.dsh.so/artifact/dsh-notify-37/) | 0 | 🟡 Medium | 3 warning · 10 info |
+| [@vlln/dsh-video2text](https://www.dsh.so/artifact/dsh-video2text/) | 0 | 🟡 Medium | 8 warning · 17 info |
+| [@lixiangdong122333/dsh-notify](https://www.dsh.so/artifact/dsh-notify-37/) | 0 | 🟡 Medium | 2 warning · 11 info |
 | [@twoweeks1995/dsh-appdata-scanner](https://www.dsh.so/artifact/dsh-appdata-scanner/) | 0 | 🟡 Medium | 1 warning · 6 info |
 | [@1731988818/dsh-lan-remote](https://www.dsh.so/artifact/dsh-lan-remote/) | 0 | 🟡 Medium | 2 warning · 10 info |
 | [@zdd3143/dsh-vision-click](https://www.dsh.so/artifact/dsh-vision-click/) | 0 | 🟡 Medium | 4 warning · 3 info |
@@ -14746,7 +14753,6 @@
 | [dsh-office-tool](https://www.dsh.so/artifact/dsh-office-tool/) | 6 | 🟢 Low | clean |
 | [dsh-vibeos](https://www.dsh.so/artifact/dsh-vibeos/) | 6 | 🟢 Low | clean |
 | [dsh-md-quiz](https://www.dsh.so/artifact/dsh-md-quiz/) | 6 | 🟢 Low | 1 info |
-| [dsh-open-a2a-net](https://www.dsh.so/artifact/dsh-open-a2a-net/) | 6 | 🟢 Low | 5 info |
 | [dsh-message-editor](https://www.dsh.so/artifact/dsh-message-editor/) | 6 | 🟢 Low | clean |
 | [dsh-windows-shell-policy](https://www.dsh.so/artifact/dsh-windows-shell-policy/) | 6 | 🟢 Low | 6 info |
 | [dsh-plugin-proxy](https://www.dsh.so/artifact/dsh-plugin-proxy/) | 6 | 🟢 Low | 5 warning · 10 info |
@@ -14926,7 +14932,7 @@
 | [@gaoyian7251/dsh-window-state](https://www.dsh.so/artifact/dsh-window-state-2/) | 4 | 🟢 Low | 1 warning · 7 info |
 | [@playinginzzz/Fairy-DSH-compat](https://www.dsh.so/artifact/fairy-dsh-compat/) | 4 | 🟢 Low | 3 warning |
 | [@EvangeliMo/dsh-computer-use](https://www.dsh.so/artifact/dsh-computer-use-16/) | 4 | 🟢 Low | clean |
-| [@helloHub1212/dsh-windows-mcp](https://www.dsh.so/artifact/dsh-windows-mcp/) | 4 | 🟢 Low | 1 warning · 13 info |
+| [@helloHub1212/dsh-windows-mcp](https://www.dsh.so/artifact/dsh-windows-mcp/) | 4 | 🟢 Low | 1 warning · 17 info |
 | [@realguan/dsh-deepseek-chat-embed](https://www.dsh.so/artifact/dsh-deepseek-chat-embed/) | 4 | 🟢 Low | 1 warning · 8 info |
 | [@EvangeliMo/dsh-computer-use-mode](https://www.dsh.so/artifact/dsh-computer-use-mode/) | 4 | 🟢 Low | clean |
 | [@feely0208/deepwhale-desktop](https://www.dsh.so/artifact/deepwhale-desktop/) | 4 | 🟢 Low | 1 info |
@@ -14937,7 +14943,7 @@
 | [@The-Data-Galaxy/dsh-dpia-workbench](https://www.dsh.so/artifact/dsh-dpia-workbench/) | 4 | 🟢 Low | 2 info |
 | [@HAN-050917/dsh-plugin-dsweb-harness](https://www.dsh.so/artifact/dsh-plugin-dsweb-harness/) | 4 | 🟢 Low | 2 warning · 8 info |
 | [@ling-long-ling/dsh-novel-companion](https://www.dsh.so/artifact/dsh-novel-companion/) | 4 | 🟢 Low | 7 info |
-| [@EasonMWS/dsh-plugin-health](https://www.dsh.so/artifact/dsh-plugin-health-2/) | 4 | 🟢 Low | 1 warning · 2 info |
+| [@EasonMWS/dsh-plugin-health](https://www.dsh.so/artifact/dsh-plugin-health-2/) | 4 | 🟢 Low | 1 info |
 | [@drliuhuan/dsh-plugin-pwsh7](https://www.dsh.so/artifact/dsh-plugin-pwsh7/) | 4 | 🟢 Low | 3 warning · 17 info |
 | [@sbbbx/dsh-client-ui-webchat](https://www.dsh.so/artifact/dsh-client-ui-webchat/) | 4 | 🟢 Low | 1 critical |
 | [@ling-long-ling/dsh-novel-writer](https://www.dsh.so/artifact/dsh-novel-writer-3/) | 4 | 🟢 Low | 7 info |
@@ -15120,7 +15126,7 @@
 | [@theskywilldawn/dsh-stamina-pet](https://www.dsh.so/artifact/dsh-stamina-pet/) | 3 | 🟢 Low | 4 warning · 8 info |
 | [@arrow1031-dev/dsh-qq-bot](https://www.dsh.so/artifact/dsh-qq-bot-7/) | 3 | 🟢 Low | clean |
 | [@DRAG0NM/Pare-DSH](https://www.dsh.so/artifact/pare-dsh/) | 3 | 🟢 Low | 3 warning · 4 info |
-| [@LiangshouX/dsh-ide-workbench](https://www.dsh.so/artifact/dsh-ide-workbench/) | 3 | 🟢 Low | 3 warning · 3 info |
+| [@LiangshouX/dsh-ide-workbench](https://www.dsh.so/artifact/dsh-ide-workbench/) | 3 | 🟢 Low | clean |
 | [@longge1213812138/dsh-workbuddy-connect](https://www.dsh.so/artifact/dsh-workbuddy-connect-5/) | 3 | 🟢 Low | 4 info |
 | [@zzsszz1122/dsh-agnes-media](https://www.dsh.so/artifact/dsh-agnes-media-2/) | 3 | 🟢 Low | 3 warning · 11 info |
 | [@a740411040/dsh-assist](https://www.dsh.so/artifact/dsh-assist/) | 3 | 🟢 Low | 3 info |
@@ -15300,6 +15306,7 @@
 | [dsh-vsc](https://www.dsh.so/artifact/dsh-vsc-2/) | 2 | 🟢 Low | 1 warning · 5 info |
 | [dsh-power-xc](https://www.dsh.so/artifact/dsh-power-xc/) | 2 | 🟢 Low | 5 warning · 7 info |
 | [dsh-flyout-sidebar](https://www.dsh.so/artifact/dsh-flyout-sidebar/) | 2 | 🟢 Low | clean |
+| [dsh-file-manager](https://www.dsh.so/artifact/dsh-file-manager/) | 2 | 🟢 Low | clean |
 | [dsh-h-v1](https://www.dsh.so/artifact/dsh-h-v1/) | 2 | 🟢 Low | 1 warning · 5 info |
 | [dsh-port-inspector](https://www.dsh.so/artifact/dsh-port-inspector/) | 2 | 🟢 Low | clean |
 | [dsh-sidebar](https://www.dsh.so/artifact/dsh-sidebar-3/) | 2 | 🟢 Low | 3 info |
@@ -15346,7 +15353,7 @@
 | [@Hnqhj/dsh-library](https://www.dsh.so/artifact/dsh-library-2/) | 2 | 🟢 Low | 1 warning · 6 info |
 | [@BangBang-03/dsh-client-ui-quote](https://www.dsh.so/artifact/dsh-client-ui-quote-2/) | 2 | 🟢 Low | clean |
 | [@WovenJunct/dsh-plugin-power-button](https://www.dsh.so/artifact/dsh-plugin-power-button/) | 2 | 🟢 Low | 2 warning · 11 info |
-| [@day-day-dream/dsh-page-refresh](https://www.dsh.so/artifact/dsh-page-refresh/) | 2 | 🟢 Low | 1 warning · 7 info |
+| [@day-day-dream/dsh-page-refresh](https://www.dsh.so/artifact/dsh-page-refresh/) | 2 | 🟢 Low | 2 warning · 8 info |
 | [@gollasmari87-commits/dsh-whale-voice](https://www.dsh.so/artifact/dsh-whale-voice/) | 2 | 🟢 Low | 4 info |
 | [@ZHOU-ZHIZHEN/dsh-terminal-context](https://www.dsh.so/artifact/dsh-terminal-context/) | 2 | 🟢 Low | 2 warning · 7 info |
 | [@cckbc/dsh-session-recycle-bin](https://www.dsh.so/artifact/dsh-session-recycle-bin/) | 2 | 🟢 Low | 5 info |
@@ -15436,7 +15443,7 @@
 | [@KouzakiUmi/dsh-hindsight-gui](https://www.dsh.so/artifact/dsh-hindsight-gui/) | 2 | 🟢 Low | 6 warning · 16 info |
 | [@hennysky/dsh-notch](https://www.dsh.so/artifact/dsh-notch-2/) | 2 | 🟢 Low | 6 warning · 7 info |
 | [@Alice-Marx/dsh-boot-animation](https://www.dsh.so/artifact/dsh-boot-animation-2/) | 2 | 🟢 Low | 7 info |
-| [@fellow99/dsh-desktop-ark](https://www.dsh.so/artifact/dsh-desktop-ark/) | 2 | 🟢 Low | 1 info |
+| [@fellow99/dsh-desktop-ark](https://www.dsh.so/artifact/dsh-desktop-ark/) | 2 | 🟢 Low | 1 warning · 3 info |
 | [@MuQY1818/ds-bot-mobile-app](https://www.dsh.so/artifact/ds-bot-mobile-app/) | 2 | 🟢 Low | 1 info |
 | [@poliucode/dsh-balance](https://www.dsh.so/artifact/dsh-balance-34/) | 2 | 🟢 Low | 1 warning · 3 info |
 | [@hongxin-y/codex-pet-Astra-Yao](https://www.dsh.so/artifact/codex-pet-astra-yao/) | 2 | 🟢 Low | 1 warning · 9 info |
@@ -15455,7 +15462,7 @@
 | [@Gusheng-GS/dsh-desktop-alerts](https://www.dsh.so/artifact/dsh-desktop-alerts/) | 2 | 🟢 Low | 8 warning · 11 info |
 | [@Dofang-C/dsh-file-integrity-check](https://www.dsh.so/artifact/dsh-file-integrity-check/) | 2 | 🟢 Low | 1 warning · 8 info |
 | [@gosomea/dsh-sidecar-conversation](https://www.dsh.so/artifact/dsh-sidecar-conversation/) | 2 | 🟢 Low | clean |
-| [@RayrunOS/dsh-rayrun-computer](https://www.dsh.so/artifact/dsh-rayrun-computer/) | 2 | 🟢 Low | 3 critical · 3 warning · 23 info |
+| [@RayrunOS/dsh-rayrun-computer](https://www.dsh.so/artifact/dsh-rayrun-computer/) | 2 | 🟢 Low | 3 critical · 3 warning · 16 info |
 | [@c4i890/dsh-wetflow](https://www.dsh.so/artifact/dsh-wetflow/) | 2 | 🟢 Low | clean |
 | [@easychen/dsh-workspace-recent-sort](https://www.dsh.so/artifact/dsh-workspace-recent-sort/) | 2 | 🟢 Low | 2 info |
 | [@han8421/dsh-desktop-ball](https://www.dsh.so/artifact/dsh-desktop-ball/) | 2 | 🟢 Low | 3 warning · 3 info |
@@ -16373,6 +16380,7 @@
 | [@VictorKozachek/dsh-user-code-block](https://www.dsh.so/artifact/dsh-user-code-block/) | 1 | 🟢 Low | 2 warning |
 | [@seally-web/dsh-matlab-runner](https://www.dsh.so/artifact/dsh-matlab-runner/) | 1 | 🟢 Low | 4 warning · 15 info |
 | [@waspqj/dsh-study-mode](https://www.dsh.so/artifact/dsh-study-mode/) | 1 | 🟢 Low | 1 warning · 11 info |
+| [@qianbkk/aardio-windows-mcp](https://www.dsh.so/artifact/aardio-windows-mcp/) | 1 | 🟢 Low | 3 warning · 6 info |
 | [@yashua233/dsh-restart-yashua](https://www.dsh.so/artifact/dsh-restart-yashua/) | 1 | 🟢 Low | 8 warning · 12 info |
 | [@lolitakawayi/dsh-harness-autostart](https://www.dsh.so/artifact/dsh-harness-autostart/) | 1 | 🟢 Low | 2 warning · 5 info |
 | [@southcul/dsh-gpt-image-playground](https://www.dsh.so/artifact/dsh-gpt-image-playground/) | 1 | 🟢 Low | 7 info |
@@ -16400,7 +16408,8 @@
 | [@kangjiazhen/workbuddy2everything](https://www.dsh.so/artifact/workbuddy2everything/) | 1 | 🟢 Low | 18 warning · 44 info |
 | [@TongPeng-1/dsh-video-understanding](https://www.dsh.so/artifact/dsh-video-understanding/) | 1 | 🟢 Low | clean |
 | [@ownduck/dsh-skill-experts](https://www.dsh.so/artifact/dsh-skill-experts/) | 1 | 🟢 Low | clean |
-| [@ownduck/dsh-custom-env](https://www.dsh.so/artifact/dsh-custom-env/) | 1 | 🟢 Low | clean |
+| [@ownduck/dsh-custom-env](https://www.dsh.so/artifact/dsh-custom-env/) | 1 | 🟢 Low | 1 warning |
+| [@sergey-akhalkov/dsh-setup](https://www.dsh.so/artifact/dsh-setup-4/) | 1 | 🟢 Low | clean |
 | [@wang111928/dsh-huawei-connect](https://www.dsh.so/artifact/dsh-huawei-connect/) | 1 | 🟢 Low | 7 warning · 18 info |
 | [@linglanxin/codex-dsh-bridge](https://www.dsh.so/artifact/codex-dsh-bridge-5/) | 1 | 🟢 Low | 1 critical · 2 warning · 3 info |
 | [@lubenkov/dsh-pajama-whale](https://www.dsh.so/artifact/dsh-pajama-whale/) | 1 | 🟢 Low | clean |
@@ -16408,13 +16417,17 @@
 | [@YokosWY/dsh-guard](https://www.dsh.so/artifact/dsh-guard-3/) | 1 | 🟢 Low | 5 info |
 | [@tan000tan/dsh-solidworks](https://www.dsh.so/artifact/dsh-solidworks-2/) | 1 | 🟢 Low | clean |
 | [@jkrhug/dsh-easyrestart](https://www.dsh.so/artifact/dsh-easyrestart/) | 1 | 🟢 Low | 3 info |
-| [@OldQin-Aurora001/portwrench](https://www.dsh.so/artifact/portwrench/) | 1 | 🟢 Low | 6 warning · 8 info |
-| [@TLEWA/dsh-sidebar-row-menu](https://www.dsh.so/artifact/dsh-sidebar-row-menu/) | 1 | 🟢 Low | 2 warning · 7 info |
+| [@cmm00100/dsh-autocad-bridge](https://www.dsh.so/artifact/dsh-autocad-bridge/) | 1 | 🟢 Low | 2 warning · 8 info |
+| [@OldQin-Aurora001/portwrench](https://www.dsh.so/artifact/portwrench/) | 1 | 🟢 Low | 7 warning · 9 info |
+| [@TLEWA/dsh-sidebar-row-menu](https://www.dsh.so/artifact/dsh-sidebar-row-menu/) | 1 | 🟢 Low | 2 warning · 12 info |
 | [@CorgiCorner/bisibility-dsh-plugin](https://www.dsh.so/artifact/bisibility-dsh-plugin/) | 1 | 🟢 Low | 2 warning · 11 info |
 | [@BH8GCJ/dsh-xp-luna](https://www.dsh.so/artifact/dsh-xp-luna/) | 1 | 🟢 Low | 7 info |
 | [@Sunday530/dsh-sidebar-panel-collapse](https://www.dsh.so/artifact/dsh-sidebar-panel-collapse/) | 1 | 🟢 Low | 3 info |
 | [@ZhongYiSS/body-of-fish](https://www.dsh.so/artifact/body-of-fish/) | 1 | 🟢 Low | clean |
 | [@ZZZ234234234/dsh-workbuddy-cny](https://www.dsh.so/artifact/dsh-workbuddy-cny/) | 1 | 🟢 Low | 1 warning · 7 info |
+| [@mxw0808/dsh-cookie-guard](https://www.dsh.so/artifact/dsh-cookie-guard-6/) | 1 | 🟢 Low | 1 warning · 1 info |
+| [@qyy2005/dsh-session-trash](https://www.dsh.so/artifact/dsh-session-trash-10/) | 1 | 🟢 Low | 3 info |
+| [@Lumivox-wiz/memory-lattice](https://www.dsh.so/artifact/memory-lattice/) | 1 | 🟢 Low | 1 warning · 4 info |
 | [dsh-desktop-window](https://www.dsh.so/artifact/dsh-desktop-window/) | 0 | 🟢 Low | 2 warning · 3 info |
 | [dsh-toolbelt](https://www.dsh.so/artifact/dsh-toolbelt/) | 0 | 🟢 Low | 5 info |
 | [deepseek-harness-desktop](https://www.dsh.so/artifact/deepseek-harness-desktop-4/) | 0 | 🟢 Low | clean |
@@ -16875,7 +16888,7 @@
 | [dsh-localnotify](https://www.dsh.so/artifact/dsh-localnotify/) | 0 | 🟢 Low | 2 info |
 | [dsh-theme-win98](https://www.dsh.so/artifact/dsh-theme-win98/) | 0 | 🟢 Low | 3 info |
 | [dsh-token-stats](https://www.dsh.so/artifact/dsh-token-stats-16/) | 0 | 🟢 Low | 7 info |
-| [dsh-catalog](https://www.dsh.so/artifact/dsh-catalog/) | 0 | 🟢 Low | 2 info |
+| [dsh-catalog](https://www.dsh.so/artifact/dsh-catalog/) | 0 | 🟢 Low | 3 info |
 | [dsh-web-verify-panel](https://www.dsh.so/artifact/dsh-web-verify-panel/) | 0 | 🟢 Low | 3 warning · 7 info |
 | [dsh-vision-toolkit-windows-edge](https://www.dsh.so/artifact/dsh-vision-toolkit-windows-edge/) | 0 | 🟢 Low | 9 info |
 | [dsh-plugin-better-plan](https://www.dsh.so/artifact/dsh-plugin-better-plan/) | 0 | 🟢 Low | clean |
@@ -18127,7 +18140,7 @@
 | [@waterc07/dsh-background](https://www.dsh.so/artifact/dsh-background-7/) | 0 | 🟢 Low | 6 info |
 | [@Dax233/dsh-sidebar-ux](https://www.dsh.so/artifact/dsh-sidebar-ux/) | 0 | 🟢 Low | clean |
 | [@yeerock/deepseek-harness-remote-control](https://www.dsh.so/artifact/deepseek-harness-remote-control/) | 0 | 🟢 Low | clean |
-| [@brantshin/dsh-hotkey-enhance](https://www.dsh.so/artifact/dsh-hotkey-enhance/) | 0 | 🟢 Low | 2 info |
+| [@brantshin/dsh-hotkey-enhance](https://www.dsh.so/artifact/dsh-hotkey-enhance/) | 0 | 🟢 Low | 3 info |
 | [@feely0208/dsh-sidebar-compact](https://www.dsh.so/artifact/dsh-sidebar-compact/) | 0 | 🟢 Low | clean |
 | [@yinghan-123/dsh-quit](https://www.dsh.so/artifact/dsh-quit/) | 0 | 🟢 Low | 2 warning · 7 info |
 | [@waterc07/dsh-interaction-notify](https://www.dsh.so/artifact/dsh-interaction-notify/) | 0 | 🟢 Low | 2 warning · 14 info |
@@ -18167,7 +18180,7 @@
 | [@Elefseus/dsh-default-workspace](https://www.dsh.so/artifact/dsh-default-workspace-2/) | 0 | 🟢 Low | 1 warning · 4 info |
 | [@Artificialimbecile/dsh-whale-chat](https://www.dsh.so/artifact/dsh-whale-chat/) | 0 | 🟢 Low | 1 warning · 7 info |
 | [@binbin-QAQ/BiliMemory](https://www.dsh.so/artifact/bilimemory/) | 0 | 🟢 Low | 5 warning · 18 info |
-| [@Hongcheng-LI/dsh-magpie](https://www.dsh.so/artifact/dsh-magpie/) | 0 | 🟢 Low | 1 warning · 9 info |
+| [@Hongcheng-LI/dsh-magpie](https://www.dsh.so/artifact/dsh-magpie/) | 0 | 🟢 Low | 2 warning · 11 info |
 | [@Nina0-0/dsh-persona-skill-kit](https://www.dsh.so/artifact/dsh-persona-skill-kit/) | 0 | 🟢 Low | 12 info |
 | [@QDNBD/dsh-panel-pins](https://www.dsh.so/artifact/dsh-panel-pins/) | 0 | 🟢 Low | 5 info |
 | [@Wldeinsamkeit/pixel-whale](https://www.dsh.so/artifact/pixel-whale/) | 0 | 🟢 Low | clean |
@@ -18230,7 +18243,7 @@
 | [@Alumos/dsh-session-cleaner](https://www.dsh.so/artifact/dsh-session-cleaner-10/) | 0 | 🟢 Low | 2 info |
 | [@hisence999/dsh-computer-use](https://www.dsh.so/artifact/dsh-computer-use-24/) | 0 | 🟢 Low | 5 warning · 9 info |
 | [@JunKoProject/dsh-read-book](https://www.dsh.so/artifact/dsh-read-book/) | 0 | 🟢 Low | 5 info |
-| [@DEVbyQIN/dsh-sidebar-shortcuts](https://www.dsh.so/artifact/dsh-sidebar-shortcuts/) | 0 | 🟢 Low | 3 warning · 8 info |
+| [@DEVbyQIN/dsh-sidebar-shortcuts](https://www.dsh.so/artifact/dsh-sidebar-shortcuts/) | 0 | 🟢 Low | 1 info |
 | [@puthead/dsh-net-inspector](https://www.dsh.so/artifact/dsh-net-inspector/) | 0 | 🟢 Low | 3 warning · 12 info |
 | [@Yo1ick/dsh-mac-access](https://www.dsh.so/artifact/dsh-mac-access/) | 0 | 🟢 Low | 1 warning |
 | [@Re5tart/dsh-netqos](https://www.dsh.so/artifact/dsh-netqos/) | 0 | 🟢 Low | 2 warning · 2 info |
@@ -18238,9 +18251,9 @@
 | [@ds-hu/dsh-collaborative-clarity](https://www.dsh.so/artifact/dsh-collaborative-clarity/) | 0 | 🟢 Low | 1 warning · 2 info |
 | [@Plong-RF/dsh-turn-notify](https://www.dsh.so/artifact/dsh-turn-notify-5/) | 0 | 🟢 Low | 1 warning · 2 info |
 | [@adamxu-git/dsh-ping-macos](https://www.dsh.so/artifact/dsh-ping-macos/) | 0 | 🟢 Low | 1 warning · 4 info |
-| [@HCQM/dsh-session-merge](https://www.dsh.so/artifact/dsh-session-merge-2/) | 0 | 🟢 Low | 1 warning · 1 info |
+| [@HCQM/dsh-session-merge](https://www.dsh.so/artifact/dsh-session-merge-2/) | 0 | 🟢 Low | 4 warning · 3 info |
 | [@Akillll-DuoHe/dsh-resource-center](https://www.dsh.so/artifact/dsh-resource-center/) | 0 | 🟢 Low | clean |
-| [@Moyumole/dsh-plugin-updates](https://www.dsh.so/artifact/dsh-plugin-updates-2/) | 0 | 🟢 Low | 1 info |
+| [@Moyumole/dsh-plugin-updates](https://www.dsh.so/artifact/dsh-plugin-updates-2/) | 0 | 🟢 Low | 2 info |
 | [@solstice621/dsh-conversation-cost](https://www.dsh.so/artifact/dsh-conversation-cost-4/) | 0 | 🟢 Low | 8 info |
 | [@Ezerruier/dsh-matlab-feedback](https://www.dsh.so/artifact/dsh-matlab-feedback/) | 0 | 🟢 Low | 1 warning · 1 info |
 | [@lswang9/dsh-kimi-control](https://www.dsh.so/artifact/dsh-kimi-control/) | 0 | 🟢 Low | 5 info |
@@ -18302,7 +18315,7 @@
 | [@Siselea/dsh-motrix-download](https://www.dsh.so/artifact/dsh-motrix-download/) | 0 | 🟢 Low | 1 warning · 8 info |
 | [@Ebony-Vinyl/dsh-augment](https://www.dsh.so/artifact/dsh-augment/) | 0 | 🟢 Low | 8 info |
 | [@yeahmahao/dsh-fish-notes](https://www.dsh.so/artifact/dsh-fish-notes/) | 0 | 🟢 Low | 5 info |
-| [@Doya16/dsh-shorekeeper](https://www.dsh.so/artifact/dsh-shorekeeper/) | 0 | 🟢 Low | 1 warning · 5 info |
+| [@Doya16/dsh-shorekeeper](https://www.dsh.so/artifact/dsh-shorekeeper/) | 0 | 🟢 Low | 1 warning · 6 info |
 | [@stellar-dream/dsh-memo-guojc](https://www.dsh.so/artifact/dsh-memo-guojc/) | 0 | 🟢 Low | 8 info |
 | [@s0meb0dy3/dsh-scratch-workspace](https://www.dsh.so/artifact/dsh-scratch-workspace/) | 0 | 🟢 Low | 2 warning · 4 info |
 | [@R-roker315/dsh-flowforge](https://www.dsh.so/artifact/dsh-flowforge/) | 0 | 🟢 Low | 1 info |
@@ -18328,7 +18341,7 @@
 | [@angls4/dsh-window-drag](https://www.dsh.so/artifact/dsh-window-drag/) | 0 | 🟢 Low | clean |
 | [@xdx888999/dsh-asc-studio](https://www.dsh.so/artifact/dsh-asc-studio/) | 0 | 🟢 Low | 1 warning |
 | [@Jimesarrice/claude-pet-dsh](https://www.dsh.so/artifact/claude-pet-dsh/) | 0 | 🟢 Low | 1 warning · 4 info |
-| [@QIUZAIYOU/dsh-workspace-control](https://www.dsh.so/artifact/dsh-workspace-control/) | 0 | 🟢 Low | 2 warning · 4 info |
+| [@QIUZAIYOU/dsh-workspace-control](https://www.dsh.so/artifact/dsh-workspace-control/) | 0 | 🟢 Low | 2 warning · 5 info |
 | [@3542967095/dsh-session-delete](https://www.dsh.so/artifact/dsh-session-delete-54/) | 0 | 🟢 Low | 7 info |
 | [@Tracest/dsh-session-inbox](https://www.dsh.so/artifact/dsh-session-inbox/) | 0 | 🟢 Low | 4 info |
 | [@cnHuaShao/dsh-remote-server-manager](https://www.dsh.so/artifact/dsh-remote-server-manager/) | 0 | 🟢 Low | 1 critical · 9 info |
@@ -18370,13 +18383,13 @@
 | [@1207291706/dsh-restart-foot](https://www.dsh.so/artifact/dsh-restart-foot/) | 0 | 🟢 Low | 2 warning · 7 info |
 | [@xkzm123/dsh-browser-bridge](https://www.dsh.so/artifact/dsh-browser-bridge-4/) | 0 | 🟢 Low | 1 warning · 3 info |
 | [@southcul/demian-trade-suite-dsh-plugin](https://www.dsh.so/artifact/demian-trade-suite-dsh-plugin/) | 0 | 🟢 Low | clean |
-| [@bloodarea/dsh-pets](https://www.dsh.so/artifact/dsh-pets-4/) | 0 | 🟢 Low | 6 info |
+| [@bloodarea/dsh-pets](https://www.dsh.so/artifact/dsh-pets-4/) | 0 | 🟢 Low | 1 warning · 3 info |
 | [@ZhiyingLi-Leo/dsh-zotero-research](https://www.dsh.so/artifact/dsh-zotero-research/) | 0 | 🟢 Low | 1 warning · 2 info |
 | [@xiazhiyehuo/dsh-dsgirl](https://www.dsh.so/artifact/dsh-dsgirl/) | 0 | 🟢 Low | 4 warning · 8 info |
 | [@yueyexiayu/dsh-tongji](https://www.dsh.so/artifact/dsh-tongji/) | 0 | 🟢 Low | 1 info |
 | [@Yu-jianhai/dsh-apple-hig](https://www.dsh.so/artifact/dsh-apple-hig/) | 0 | 🟢 Low | 2 warning · 3 info |
 | [@liqiangai/dsh-tts-web](https://www.dsh.so/artifact/dsh-tts-web/) | 0 | 🟢 Low | 2 warning · 14 info |
-| [@huangxiaoliang/deepclean-mydisk-plugin](https://www.dsh.so/artifact/deepclean-mydisk-plugin/) | 0 | 🟢 Low | 7 warning · 14 info |
+| [@huangxiaoliang/deepclean-mydisk-plugin](https://www.dsh.so/artifact/deepclean-mydisk-plugin/) | 0 | 🟢 Low | 7 warning · 11 info |
 | [@llr-sketch/dsh-live-preview](https://www.dsh.so/artifact/dsh-live-preview-2/) | 0 | 🟢 Low | 23 warning · 21 info |
 | [@kongbaiwin/dsh-cookie-guard](https://www.dsh.so/artifact/dsh-cookie-guard-4/) | 0 | 🟢 Low | 2 warning · 6 info |
 | [@dududreamer/dsh-cookie-janitor](https://www.dsh.so/artifact/dsh-cookie-janitor/) | 0 | 🟢 Low | 1 info |
@@ -18392,6 +18405,7 @@
 | [@zhxnix/dsh-madedown](https://www.dsh.so/artifact/dsh-madedown/) | 0 | 🟢 Low | 4 warning · 12 info |
 | [@Lumos-789/VoiceTranser](https://www.dsh.so/artifact/voicetranser/) | 0 | 🟢 Low | 1 warning · 1 info |
 | [@flyingludens/dsh-skin-collection](https://www.dsh.so/artifact/dsh-skin-collection-2/) | 0 | 🟢 Low | 3 info |
+| [@aisubei/CHAJIAN](https://www.dsh.so/artifact/chajian/) | 0 | 🟢 Low | 3 warning · 14 info |
 | [@scarf1985566475-cloud/dsh-voice](https://www.dsh.so/artifact/dsh-voice-20/) | 0 | 🟢 Low | 1 warning · 6 info |
 | [@kongbai-chao/dsh-plugin-whale-skin](https://www.dsh.so/artifact/dsh-plugin-whale-skin/) | 0 | 🟢 Low | clean |
 | [@proletari/shenshen-codex-companion](https://www.dsh.so/artifact/shenshen-codex-companion/) | 0 | 🟢 Low | 4 info |
@@ -18408,6 +18422,7 @@
 | [@TZYCeng/dsh-model-visibility](https://www.dsh.so/artifact/dsh-model-visibility-2/) | 0 | 🟢 Low | 1 warning · 4 info |
 | [@jan0107/dsh-compact-window](https://www.dsh.so/artifact/dsh-compact-window/) | 0 | 🟢 Low | 1 warning · 6 info |
 | [@Natte/dsh-sidebar-todo](https://www.dsh.so/artifact/dsh-sidebar-todo/) | 0 | 🟢 Low | 2 info |
+| [@novaeth/dsh-workbench](https://www.dsh.so/artifact/dsh-workbench-15/) | 0 | 🟢 Low | clean |
 | [@jusong/dsh-codex-pets](https://www.dsh.so/artifact/dsh-codex-pets/) | 0 | 🟢 Low | 1 warning |
 | [@Haitang-Hub/dsh-3d-director-desk](https://www.dsh.so/artifact/dsh-3d-director-desk/) | 0 | 🟢 Low | 7 warning · 26 info |
 | [@Haitang-Hub/dsh-infinite-canvas](https://www.dsh.so/artifact/dsh-infinite-canvas-2/) | 0 | 🟢 Low | 1 warning · 1 info |
@@ -18445,10 +18460,12 @@
 | [@liyuhan7/dsh-phone-mirror](https://www.dsh.so/artifact/dsh-phone-mirror/) | 0 | 🟢 Low | 3 warning · 23 info |
 | [@wuxiaosong10/dsh-lotm-sequence-atlas](https://www.dsh.so/artifact/dsh-lotm-sequence-atlas/) | 0 | 🟢 Low | 2 info |
 | [@tianxiaz/dsh-recent-sessions](https://www.dsh.so/artifact/dsh-recent-sessions-6/) | 0 | 🟢 Low | 3 info |
+| [@hyzszyh/dsh-chem](https://www.dsh.so/artifact/dsh-chem-2/) | 0 | 🟢 Low | clean |
 | [@Lovenndme/dsh-command-context](https://www.dsh.so/artifact/dsh-command-context/) | 0 | 🟢 Low | 1 info |
 | [@nomxy/dsh-workspace-resizer](https://www.dsh.so/artifact/dsh-workspace-resizer/) | 0 | 🟢 Low | 3 info |
 | [@Evil-Wideplain/kanbanniang](https://www.dsh.so/artifact/kanbanniang/) | 0 | 🟢 Low | clean |
 | [@ltfysl/dsh-git-workbench](https://www.dsh.so/artifact/dsh-git-workbench-4/) | 0 | 🟢 Low | 5 warning · 5 info |
+| [@Yuki-cutesnow/dsh-cookie-guard](https://www.dsh.so/artifact/dsh-cookie-guard-5/) | 0 | 🟢 Low | 4 warning · 5 info |
 | [@zhiwuli0228/dsh-env-manager](https://www.dsh.so/artifact/dsh-env-manager-2/) | 0 | 🟢 Low | clean |
 | [@99galaxy/dsh-turn-notify](https://www.dsh.so/artifact/dsh-turn-notify-6/) | 0 | 🟢 Low | 1 info |
 | [@junjundesk/dsh-workspace-pins](https://www.dsh.so/artifact/dsh-workspace-pins/) | 0 | 🟢 Low | 3 info |
@@ -18469,7 +18486,7 @@
 | [@devzer0o0/dsh-grok-buddy](https://www.dsh.so/artifact/dsh-grok-buddy/) | 0 | 🟢 Low | 2 info |
 | [@Charles516z/dsh-win-pronounce](https://www.dsh.so/artifact/dsh-win-pronounce/) | 0 | 🟢 Low | 2 warning · 5 info |
 | [@Zhuang-YiQing/dsh-search-outline](https://www.dsh.so/artifact/dsh-search-outline/) | 0 | 🟢 Low | 1 info |
-| [@astephengoo-arch/dsh-task-deck](https://www.dsh.so/artifact/dsh-task-deck/) | 0 | 🟢 Low | 3 info |
+| [@astephengoo-arch/dsh-task-deck](https://www.dsh.so/artifact/dsh-task-deck/) | 0 | 🟢 Low | 1 warning · 3 info |
 | [@4444Hao/qiaodoc-dsh](https://www.dsh.so/artifact/qiaodoc-dsh/) | 0 | 🟢 Low | 1 warning · 1 info |
 | [@Joker2377/dsh-taskbar-status](https://www.dsh.so/artifact/dsh-taskbar-status/) | 0 | 🟢 Low | 2 info |
 | [@UniMars/dsh-whale-widget-dock](https://www.dsh.so/artifact/dsh-whale-widget-dock/) | 0 | 🟢 Low | 3 info |
@@ -18478,6 +18495,12 @@
 | [@zzz123123lll/workflow-canvas-sidebar](https://www.dsh.so/artifact/workflow-canvas-sidebar/) | 0 | 🟢 Low | clean |
 | [@Wizoiz/dsh-skin-keymark](https://www.dsh.so/artifact/dsh-skin-keymark/) | 0 | 🟢 Low | 2 info |
 | [@lixiangzhong/dsh-active-chat](https://www.dsh.so/artifact/dsh-active-chat/) | 0 | 🟢 Low | clean |
+| [@5ysy/dsh-jingle-notch](https://www.dsh.so/artifact/dsh-jingle-notch/) | 0 | 🟢 Low | 4 warning · 9 info |
+| [@kkkkk-tubu/dsh-longpress-shot](https://www.dsh.so/artifact/dsh-longpress-shot/) | 0 | 🟢 Low | 4 warning · 9 info |
+| [@ggxx001/dsh-pet](https://www.dsh.so/artifact/dsh-pet-18/) | 0 | 🟢 Low | clean |
+| [@alexkwok213/dsh-computer-use](https://www.dsh.so/artifact/dsh-computer-use-27/) | 0 | 🟢 Low | 1 critical · 5 warning · 7 info |
+| [@LittleLemonJam/dsh-chat-background](https://www.dsh.so/artifact/dsh-chat-background-2/) | 0 | 🟢 Low | 1 warning · 10 info |
+| [@quanwenbo/dsh-wide-focus](https://www.dsh.so/artifact/dsh-wide-focus/) | 0 | 🟢 Low | 4 warning · 18 info |
 | [@qiz029/dscode](https://www.dsh.so/artifact/dscode/) | 999 | unknown | — |
 | [open-console-gateway](https://www.dsh.so/artifact/open-console-gateway/) | 99 | unknown | — |
 | [@sryimnoob123/dsh-starter](https://www.dsh.so/artifact/dsh-starter-2/) | 84 | unknown | — |
@@ -18508,7 +18531,6 @@
 | [dsh-desktop](https://www.dsh.so/artifact/dsh-desktop-42/) | 2 | unknown | clean |
 | [deepseek-harness-easy-deployment](https://www.dsh.so/artifact/deepseek-harness-easy-deployment/) | 2 | unknown | clean |
 | [qq-operations](https://www.dsh.so/artifact/qq-operations/) | 2 | unknown | clean |
-| [dsh-file-manager](https://www.dsh.so/artifact/dsh-file-manager/) | 2 | unknown | clean |
 | [@cherrchen/Rivetdeck](https://www.dsh.so/artifact/rivetdeck/) | 2 | unknown | — |
 | [@lvsun080403/Bonsai-27B-72K-DSH-](https://www.dsh.so/artifact/bonsai-27b-72k-dsh/) | 2 | unknown | — |
 | [@MCshamrock/dsh-cookie-431](https://www.dsh.so/artifact/dsh-cookie-431/) | 2 | unknown | clean |
@@ -18550,13 +18572,9 @@
 | [@Cre5cendo/dsh-shell](https://www.dsh.so/artifact/dsh-shell-8/) | 1 | unknown | clean |
 | [@maomitgd2006/DSH_CG](https://www.dsh.so/artifact/dsh-cg/) | 1 | unknown | — |
 | [@stlin256/dsh-pocket](https://www.dsh.so/artifact/dsh-pocket-5/) | 1 | unknown | — |
-| [@qianbkk/aardio-windows-mcp](https://www.dsh.so/artifact/aardio-windows-mcp/) | 1 | unknown | — |
 | [@JosephHy/dsh-md-plus](https://www.dsh.so/artifact/dsh-md-plus/) | 1 | unknown | 4 info |
-| [@sergey-akhalkov/dsh-setup](https://www.dsh.so/artifact/dsh-setup-4/) | 1 | unknown | — |
-| [@cmm00100/dsh-autocad-bridge](https://www.dsh.so/artifact/dsh-autocad-bridge/) | 1 | unknown | — |
-| [@mxw0808/dsh-cookie-guard](https://www.dsh.so/artifact/dsh-cookie-guard-6/) | 1 | unknown | — |
-| [@qyy2005/dsh-session-trash](https://www.dsh.so/artifact/dsh-session-trash-10/) | 1 | unknown | — |
-| [@Lumivox-wiz/memory-lattice](https://www.dsh.so/artifact/memory-lattice/) | 1 | unknown | — |
+| [@rebornace/dsh-composer-enhancer](https://www.dsh.so/artifact/dsh-composer-enhancer/) | 1 | unknown | — |
+| [@rebornace/dsh-agent-enhancer](https://www.dsh.so/artifact/dsh-agent-enhancer/) | 1 | unknown | — |
 | [dsh-win-launchscript](https://www.dsh.so/artifact/dsh-win-launchscript/) | 0 | unknown | clean |
 | [dsh-windows-tray-launcher](https://www.dsh.so/artifact/dsh-windows-tray-launcher/) | 0 | unknown | clean |
 | [dsh-desktop-app](https://www.dsh.so/artifact/dsh-desktop-app/) | 0 | unknown | clean |
@@ -18664,18 +18682,11 @@
 | [@baxuelong-lgtm/poleis-harness](https://www.dsh.so/artifact/poleis-harness/) | 0 | unknown | — |
 | [@XiaoLuoMin/dsh-resource-alerts](https://www.dsh.so/artifact/dsh-resource-alerts/) | 0 | unknown | — |
 | [@waterfish111/dsh-glance](https://www.dsh.so/artifact/dsh-glance/) | 0 | unknown | — |
-| [@aisubei/CHAJIAN](https://www.dsh.so/artifact/chajian/) | 0 | unknown | — |
-| [@novaeth/dsh-workbench](https://www.dsh.so/artifact/dsh-workbench-15/) | 0 | unknown | — |
-| [@hyzszyh/dsh-chem](https://www.dsh.so/artifact/dsh-chem-2/) | 0 | unknown | — |
-| [@Yuki-cutesnow/dsh-cookie-guard](https://www.dsh.so/artifact/dsh-cookie-guard-5/) | 0 | unknown | — |
-| [@5ysy/dsh-jingle-notch](https://www.dsh.so/artifact/dsh-jingle-notch/) | 0 | unknown | — |
-| [@kkkkk-tubu/dsh-longpress-shot](https://www.dsh.so/artifact/dsh-longpress-shot/) | 0 | unknown | — |
-| [@ggxx001/dsh-pet](https://www.dsh.so/artifact/dsh-pet-18/) | 0 | unknown | — |
-| [@alexkwok213/dsh-computer-use](https://www.dsh.so/artifact/dsh-computer-use-27/) | 0 | unknown | — |
 | [@xiaozqi/dsh-dfy-mirror](https://www.dsh.so/artifact/dsh-dfy-mirror/) | 0 | unknown | — |
 | [@xia0ne/anti-defensive-dsh](https://www.dsh.so/artifact/anti-defensive-dsh/) | 0 | unknown | — |
-| [@LittleLemonJam/dsh-chat-background](https://www.dsh.so/artifact/dsh-chat-background-2/) | 0 | unknown | — |
-| [@quanwenbo/dsh-wide-focus](https://www.dsh.so/artifact/dsh-wide-focus/) | 0 | unknown | — |
+| [dsh-git-changes](https://www.dsh.so/artifact/dsh-git-changes/) | 0 | unknown | — |
+| [@JKL-3484/dsh-drive-manager](https://www.dsh.so/artifact/dsh-drive-manager/) | 0 | unknown | — |
+| [@voltarenyah/dsh-prompt-note](https://www.dsh.so/artifact/dsh-prompt-note/) | 0 | unknown | — |
 
 ## ui — 4627 个
 
@@ -18906,7 +18917,7 @@
 | [dsh-memento](https://www.dsh.so/artifact/dsh-memento/) | 143 | 🟢 Low | 1 info |
 | [dsh-usage](https://www.dsh.so/artifact/dsh-usage/) | 142 | 🟢 Low | 9 info |
 | [Aria](https://www.dsh.so/artifact/aria/) | 130 | 🟢 Low | 1 info |
-| [DSH-EasyRewrite](https://www.dsh.so/artifact/dsh-easyrewrite/) | 129 | 🟢 Low | 1 warning · 4 info |
+| [DSH-EasyRewrite](https://www.dsh.so/artifact/dsh-easyrewrite/) | 129 | 🟢 Low | 2 warning · 5 info |
 | [StrataGate-AgentMemory](https://www.dsh.so/artifact/stratagate-agentmemory/) | 127 | 🟢 Low | clean |
 | [deepseek-harness-genui](https://www.dsh.so/artifact/deepseek-harness-genui/) | 124 | 🟢 Low | clean |
 | [dsh-plugin](https://www.dsh.so/artifact/dsh-plugin-4/) | 121 | 🟢 Low | 1 critical · 5 info |
@@ -19025,7 +19036,7 @@
 | [dsh-zen-remote](https://www.dsh.so/artifact/dsh-zen-remote/) | 24 | 🟢 Low | clean |
 | [DSH-CyberWorkStation](https://www.dsh.so/artifact/dsh-cyberworkstation/) | 24 | 🟢 Low | 9 warning |
 | [dsh-anthropic-fonts](https://www.dsh.so/artifact/dsh-anthropic-fonts/) | 24 | 🟢 Low | clean |
-| [sage-mem](https://www.dsh.so/artifact/sage-mem/) | 24 | 🟢 Low | 1 warning · 1 info |
+| [sage-mem](https://www.dsh.so/artifact/sage-mem/) | 24 | 🟢 Low | 1 warning |
 | [@HarmlessFunny/dsh-background-by-model](https://www.dsh.so/artifact/dsh-background-by-model/) | 24 | 🟢 Low | 2 info |
 | [@KurosawaGeeker/dsh-moe-lite](https://www.dsh.so/artifact/dsh-moe-lite/) | 24 | 🟢 Low | 1 warning · 1 info |
 | [dsh-spotlight](https://www.dsh.so/artifact/dsh-spotlight/) | 23 | 🟢 Low | 5 info |
@@ -19433,7 +19444,7 @@
 | [dsh-image-preview](https://www.dsh.so/artifact/dsh-image-preview-5/) | 5 | 🟢 Low | clean |
 | [dsh-think-tools](https://www.dsh.so/artifact/dsh-think-tools/) | 5 | 🟢 Low | 1 info |
 | [dsh-live2d](https://www.dsh.so/artifact/dsh-live2d-2/) | 5 | 🟢 Low | 12 info |
-| [dsh-ticktick](https://www.dsh.so/artifact/dsh-ticktick-2/) | 5 | 🟢 Low | clean |
+| [dsh-ticktick](https://www.dsh.so/artifact/dsh-ticktick-2/) | 5 | 🟢 Low | 1 warning · 8 info |
 | [dsh-markdown-xyy](https://www.dsh.so/artifact/dsh-markdown-xyy/) | 5 | 🟢 Low | 9 info |
 | [dsh-coding-workspace](https://www.dsh.so/artifact/dsh-coding-workspace/) | 5 | 🟢 Low | clean |
 | [dsh-chat-flow](https://www.dsh.so/artifact/dsh-chat-flow/) | 5 | 🟢 Low | 1 info |
@@ -19443,7 +19454,7 @@
 | [dsh-yoimiya-theme](https://www.dsh.so/artifact/dsh-yoimiya-theme/) | 5 | 🟢 Low | 3 warning · 9 info |
 | [@xingzhen199186/dsh-mini-remote](https://www.dsh.so/artifact/dsh-mini-remote/) | 5 | 🟢 Low | 1 info |
 | [@ltmroberthk915/dsh-computer-use](https://www.dsh.so/artifact/dsh-computer-use-14/) | 5 | 🟢 Low | 3 warning · 8 info |
-| [@MoonlitDropOfBlood/dsh-deveco](https://www.dsh.so/artifact/dsh-deveco/) | 5 | 🟢 Low | 2 warning · 12 info |
+| [@MoonlitDropOfBlood/dsh-deveco](https://www.dsh.so/artifact/dsh-deveco/) | 5 | 🟢 Low | 4 warning · 28 info |
 | [@ChenYiming-aaa/better-trip-planner](https://www.dsh.so/artifact/better-trip-planner/) | 5 | 🟢 Low | 2 info |
 | [@ErSu137/dsh-reply-beautify](https://www.dsh.so/artifact/dsh-reply-beautify/) | 5 | 🟢 Low | 5 info |
 | [@kuroshio4396/dsh-reloader](https://www.dsh.so/artifact/dsh-reloader-2/) | 5 | 🟢 Low | 2 warning · 4 info |
@@ -19564,7 +19575,7 @@
 | [@playinginzzz/Fairy-DSH-compat](https://www.dsh.so/artifact/fairy-dsh-compat/) | 4 | 🟢 Low | 3 warning |
 | [@k53689649-lab/dsh-splash-gojo](https://www.dsh.so/artifact/dsh-splash-gojo/) | 4 | 🟢 Low | clean |
 | [@oumaekumiko0821/dsh-splash-gojo](https://www.dsh.so/artifact/dsh-splash-gojo-2/) | 4 | 🟢 Low | clean |
-| [@xiaotuchu/dsh-theme-eye-care](https://www.dsh.so/artifact/dsh-theme-eye-care/) | 4 | 🟢 Low | 3 info |
+| [@xiaotuchu/dsh-theme-eye-care](https://www.dsh.so/artifact/dsh-theme-eye-care/) | 4 | 🟢 Low | clean |
 | [@feely0208/deepwhale-desktop](https://www.dsh.so/artifact/deepwhale-desktop/) | 4 | 🟢 Low | 1 info |
 | [@H1Kariiiiiii/dsh-icon-console](https://www.dsh.so/artifact/dsh-icon-console/) | 4 | 🟢 Low | 2 warning · 6 info |
 | [@km5473/dsh-custom-theme](https://www.dsh.so/artifact/dsh-custom-theme/) | 4 | 🟢 Low | 1 warning · 3 info |
@@ -19773,7 +19784,7 @@
 | [@dingmengchang/dsh-OyamaMahiro](https://www.dsh.so/artifact/dsh-oyamamahiro/) | 3 | 🟢 Low | clean |
 | [@wei125775-lab/dsh-whale-run](https://www.dsh.so/artifact/dsh-whale-run/) | 3 | 🟢 Low | 1 warning · 3 info |
 | [@Fur1naaaaaaaa/dsh-notify-sound](https://www.dsh.so/artifact/dsh-notify-sound-2/) | 3 | 🟢 Low | 4 warning · 13 info |
-| [@nemezida1337/dsh-locale-russian](https://www.dsh.so/artifact/dsh-locale-russian/) | 3 | 🟢 Low | 8 warning · 8 info |
+| [@nemezida1337/dsh-locale-russian](https://www.dsh.so/artifact/dsh-locale-russian/) | 3 | 🟢 Low | 9 warning · 9 info |
 | [@TonyKingWJX/dsh-thinking-bar](https://www.dsh.so/artifact/dsh-thinking-bar/) | 3 | 🟢 Low | clean |
 | [@Mahiru0427/dsh-vesna-theme](https://www.dsh.so/artifact/dsh-vesna-theme/) | 3 | 🟢 Low | 1 info |
 | [@cshengyi023-collab/dsh-whale-startup](https://www.dsh.so/artifact/dsh-whale-startup-2/) | 3 | 🟢 Low | 4 info |
@@ -20654,6 +20665,7 @@
 | [totoTheCat](https://www.dsh.so/artifact/totothecat/) | 1 | 🟢 Low | 7 info |
 | [dsh-codex-pins](https://www.dsh.so/artifact/dsh-codex-pins/) | 1 | 🟢 Low | 2 info |
 | [dsh-think-expand](https://www.dsh.so/artifact/dsh-think-expand/) | 1 | 🟢 Low | 1 info |
+| [dsh-web-mermaid](https://www.dsh.so/artifact/dsh-web-mermaid-2/) | 1 | 🟢 Low | clean |
 | [dsh-qq-skin](https://www.dsh.so/artifact/dsh-qq-skin/) | 1 | 🟢 Low | clean |
 | [dsh-summary-sidebar](https://www.dsh.so/artifact/dsh-summary-sidebar/) | 1 | 🟢 Low | 7 info |
 | [dsh-message-edit](https://www.dsh.so/artifact/dsh-message-edit-3/) | 1 | 🟢 Low | 3 info |
@@ -20804,6 +20816,7 @@
 | [dsh-shell-card-plus](https://www.dsh.so/artifact/dsh-shell-card-plus/) | 1 | 🟢 Low | clean |
 | [dsh-minimalist-themes](https://www.dsh.so/artifact/dsh-minimalist-themes/) | 1 | 🟢 Low | 3 info |
 | [vizcb-codeblock-visualizer](https://www.dsh.so/artifact/vizcb-codeblock-visualizer/) | 1 | 🟢 Low | 4 warning · 4 info |
+| [dsh-mermaid-smooth](https://www.dsh.so/artifact/dsh-mermaid-smooth/) | 1 | 🟢 Low | clean |
 | [dsh-theme-macintosh](https://www.dsh.so/artifact/dsh-theme-macintosh/) | 1 | 🟢 Low | clean |
 | [dsh-input-history](https://www.dsh.so/artifact/dsh-input-history-7/) | 1 | 🟢 Low | clean |
 | [dsh-relay-models](https://www.dsh.so/artifact/dsh-relay-models/) | 1 | 🟢 Low | 5 info |
@@ -21171,6 +21184,7 @@
 | [@Wang341223/dsh-umbrella-startup](https://www.dsh.so/artifact/dsh-umbrella-startup/) | 1 | 🟢 Low | 1 warning · 10 info |
 | [@BH8GCJ/dsh-xp-luna](https://www.dsh.so/artifact/dsh-xp-luna/) | 1 | 🟢 Low | 7 info |
 | [@iemgnod/dsh-shark-bg](https://www.dsh.so/artifact/dsh-shark-bg/) | 1 | 🟢 Low | 5 info |
+| [@HaoQian-vary/dsh-wallpaper-skin](https://www.dsh.so/artifact/dsh-wallpaper-skin-3/) | 1 | 🟢 Low | 1 warning · 3 info |
 | [dsh-local-filetree](https://www.dsh.so/artifact/dsh-local-filetree/) | 0 | 🟢 Low | 2 info |
 | [dsh-balance-display](https://www.dsh.so/artifact/dsh-balance-display/) | 0 | 🟢 Low | 5 info |
 | [dsh-deepseek-balance](https://www.dsh.so/artifact/dsh-deepseek-balance/) | 0 | 🟢 Low | 2 info |
@@ -22025,6 +22039,7 @@
 | [dsh-done-badge](https://www.dsh.so/artifact/dsh-done-badge/) | 0 | 🟢 Low | 1 warning · 3 info |
 | [dsh-theme-hacker-terminal](https://www.dsh.so/artifact/dsh-theme-hacker-terminal/) | 0 | 🟢 Low | clean |
 | [dsh-model-search-plugin](https://www.dsh.so/artifact/dsh-model-search-plugin-2/) | 0 | 🟢 Low | clean |
+| [dsh-chat-enhancer](https://www.dsh.so/artifact/dsh-chat-enhancer/) | 0 | 🟢 Low | clean |
 | [dsh-power-button](https://www.dsh.so/artifact/dsh-power-button-3/) | 0 | 🟢 Low | 5 warning · 12 info |
 | [dsh-traffic-light](https://www.dsh.so/artifact/dsh-traffic-light-2/) | 0 | 🟢 Low | clean |
 | [dsh-deliverables-toggle](https://www.dsh.so/artifact/dsh-deliverables-toggle/) | 0 | 🟢 Low | clean |
@@ -22477,7 +22492,7 @@
 | [dsh-step-clock](https://www.dsh.so/artifact/dsh-step-clock/) | 0 | 🟢 Low | clean |
 | [dsh-unread-mark](https://www.dsh.so/artifact/dsh-unread-mark/) | 0 | 🟢 Low | 1 info |
 | [dsh-explorer-plugin](https://www.dsh.so/artifact/dsh-explorer-plugin-2/) | 0 | 🟢 Low | 1 warning |
-| [dsh-plugin-market](https://www.dsh.so/artifact/dsh-plugin-market-27/) | 0 | 🟢 Low | 3 warning · 11 info |
+| [dsh-plugin-market](https://www.dsh.so/artifact/dsh-plugin-market-27/) | 0 | 🟢 Low | 3 warning · 12 info |
 | [nyx-dsh-plugins](https://www.dsh.so/artifact/nyx-dsh-plugins/) | 0 | 🟢 Low | 4 warning · 15 info |
 | [dsh-model-switch](https://www.dsh.so/artifact/dsh-model-switch-4/) | 0 | 🟢 Low | 2 info |
 | [dsh-restart-button](https://www.dsh.so/artifact/dsh-restart-button-3/) | 0 | 🟢 Low | 6 warning · 11 info |
@@ -23197,7 +23212,7 @@
 | [@Chiyang001/DSH_Plugin_Store](https://www.dsh.so/artifact/dsh-plugin-store-7/) | 0 | 🟢 Low | 1 warning · 5 info |
 | [@jediliu005/dsh-fairy-zzz-for-jediliu](https://www.dsh.so/artifact/dsh-fairy-zzz-for-jediliu/) | 0 | 🟢 Low | 4 warning · 14 info |
 | [@duoemma/dsh-todo-widget](https://www.dsh.so/artifact/dsh-todo-widget/) | 0 | 🟢 Low | 21 info |
-| [@ACGNnsj/dsh-conversation-find](https://www.dsh.so/artifact/dsh-conversation-find-2/) | 0 | 🟢 Low | 2 info |
+| [@ACGNnsj/dsh-conversation-find](https://www.dsh.so/artifact/dsh-conversation-find-2/) | 0 | 🟢 Low | 3 info |
 | [@Yu-jianhai/dsh-apple-hig](https://www.dsh.so/artifact/dsh-apple-hig/) | 0 | 🟢 Low | 2 warning · 3 info |
 | [@captainyufei/dsh-dock](https://www.dsh.so/artifact/dsh-dock-6/) | 0 | 🟢 Low | 1 info |
 | [@wnanbei/dsh-terminal-theme](https://www.dsh.so/artifact/dsh-terminal-theme/) | 0 | 🟢 Low | 3 info |
@@ -23206,6 +23221,7 @@
 | [@zgq0106/dsh-agent-session-tools](https://www.dsh.so/artifact/dsh-agent-session-tools/) | 0 | 🟢 Low | clean |
 | [@nothingdebug/dsh-ink-cinnabar](https://www.dsh.so/artifact/dsh-ink-cinnabar/) | 0 | 🟢 Low | clean |
 | [@flyingludens/dsh-skin-collection](https://www.dsh.so/artifact/dsh-skin-collection-2/) | 0 | 🟢 Low | 3 info |
+| [@aisubei/CHAJIAN](https://www.dsh.so/artifact/chajian/) | 0 | 🟢 Low | 3 warning · 14 info |
 | [@kongbai-chao/dsh-plugin-whale-skin](https://www.dsh.so/artifact/dsh-plugin-whale-skin/) | 0 | 🟢 Low | clean |
 | [@lerwa2025-a11y/dsh-conversation-avatar](https://www.dsh.so/artifact/dsh-conversation-avatar/) | 0 | 🟢 Low | 4 info |
 | [@PlasmaPerfuma/dsh-notify-card](https://www.dsh.so/artifact/dsh-notify-card/) | 0 | 🟢 Low | 1 warning · 3 info |
@@ -23237,6 +23253,7 @@
 | [@lubanaishuxue/dsh-private-background](https://www.dsh.so/artifact/dsh-private-background/) | 0 | 🟢 Low | 8 info |
 | [@LittleLemonJam/dsh-quick-notes](https://www.dsh.so/artifact/dsh-quick-notes/) | 0 | 🟢 Low | 7 info |
 | [@Wizoiz/dsh-skin-keymark](https://www.dsh.so/artifact/dsh-skin-keymark/) | 0 | 🟢 Low | 2 info |
+| [@LittleLemonJam/dsh-chat-background](https://www.dsh.so/artifact/dsh-chat-background-2/) | 0 | 🟢 Low | 1 warning · 10 info |
 | [@aklnaaw/dsh-xiaoke-widget](https://www.dsh.so/artifact/dsh-xiaoke-widget/) | 53 | unknown | — |
 | [@GululuCopa/deepseek-whale-balance-widget](https://www.dsh.so/artifact/deepseek-whale-balance-widget/) | 28 | unknown | — |
 | [@KurosawaGeeker/dsh-moe-clean](https://www.dsh.so/artifact/dsh-moe-clean/) | 24 | unknown | — |
@@ -23253,13 +23270,10 @@
 | [dsh-workbench](https://www.dsh.so/artifact/dsh-workbench/) | 1 | unknown | — |
 | [dsh-think-flow-flow](https://www.dsh.so/artifact/dsh-think-flow-flow/) | 1 | unknown | 3 info |
 | [dsh-overlay_companion](https://www.dsh.so/artifact/dsh-overlay-companion/) | 1 | unknown | clean |
-| [dsh-web-mermaid](https://www.dsh.so/artifact/dsh-web-mermaid-2/) | 1 | unknown | clean |
 | [dsh-channel-spec](https://www.dsh.so/artifact/dsh-channel-spec/) | 1 | unknown | clean |
 | [dsh-desktop](https://www.dsh.so/artifact/dsh-desktop-106/) | 1 | unknown | clean |
-| [dsh-mermaid-smooth](https://www.dsh.so/artifact/dsh-mermaid-smooth/) | 1 | unknown | clean |
 | [@Ln1m/dsh-host-splash](https://www.dsh.so/artifact/dsh-host-splash/) | 1 | unknown | clean |
 | [@liyuxuan20111101/stronger-dsh](https://www.dsh.so/artifact/stronger-dsh/) | 1 | unknown | — |
-| [@HaoQian-vary/dsh-wallpaper-skin](https://www.dsh.so/artifact/dsh-wallpaper-skin-3/) | 1 | unknown | — |
 | [@dbnody/dsh-theme-wallpaper](https://www.dsh.so/artifact/dsh-theme-wallpaper/) | 1 | unknown | — |
 | [dsh-plugin-wenfeng-dancing](https://www.dsh.so/artifact/dsh-plugin-wenfeng-dancing/) | 0 | unknown | — |
 | [dsh-minecraft-skin](https://www.dsh.so/artifact/dsh-minecraft-skin/) | 0 | unknown | clean |
@@ -23271,7 +23285,6 @@
 | [timeweave-harness-plugin](https://www.dsh.so/artifact/timeweave-harness-plugin/) | 0 | unknown | clean |
 | [pingo-dsh-plugin](https://www.dsh.so/artifact/pingo-dsh-plugin/) | 0 | unknown | 7 info |
 | [dsh-client-ui-period-hint](https://www.dsh.so/artifact/dsh-client-ui-period-hint/) | 0 | unknown | clean |
-| [dsh-chat-enhancer](https://www.dsh.so/artifact/dsh-chat-enhancer/) | 0 | unknown | clean |
 | [dsh-visual-sidebar](https://www.dsh.so/artifact/dsh-visual-sidebar/) | 0 | unknown | — |
 | [lively-wallpaper-guide](https://www.dsh.so/artifact/lively-wallpaper-guide/) | 0 | unknown | clean |
 | [dsh-input-markdown](https://www.dsh.so/artifact/dsh-input-markdown/) | 0 | unknown | — |
@@ -23304,12 +23317,10 @@
 | [@Evan1987/dsh-sector-07](https://www.dsh.so/artifact/dsh-sector-07/) | 0 | unknown | — |
 | [@hero-jianghaojie/dsh-plugins](https://www.dsh.so/artifact/dsh-plugins-180/) | 0 | unknown | clean |
 | [@2927683690myn-rgb/dsh-sidebar-quiet](https://www.dsh.so/artifact/dsh-sidebar-quiet/) | 0 | unknown | — |
-| [@Traveritas/averita-s-dsh-plugins](https://www.dsh.so/artifact/averita-s-dsh-plugins/) | 0 | unknown | — |
-| [@aisubei/CHAJIAN](https://www.dsh.so/artifact/chajian/) | 0 | unknown | — |
+| [@Traveritas/averita-s-dsh-plugins](https://www.dsh.so/artifact/averita-s-dsh-plugins/) | 0 | unknown | clean |
 | [@KshineKX/the-herta-atelier](https://www.dsh.so/artifact/the-herta-atelier/) | 0 | unknown | — |
-| [@LittleLemonJam/dsh-chat-background](https://www.dsh.so/artifact/dsh-chat-background-2/) | 0 | unknown | — |
 
-## knowledge — 4293 个
+## knowledge — 4294 个
 
 | 插件 | 星级 | 风险 | 命中 |
 |---|---|---|---|
@@ -23353,7 +23364,6 @@
 | [@JaMoLpE88/dsh-free-websearch](https://www.dsh.so/artifact/dsh-free-websearch/) | 0 | 🟠 High | 1 warning · 6 info |
 | [@VANuVANuu/dsh-plugin-undermind](https://www.dsh.so/artifact/dsh-plugin-undermind/) | 0 | 🟠 High | 3 warning · 10 info |
 | [@czdcm/dsh-plugin-corpus](https://www.dsh.so/artifact/dsh-plugin-corpus/) | 0 | 🟠 High | 5 warning · 1 info |
-| [@1720198650/dsh-cognition-engine](https://www.dsh.so/artifact/dsh-cognition-engine/) | 0 | 🟠 High | clean |
 | [Agentkey](https://www.dsh.so/artifact/agentkey/) | 660 | 🟡 Medium | 4 warning · 1 info |
 | [dsh-codex-ui](https://www.dsh.so/artifact/dsh-codex-ui/) | 260 | 🟡 Medium | 5 warning · 7 info |
 | [memory-eternal](https://www.dsh.so/artifact/memory-eternal/) | 121 | 🟡 Medium | 5 warning · 8 info |
@@ -23587,7 +23597,7 @@
 | [leantoken](https://www.dsh.so/artifact/leantoken/) | 139 | 🟢 Low | 1 warning |
 | [dsh-noema](https://www.dsh.so/artifact/dsh-noema/) | 135 | 🟢 Low | 1 info |
 | [@xuzhougeng/ScientificFigureLibrary](https://www.dsh.so/artifact/scientificfigurelibrary/) | 133 | 🟢 Low | clean |
-| [DSH-EasyRewrite](https://www.dsh.so/artifact/dsh-easyrewrite/) | 129 | 🟢 Low | 1 warning · 4 info |
+| [DSH-EasyRewrite](https://www.dsh.so/artifact/dsh-easyrewrite/) | 129 | 🟢 Low | 2 warning · 5 info |
 | [StrataGate-AgentMemory](https://www.dsh.so/artifact/stratagate-agentmemory/) | 127 | 🟢 Low | clean |
 | [dsh-recall-unread](https://www.dsh.so/artifact/dsh-recall-unread/) | 126 | 🟢 Low | clean |
 | [dsh-prompt-enhancer](https://www.dsh.so/artifact/dsh-prompt-enhancer/) | 120 | 🟢 Low | 2 info |
@@ -23701,7 +23711,7 @@
 | [dsh-oh-my-claude](https://www.dsh.so/artifact/dsh-oh-my-claude/) | 25 | 🟢 Low | clean |
 | [dsh](https://www.dsh.so/artifact/dsh/) | 24 | 🟢 Low | clean |
 | [dsh-read-url](https://www.dsh.so/artifact/dsh-read-url/) | 24 | 🟢 Low | 2 warning · 5 info |
-| [sage-mem](https://www.dsh.so/artifact/sage-mem/) | 24 | 🟢 Low | 1 warning · 1 info |
+| [sage-mem](https://www.dsh.so/artifact/sage-mem/) | 24 | 🟢 Low | 1 warning |
 | [zhihu-search](https://www.dsh.so/artifact/zhihu-search/) | 24 | 🟢 Low | 2 info |
 | [@reaxlll/dsh-workspace-memory](https://www.dsh.so/artifact/dsh-workspace-memory-3/) | 24 | 🟢 Low | 2 info |
 | [@reaxlll/dsh-workspace-recollection](https://www.dsh.so/artifact/dsh-workspace-recollection/) | 24 | 🟢 Low | 2 info |
@@ -23721,7 +23731,7 @@
 | [dsh-layered-memory](https://www.dsh.so/artifact/dsh-layered-memory-2/) | 21 | 🟢 Low | clean |
 | [dsh-knowledge](https://www.dsh.so/artifact/dsh-knowledge-3/) | 21 | 🟢 Low | clean |
 | [deepspider](https://www.dsh.so/artifact/deepspider/) | 21 | 🟢 Low | 1 info |
-| [dsh-hdc-bridge](https://www.dsh.so/artifact/dsh-hdc-bridge/) | 20 | 🟢 Low | 4 info |
+| [dsh-hdc-bridge](https://www.dsh.so/artifact/dsh-hdc-bridge/) | 20 | 🟢 Low | 5 info |
 | [quantum-practices](https://www.dsh.so/artifact/quantum-practices/) | 20 | 🟢 Low | clean |
 | [prompt-skill-armory](https://www.dsh.so/artifact/prompt-skill-armory/) | 20 | 🟢 Low | clean |
 | [@DSH-Raising-Plan/dsh-mnemosyne](https://www.dsh.so/artifact/dsh-mnemosyne-3/) | 20 | 🟢 Low | clean |
@@ -23816,7 +23826,7 @@
 | [dsh-tap](https://www.dsh.so/artifact/dsh-tap/) | 11 | 🟢 Low | 1 warning · 4 info |
 | [@Coprexist/Copree](https://www.dsh.so/artifact/copree/) | 11 | 🟢 Low | clean |
 | [@ai-tools-mtl/Aurify](https://www.dsh.so/artifact/aurify/) | 11 | 🟢 Low | clean |
-| [@wall1234567/dsh-rofm](https://www.dsh.so/artifact/dsh-rofm/) | 11 | 🟢 Low | clean |
+| [@wall1234567/dsh-rofm](https://www.dsh.so/artifact/dsh-rofm/) | 11 | 🟢 Low | 1 info |
 | [@xxy0722/dsh-purge-deep](https://www.dsh.so/artifact/dsh-purge-deep/) | 11 | 🟢 Low | 4 warning · 5 info |
 | [dsh-search-mcp](https://www.dsh.so/artifact/dsh-search-mcp/) | 10 | 🟢 Low | 1 info |
 | [snapgrep](https://www.dsh.so/artifact/snapgrep/) | 10 | 🟢 Low | clean |
@@ -24029,7 +24039,7 @@
 | [dsh-image-preview](https://www.dsh.so/artifact/dsh-image-preview-5/) | 5 | 🟢 Low | clean |
 | [dsh-triad](https://www.dsh.so/artifact/dsh-triad/) | 5 | 🟢 Low | clean |
 | [dsh-think-tools](https://www.dsh.so/artifact/dsh-think-tools/) | 5 | 🟢 Low | 1 info |
-| [dsh-ticktick](https://www.dsh.so/artifact/dsh-ticktick-2/) | 5 | 🟢 Low | clean |
+| [dsh-ticktick](https://www.dsh.so/artifact/dsh-ticktick-2/) | 5 | 🟢 Low | 1 warning · 8 info |
 | [nomicore](https://www.dsh.so/artifact/nomicore/) | 5 | 🟢 Low | 1 info |
 | [dsh-infinite-context](https://www.dsh.so/artifact/dsh-infinite-context/) | 5 | 🟢 Low | clean |
 | [dsh-web-search-diy](https://www.dsh.so/artifact/dsh-web-search-diy/) | 5 | 🟢 Low | 4 info |
@@ -24468,7 +24478,7 @@
 | [foresight](https://www.dsh.so/artifact/foresight/) | 2 | 🟢 Low | clean |
 | [dsh-memory](https://www.dsh.so/artifact/dsh-memory-25/) | 2 | 🟢 Low | 2 info |
 | [dsh-memory-note](https://www.dsh.so/artifact/dsh-memory-note/) | 2 | 🟢 Low | clean |
-| [dsh-plogin-plugin-recommender](https://www.dsh.so/artifact/dsh-plogin-plugin-recommender/) | 2 | 🟢 Low | 1 warning · 12 info |
+| [dsh-plogin-plugin-recommender](https://www.dsh.so/artifact/dsh-plogin-plugin-recommender/) | 2 | 🟢 Low | 1 warning · 9 info |
 | [dsh-context-lens](https://www.dsh.so/artifact/dsh-context-lens-2/) | 2 | 🟢 Low | clean |
 | [weread-export](https://www.dsh.so/artifact/weread-export/) | 2 | 🟢 Low | 1 info |
 | [dsh-plugin-marketplace](https://www.dsh.so/artifact/dsh-plugin-marketplace-9/) | 2 | 🟢 Low | 2 warning · 5 info |
@@ -24501,6 +24511,7 @@
 | [deepseek-harness-web-search-plugin](https://www.dsh.so/artifact/deepseek-harness-web-search-plugin/) | 2 | 🟢 Low | 3 info |
 | [dsh-memory](https://www.dsh.so/artifact/dsh-memory-27/) | 2 | 🟢 Low | clean |
 | [dsh-prompt-antivirus](https://www.dsh.so/artifact/dsh-prompt-antivirus/) | 2 | 🟢 Low | 1 info |
+| [dsh-client-ui-knowledge-cards](https://www.dsh.so/artifact/dsh-client-ui-knowledge-cards/) | 2 | 🟢 Low | clean |
 | [DSH-Search-Citation-Auditor](https://www.dsh.so/artifact/dsh-search-citation-auditor/) | 2 | 🟢 Low | clean |
 | [dsh_cardian](https://www.dsh.so/artifact/dsh-cardian/) | 2 | 🟢 Low | clean |
 | [dsh-xhs-collector](https://www.dsh.so/artifact/dsh-xhs-collector/) | 2 | 🟢 Low | clean |
@@ -24966,6 +24977,7 @@
 | [dsh-free-web-search](https://www.dsh.so/artifact/dsh-free-web-search-2/) | 1 | 🟢 Low | 4 info |
 | [dsh-teacher-preset](https://www.dsh.so/artifact/dsh-teacher-preset-2/) | 1 | 🟢 Low | clean |
 | [dsh-data-mode](https://www.dsh.so/artifact/dsh-data-mode/) | 1 | 🟢 Low | 1 critical · 2 info |
+| [dsh-markdown-reader](https://www.dsh.so/artifact/dsh-markdown-reader/) | 1 | 🟢 Low | 6 info |
 | [dsh-doc-toolkit](https://www.dsh.so/artifact/dsh-doc-toolkit/) | 1 | 🟢 Low | clean |
 | [dsh-auto-chat-titles](https://www.dsh.so/artifact/dsh-auto-chat-titles/) | 1 | 🟢 Low | 2 info |
 | [dsh-md-overlay](https://www.dsh.so/artifact/dsh-md-overlay/) | 1 | 🟢 Low | 1 info |
@@ -25106,6 +25118,7 @@
 | [dsh-livedocs](https://www.dsh.so/artifact/dsh-livedocs/) | 1 | 🟢 Low | 3 info |
 | [dsh-plugin-mermaid-preview](https://www.dsh.so/artifact/dsh-plugin-mermaid-preview/) | 1 | 🟢 Low | 4 info |
 | [dsh-self-improvement](https://www.dsh.so/artifact/dsh-self-improvement/) | 1 | 🟢 Low | 3 info |
+| [dsh-mdvault](https://www.dsh.so/artifact/dsh-mdvault/) | 1 | 🟢 Low | 5 info |
 | [dsh-codebase-chat](https://www.dsh.so/artifact/dsh-codebase-chat/) | 1 | 🟢 Low | 1 warning · 15 info |
 | [dsh-zhihu](https://www.dsh.so/artifact/dsh-zhihu/) | 1 | 🟢 Low | clean |
 | [dsh-rule-lens](https://www.dsh.so/artifact/dsh-rule-lens/) | 1 | 🟢 Low | 1 info |
@@ -25487,6 +25500,7 @@
 | [@ZekaiShi/Orivii](https://www.dsh.so/artifact/orivii/) | 1 | 🟢 Low | 1 warning · 3 info |
 | [@xinranmn-wq/dsh-agent-ops](https://www.dsh.so/artifact/dsh-agent-ops/) | 1 | 🟢 Low | 1 info |
 | [@MJ-CJM/DSH-Bot](https://www.dsh.so/artifact/dsh-bot-4/) | 1 | 🟢 Low | clean |
+| [@Moming114514/Sanye-dsh](https://www.dsh.so/artifact/sanye-dsh/) | 1 | 🟢 Low | clean |
 | [@kk-ai-lab/dsh-workshpace-plugin](https://www.dsh.so/artifact/dsh-workshpace-plugin-2/) | 1 | 🟢 Low | clean |
 | [@OverDustD7/dsh-home-sync](https://www.dsh.so/artifact/dsh-home-sync/) | 1 | 🟢 Low | 4 warning · 6 info |
 | [@OverDustD7/dsh-experience-recall](https://www.dsh.so/artifact/dsh-experience-recall/) | 1 | 🟢 Low | 1 warning · 5 info |
@@ -25497,6 +25511,7 @@
 | [@swenbo1-web/agents-learning](https://www.dsh.so/artifact/agents-learning/) | 1 | 🟢 Low | 1 info |
 | [@l956615272-hub/dsh-weekly-report](https://www.dsh.so/artifact/dsh-weekly-report-3/) | 1 | 🟢 Low | 4 warning · 6 info |
 | [@YokosWY/dsh-calibration-tier](https://www.dsh.so/artifact/dsh-calibration-tier/) | 1 | 🟢 Low | 3 warning · 17 info |
+| [@sergey-akhalkov/dsh-setup](https://www.dsh.so/artifact/dsh-setup-4/) | 1 | 🟢 Low | clean |
 | [@Light-EI/dsh-ebbing-context](https://www.dsh.so/artifact/dsh-ebbing-context/) | 1 | 🟢 Low | 1 info |
 | [@LongerWu2026/dsh-dev-workbench](https://www.dsh.so/artifact/dsh-dev-workbench/) | 1 | 🟢 Low | 1 warning · 3 info |
 | [@dogbotowo-oss/dsh-long-memory](https://www.dsh.so/artifact/dsh-long-memory-3/) | 1 | 🟢 Low | 1 critical · 4 info |
@@ -25507,9 +25522,11 @@
 | [@ifenc/dsh-persona-memory](https://www.dsh.so/artifact/dsh-persona-memory-2/) | 1 | 🟢 Low | 6 info |
 | [@Treasure-hub-agent/dsh-ai-with-u](https://www.dsh.so/artifact/dsh-ai-with-u/) | 1 | 🟢 Low | 3 info |
 | [@steady-sakura/dsh-friend](https://www.dsh.so/artifact/dsh-friend-2/) | 1 | 🟢 Low | 1 warning · 1 info |
-| [@chenqianyu486-sys/dsh-zju-lecture-note](https://www.dsh.so/artifact/dsh-zju-lecture-note/) | 1 | 🟢 Low | 5 warning · 6 info |
+| [@chenqianyu486-sys/dsh-zju-lecture-note](https://www.dsh.so/artifact/dsh-zju-lecture-note/) | 1 | 🟢 Low | 3 warning · 6 info |
 | [@Sakura025/dsh-skill-picker](https://www.dsh.so/artifact/dsh-skill-picker-4/) | 1 | 🟢 Low | 2 critical · 11 info |
 | [@NEVSTOP-LAB/dsh-gfm-alerts](https://www.dsh.so/artifact/dsh-gfm-alerts/) | 1 | 🟢 Low | 2 info |
+| [@bychance6600/dsh-fish-river](https://www.dsh.so/artifact/dsh-fish-river/) | 1 | 🟢 Low | 3 info |
+| [@Lumivox-wiz/memory-lattice](https://www.dsh.so/artifact/memory-lattice/) | 1 | 🟢 Low | 1 warning · 4 info |
 | [dsh-all-search](https://www.dsh.so/artifact/dsh-all-search/) | 0 | 🟢 Low | clean |
 | [dsh-cloudflare-browser-run](https://www.dsh.so/artifact/dsh-cloudflare-browser-run/) | 0 | 🟢 Low | clean |
 | [dsh-memory](https://www.dsh.so/artifact/dsh-memory/) | 0 | 🟢 Low | clean |
@@ -26369,6 +26386,7 @@
 | [xby-berlin-search-services](https://www.dsh.so/artifact/xby-berlin-search-services/) | 0 | 🟢 Low | 4 info |
 | [dsh-plugin-xparse](https://www.dsh.so/artifact/dsh-plugin-xparse/) | 0 | 🟢 Low | 1 info |
 | [xby-airbnb-search](https://www.dsh.so/artifact/xby-airbnb-search/) | 0 | 🟢 Low | 4 info |
+| [xby-cellosaurus](https://www.dsh.so/artifact/xby-cellosaurus/) | 0 | 🟢 Low | 4 info |
 | [dsh-web-search-anysearch](https://www.dsh.so/artifact/dsh-web-search-anysearch-6/) | 0 | 🟢 Low | 1 warning · 5 info |
 | [dsh-antigravity-oauth](https://www.dsh.so/artifact/dsh-antigravity-oauth/) | 0 | 🟢 Low | 1 warning · 6 info |
 | [dsh-sticky-notes](https://www.dsh.so/artifact/dsh-sticky-notes-5/) | 0 | 🟢 Low | 4 info |
@@ -27043,7 +27061,7 @@
 | [@propzhang/dsh-memory-unlocked](https://www.dsh.so/artifact/dsh-memory-unlocked/) | 0 | 🟢 Low | clean |
 | [@ZSF-2026/qq-memory](https://www.dsh.so/artifact/qq-memory/) | 0 | 🟢 Low | 1 warning · 2 info |
 | [@imyelo/dsh-web-search-auto](https://www.dsh.so/artifact/dsh-web-search-auto/) | 0 | 🟢 Low | 1 info |
-| [@dafantong01/dsh-memory-palace](https://www.dsh.so/artifact/dsh-memory-palace-2/) | 0 | 🟢 Low | 10 warning · 5 info |
+| [@dafantong01/dsh-memory-palace](https://www.dsh.so/artifact/dsh-memory-palace-2/) | 0 | 🟢 Low | 11 warning · 5 info |
 | [@Elysia-laoda/dsh-creativity-nudge](https://www.dsh.so/artifact/dsh-creativity-nudge/) | 0 | 🟢 Low | 2 info |
 | [@BOOK-4-1/dsh-highlight-link](https://www.dsh.so/artifact/dsh-highlight-link/) | 0 | 🟢 Low | clean |
 | [@luckyunhao/dsh-memory-wbh](https://www.dsh.so/artifact/dsh-memory-wbh/) | 0 | 🟢 Low | 2 info |
@@ -27077,7 +27095,7 @@
 | [@HAN102300/dsh-bot](https://www.dsh.so/artifact/dsh-bot-3/) | 0 | 🟢 Low | 6 info |
 | [@saibei404/dsh-prompt-optimize](https://www.dsh.so/artifact/dsh-prompt-optimize-4/) | 0 | 🟢 Low | 1 info |
 | [@scientificmaniac/dsh-faremeter](https://www.dsh.so/artifact/dsh-faremeter/) | 0 | 🟢 Low | clean |
-| [@kirkchinese/DSH-Recollect](https://www.dsh.so/artifact/dsh-recollect/) | 0 | 🟢 Low | 2 info |
+| [@kirkchinese/DSH-Recollect](https://www.dsh.so/artifact/dsh-recollect/) | 0 | 🟢 Low | clean |
 | [@Plyhi/dsh-explain-note](https://www.dsh.so/artifact/dsh-explain-note/) | 0 | 🟢 Low | 3 info |
 | [@ly14278/dsh-prompt-brief](https://www.dsh.so/artifact/dsh-prompt-brief/) | 0 | 🟢 Low | clean |
 | [@nickzhangcomes/dsh-doc-review](https://www.dsh.so/artifact/dsh-doc-review-3/) | 0 | 🟢 Low | 3 info |
@@ -27353,15 +27371,17 @@
 | [@1DAdidi/dsh-memory-brain-plugin](https://www.dsh.so/artifact/dsh-memory-brain-plugin/) | 0 | 🟢 Low | 1 warning · 4 info |
 | [@147247586/wechat-companion](https://www.dsh.so/artifact/wechat-companion/) | 0 | 🟢 Low | 3 warning · 2 info |
 | [@myqy91615-web/dsh-conversation-folders](https://www.dsh.so/artifact/dsh-conversation-folders/) | 0 | 🟢 Low | 2 info |
-| [@zyydragon-sys/dsh-agi-federated](https://www.dsh.so/artifact/dsh-agi-federated/) | 0 | 🟢 Low | 4 warning · 34 info |
+| [@zyydragon-sys/dsh-agi-federated](https://www.dsh.so/artifact/dsh-agi-federated/) | 0 | 🟢 Low | 22 info |
 | [@LanceRingHong/mesh-memory](https://www.dsh.so/artifact/mesh-memory/) | 0 | 🟢 Low | 6 warning · 6 info |
 | [@DGcoin0415/dsh-soul-seed](https://www.dsh.so/artifact/dsh-soul-seed/) | 0 | 🟢 Low | 2 warning · 22 info |
 | [@XiaoLuoMin/dsh-resource-monitor](https://www.dsh.so/artifact/dsh-resource-monitor/) | 0 | 🟢 Low | 1 warning · 1 info |
 | [@baiqieji-LuLu/DSH-DREAM](https://www.dsh.so/artifact/dsh-dream-3/) | 0 | 🟢 Low | clean |
+| [@reaxlll/emotional-memory](https://www.dsh.so/artifact/emotional-memory/) | 0 | 🟢 Low | 2 warning |
 | [@tia-forge/dsh-tiaforge](https://www.dsh.so/artifact/dsh-tiaforge/) | 0 | 🟢 Low | 3 warning · 1 info |
 | [@wonderandyou/dsh-grow](https://www.dsh.so/artifact/dsh-grow/) | 0 | 🟢 Low | 8 warning · 5 info |
 | [@zhxnix/dsh-madedown](https://www.dsh.so/artifact/dsh-madedown/) | 0 | 🟢 Low | 4 warning · 12 info |
-| [@1129742588/dsh-memory-tiers](https://www.dsh.so/artifact/dsh-memory-tiers/) | 0 | 🟢 Low | 8 info |
+| [@1129742588/dsh-memory-tiers](https://www.dsh.so/artifact/dsh-memory-tiers/) | 0 | 🟢 Low | 1 warning · 9 info |
+| [@aisubei/CHAJIAN](https://www.dsh.so/artifact/chajian/) | 0 | 🟢 Low | 3 warning · 14 info |
 | [@WYR-233/dsh-memory-markdown](https://www.dsh.so/artifact/dsh-memory-markdown/) | 0 | 🟢 Low | 2 warning · 7 info |
 | [@opencamel/dsh-wb-archive](https://www.dsh.so/artifact/dsh-wb-archive/) | 0 | 🟢 Low | 2 info |
 | [@azure5100/huahua-dsh-memory-os](https://www.dsh.so/artifact/huahua-dsh-memory-os/) | 0 | 🟢 Low | 1 warning |
@@ -27369,6 +27389,7 @@
 | [@AkiHaruka/companion-memory](https://www.dsh.so/artifact/companion-memory-3/) | 0 | 🟢 Low | 12 info |
 | [@Kagurazaka135/dsh-memory](https://www.dsh.so/artifact/dsh-memory-58/) | 0 | 🟢 Low | clean |
 | [@yachio-suki/dsh-plugin-free-web](https://www.dsh.so/artifact/dsh-plugin-free-web-2/) | 0 | 🟢 Low | 4 info |
+| [@GrgChain/deepseek-harness-cloud](https://www.dsh.so/artifact/deepseek-harness-cloud-2/) | 0 | 🟢 Low | clean |
 | [@CanMing/dsh-web-search-codex-020](https://www.dsh.so/artifact/dsh-web-search-codex-020/) | 0 | 🟢 Low | 2 info |
 | [@KarBurKi/dsh-recall](https://www.dsh.so/artifact/dsh-recall-5/) | 0 | 🟢 Low | 3 warning |
 | [@raven3005672/dsh-plugin-highlight-notes](https://www.dsh.so/artifact/dsh-plugin-highlight-notes/) | 0 | 🟢 Low | 1 critical · 3 info |
@@ -27396,7 +27417,7 @@
 | [@xiaole3349/dsh-memory-gui](https://www.dsh.so/artifact/dsh-memory-gui/) | 0 | 🟢 Low | clean |
 | [@re3uofall/dsh-persona-framework](https://www.dsh.so/artifact/dsh-persona-framework/) | 0 | 🟢 Low | 1 warning · 4 info |
 | [@DeepCollaboration/DeepSeekCollaborationBoard-Plugin](https://www.dsh.so/artifact/deepseekcollaborationboard-plugin/) | 0 | 🟢 Low | 3 warning · 7 info |
-| [@fishdivinity/dsh-local-search](https://www.dsh.so/artifact/dsh-local-search-2/) | 0 | 🟢 Low | 4 warning · 8 info |
+| [@fishdivinity/dsh-local-search](https://www.dsh.so/artifact/dsh-local-search-2/) | 0 | 🟢 Low | 1 info |
 | [@wonderandyou/dsh-handoff](https://www.dsh.so/artifact/dsh-handoff-6/) | 0 | 🟢 Low | 3 warning · 4 info |
 | [@hsushjk/dsh-aurachat](https://www.dsh.so/artifact/dsh-aurachat/) | 0 | 🟢 Low | 3 warning · 8 info |
 | [@yulianjie/dsh-brain](https://www.dsh.so/artifact/dsh-brain-2/) | 0 | 🟢 Low | 2 info |
@@ -27405,16 +27426,18 @@
 | [@NFdrybattery/dsh-handitoff](https://www.dsh.so/artifact/dsh-handitoff/) | 0 | 🟢 Low | clean |
 | [@notpdpton/dsh-window-memory](https://www.dsh.so/artifact/dsh-window-memory/) | 0 | 🟢 Low | 2 info |
 | [@l741589/dsh-main-file-tabs](https://www.dsh.so/artifact/dsh-main-file-tabs/) | 0 | 🟢 Low | 1 info |
-| [@IcyDate/ofttold-memory](https://www.dsh.so/artifact/ofttold-memory/) | 0 | 🟢 Low | 2 info |
+| [@IcyDate/ofttold-memory](https://www.dsh.so/artifact/ofttold-memory/) | 0 | 🟢 Low | 1 info |
 | [@MyRemme/dsh-kb](https://www.dsh.so/artifact/dsh-kb-2/) | 0 | 🟢 Low | 1 warning · 6 info |
 | [@Yuankilo/dsh-memory-studio](https://www.dsh.so/artifact/dsh-memory-studio/) | 0 | 🟢 Low | 3 warning · 6 info |
 | [@kakabuxiangdong/qq-bot-pro](https://www.dsh.so/artifact/qq-bot-pro/) | 0 | 🟢 Low | 10 warning · 2 info |
 | [@xushilianzhuren/dsh-chat-search](https://www.dsh.so/artifact/dsh-chat-search-3/) | 0 | 🟢 Low | 1 warning |
 | [@Keridium/dsh-gopeed-downloader](https://www.dsh.so/artifact/dsh-gopeed-downloader/) | 0 | 🟢 Low | 2 warning · 17 info |
+| [@1720198650/dsh-cognition-engine](https://www.dsh.so/artifact/dsh-cognition-engine/) | 0 | 🟢 Low | clean |
 | [@xushilianzhuren/dsh-chat-search-ui](https://www.dsh.so/artifact/dsh-chat-search-ui/) | 0 | 🟢 Low | 7 info |
 | [@cyanxi-eb/dsh-mem](https://www.dsh.so/artifact/dsh-mem-3/) | 0 | 🟢 Low | 1 critical · 12 warning · 14 info |
 | [@vicfei/dsh-weknora-ops](https://www.dsh.so/artifact/dsh-weknora-ops/) | 0 | 🟢 Low | 3 warning · 5 info |
 | [@Tan-TanZi/dsh-plugin-memory-sea](https://www.dsh.so/artifact/dsh-plugin-memory-sea/) | 0 | 🟢 Low | 2 info |
+| [@zou240/dsh-plugins](https://www.dsh.so/artifact/dsh-plugins-199/) | 0 | 🟢 Low | 14 warning · 27 info |
 | [@qc88620-crypto/aurora-infinite](https://www.dsh.so/artifact/aurora-infinite/) | 0 | 🟢 Low | 14 warning · 13 info |
 | [@ymz001130/dsh-style-memory](https://www.dsh.so/artifact/dsh-style-memory/) | 0 | 🟢 Low | 7 info |
 | [@lucagiftzek/dsh-workspace-rail](https://www.dsh.so/artifact/dsh-workspace-rail/) | 0 | 🟢 Low | 1 warning · 2 info |
@@ -27444,6 +27467,7 @@
 | [@13576751971/dsh-memory-band](https://www.dsh.so/artifact/dsh-memory-band/) | 0 | 🟢 Low | 1 warning · 3 info |
 | [@xyzOvO/dsh-wiki-notes](https://www.dsh.so/artifact/dsh-wiki-notes/) | 0 | 🟢 Low | 5 info |
 | [@LittleLemonJam/dsh-quick-notes](https://www.dsh.so/artifact/dsh-quick-notes/) | 0 | 🟢 Low | 7 info |
+| [@shiliman/better-plugin-combine-dsh-society](https://www.dsh.so/artifact/better-plugin-combine-dsh-society/) | 0 | 🟢 Low | 5 warning · 5 info |
 | [@MemPalace/mempalace](https://www.dsh.so/artifact/mempalace/) | 60241 | unknown | — |
 | [skill](https://www.dsh.so/artifact/skill-3/) | 9035 | unknown | — |
 | [AI_Animation](https://www.dsh.so/artifact/ai-animation/) | 1693 | unknown | — |
@@ -27473,7 +27497,6 @@
 | [everything-antigravity](https://www.dsh.so/artifact/everything-antigravity/) | 2 | unknown | clean |
 | [Offical-paper-Wrighting--Chinese--skill](https://www.dsh.so/artifact/offical-paper-wrighting-chinese-skill/) | 2 | unknown | clean |
 | [dsh-modellix-web-tools](https://www.dsh.so/artifact/dsh-modellix-web-tools/) | 2 | unknown | clean |
-| [dsh-client-ui-knowledge-cards](https://www.dsh.so/artifact/dsh-client-ui-knowledge-cards/) | 2 | unknown | clean |
 | [@wula1223/dsh-plugin-dev](https://www.dsh.so/artifact/dsh-plugin-dev-8/) | 2 | unknown | clean |
 | [@lvsun080403/Bonsai-27B-72K-DSH-](https://www.dsh.so/artifact/bonsai-27b-72k-dsh/) | 2 | unknown | — |
 | [@dialling/dsh-graph-view](https://www.dsh.so/artifact/dsh-graph-view/) | 2 | unknown | — |
@@ -27484,10 +27507,8 @@
 | [dsh-text-open-source](https://www.dsh.so/artifact/dsh-text-open-source/) | 1 | unknown | clean |
 | [cn-source-research](https://www.dsh.so/artifact/cn-source-research/) | 1 | unknown | clean |
 | [dsh-quickstart](https://www.dsh.so/artifact/dsh-quickstart-2/) | 1 | unknown | clean |
-| [dsh-markdown-reader](https://www.dsh.so/artifact/dsh-markdown-reader/) | 1 | unknown | 6 info |
 | [dsh-plugin-authoring-guide](https://www.dsh.so/artifact/dsh-plugin-authoring-guide/) | 1 | unknown | clean |
 | [@dsh-so/dsh-plugin-finder](https://www.dsh.so/artifact/dsh-plugin-finder-2/) | 1 | unknown | — |
-| [dsh-mdvault](https://www.dsh.so/artifact/dsh-mdvault/) | 1 | unknown | 5 info |
 | [@OMSociety/dsh-mineru](https://www.dsh.so/artifact/dsh-mineru-2/) | 1 | unknown | — |
 | [@ruiyukirin/dsh-prompt-enhance-kirin](https://www.dsh.so/artifact/dsh-prompt-enhance-kirin/) | 1 | unknown | — |
 | [@bloodarea/dsh-knowspace](https://www.dsh.so/artifact/dsh-knowspace/) | 1 | unknown | clean |
@@ -27499,11 +27520,7 @@
 | [@bugtakue/ronge-skill-studio](https://www.dsh.so/artifact/ronge-skill-studio/) | 1 | unknown | — |
 | [@YAOXIAOYUAN0802/Crow-purge](https://www.dsh.so/artifact/crow-purge/) | 1 | unknown | — |
 | [@liyuxuan20111101/stronger-dsh](https://www.dsh.so/artifact/stronger-dsh/) | 1 | unknown | — |
-| [@Moming114514/Sanye-dsh](https://www.dsh.so/artifact/sanye-dsh/) | 1 | unknown | — |
 | [@JosephHy/dsh-md-plus](https://www.dsh.so/artifact/dsh-md-plus/) | 1 | unknown | 4 info |
-| [@sergey-akhalkov/dsh-setup](https://www.dsh.so/artifact/dsh-setup-4/) | 1 | unknown | — |
-| [@bychance6600/dsh-fish-river](https://www.dsh.so/artifact/dsh-fish-river/) | 1 | unknown | — |
-| [@Lumivox-wiz/memory-lattice](https://www.dsh.so/artifact/memory-lattice/) | 1 | unknown | — |
 | [@xinghailvzhe/memory-brain-graph-](https://www.dsh.so/artifact/memory-brain-graph/) | 1 | unknown | — |
 | [Asian-Parents_agent-style](https://www.dsh.so/artifact/asian-parents-agent-style/) | 0 | unknown | clean |
 | [dsh-plugin-research](https://www.dsh.so/artifact/dsh-plugin-research/) | 0 | unknown | clean |
@@ -27526,7 +27543,6 @@
 | [dsh-markdown-wysiwyg](https://www.dsh.so/artifact/dsh-markdown-wysiwyg/) | 0 | unknown | — |
 | [dsh-creator-skills](https://www.dsh.so/artifact/dsh-creator-skills/) | 0 | unknown | — |
 | [wuming-books-mcp](https://www.dsh.so/artifact/wuming-books-mcp/) | 0 | unknown | clean |
-| [xby-cellosaurus](https://www.dsh.so/artifact/xby-cellosaurus/) | 0 | unknown | 4 info |
 | [um-dsh-plugin-skills](https://www.dsh.so/artifact/um-dsh-plugin-skills/) | 0 | unknown | clean |
 | [moqian-dsh-plugin-list](https://www.dsh.so/artifact/moqian-dsh-plugin-list/) | 0 | unknown | clean |
 | [dsh-plugins-list](https://www.dsh.so/artifact/dsh-plugins-list/) | 0 | unknown | clean |
@@ -27599,15 +27615,11 @@
 | [@reaxlll/affect-kit](https://www.dsh.so/artifact/affect-kit/) | 0 | unknown | — |
 | [@moqinghua2020/dsh-plugin-patrol](https://www.dsh.so/artifact/dsh-plugin-patrol/) | 0 | unknown | — |
 | [@touzi0/dsh-jianxiang-v2](https://www.dsh.so/artifact/dsh-jianxiang-v2/) | 0 | unknown | — |
-| [@reaxlll/emotional-memory](https://www.dsh.so/artifact/emotional-memory/) | 0 | unknown | — |
 | [@Elmeis/dsh-web-search-duckduckgo](https://www.dsh.so/artifact/dsh-web-search-duckduckgo-2/) | 0 | unknown | — |
-| [@aisubei/CHAJIAN](https://www.dsh.so/artifact/chajian/) | 0 | unknown | — |
-| [@GrgChain/deepseek-harness-cloud](https://www.dsh.so/artifact/deepseek-harness-cloud-2/) | 0 | unknown | — |
-| [@zou240/dsh-plugins](https://www.dsh.so/artifact/dsh-plugins-199/) | 0 | unknown | — |
-| [@shiliman/better-plugin-combine-dsh-society](https://www.dsh.so/artifact/better-plugin-combine-dsh-society/) | 0 | unknown | — |
 | [@lvzhuojun/dsh-companion-memory](https://www.dsh.so/artifact/dsh-companion-memory-4/) | 0 | unknown | — |
+| [@voltarenyah/dsh-prompt-note](https://www.dsh.so/artifact/dsh-prompt-note/) | 0 | unknown | — |
 
-## storage — 3075 个
+## storage — 3077 个
 
 | 插件 | 星级 | 风险 | 命中 |
 |---|---|---|---|
@@ -27616,6 +27628,7 @@
 | [deepseek-harness-android-app](https://www.dsh.so/artifact/deepseek-harness-android-app/) | 22 | 🟠 High | 7 warning · 4 info |
 | [deepseek-harness-web-docker](https://www.dsh.so/artifact/deepseek-harness-web-docker/) | 14 | 🟠 High | 2 critical |
 | [dsh-livechat](https://www.dsh.so/artifact/dsh-livechat/) | 11 | 🟠 High | 9 warning · 11 info |
+| [dsh-open-a2a-net](https://www.dsh.so/artifact/dsh-open-a2a-net/) | 6 | 🟠 High | clean |
 | [dsh-toolbox-web](https://www.dsh.so/artifact/dsh-toolbox-web/) | 4 | 🟠 High | 17 warning · 15 info |
 | [dsh-pet](https://www.dsh.so/artifact/dsh-pet-6/) | 3 | 🟠 High | 5 warning · 16 info |
 | [dsh-qrcode-hassle-free](https://www.dsh.so/artifact/dsh-qrcode-hassle-free/) | 3 | 🟠 High | 8 warning · 14 info |
@@ -27753,7 +27766,7 @@
 | [mnemon](https://www.dsh.so/artifact/mnemon/) | 680 | 🟢 Low | 2 warning · 1 info |
 | [graph-memory](https://www.dsh.so/artifact/graph-memory/) | 664 | 🟢 Low | 14 info |
 | [dsh-synapse](https://www.dsh.so/artifact/dsh-synapse/) | 645 | 🟢 Low | 9 info |
-| [dsh-cost-meter](https://www.dsh.so/artifact/dsh-cost-meter/) | 596 | 🟢 Low | 3 info |
+| [dsh-cost-meter](https://www.dsh.so/artifact/dsh-cost-meter/) | 596 | 🟢 Low | 2 info |
 | [dsh-adult-tension](https://www.dsh.so/artifact/dsh-adult-tension/) | 452 | 🟢 Low | clean |
 | [dsh-skill-adult-tension-narrative](https://www.dsh.so/artifact/dsh-skill-adult-tension-narrative/) | 450 | 🟢 Low | clean |
 | [dsh-meow-memory](https://www.dsh.so/artifact/dsh-meow-memory/) | 348 | 🟢 Low | 6 info |
@@ -27831,7 +27844,7 @@
 | [@rezon-aki/dsh-streamfold](https://www.dsh.so/artifact/dsh-streamfold/) | 25 | 🟢 Low | clean |
 | [@kuroshio4396/dafayu-pixiv-duty](https://www.dsh.so/artifact/dafayu-pixiv-duty/) | 25 | 🟢 Low | 3 warning · 15 info |
 | [dsh-continual-evolve](https://www.dsh.so/artifact/dsh-continual-evolve/) | 24 | 🟢 Low | clean |
-| [sage-mem](https://www.dsh.so/artifact/sage-mem/) | 24 | 🟢 Low | 1 warning · 1 info |
+| [sage-mem](https://www.dsh.so/artifact/sage-mem/) | 24 | 🟢 Low | 1 warning |
 | [dsh-library](https://www.dsh.so/artifact/dsh-library/) | 23 | 🟢 Low | 1 warning · 1 info |
 | [dsh-ptc-plus](https://www.dsh.so/artifact/dsh-ptc-plus/) | 22 | 🟢 Low | clean |
 | [dsh-archived-sessions](https://www.dsh.so/artifact/dsh-archived-sessions/) | 21 | 🟢 Low | 1 warning · 2 info |
@@ -27970,7 +27983,6 @@
 | [dsh-autonomy](https://www.dsh.so/artifact/dsh-autonomy-2/) | 6 | 🟢 Low | clean |
 | [dsh-archive-manager](https://www.dsh.so/artifact/dsh-archive-manager-7/) | 6 | 🟢 Low | 2 info |
 | [dsh-off-peak-message](https://www.dsh.so/artifact/dsh-off-peak-message/) | 6 | 🟢 Low | 2 info |
-| [dsh-open-a2a-net](https://www.dsh.so/artifact/dsh-open-a2a-net/) | 6 | 🟢 Low | 5 info |
 | [dsh-inline-comments](https://www.dsh.so/artifact/dsh-inline-comments/) | 6 | 🟢 Low | clean |
 | [dsh-session-categories](https://www.dsh.so/artifact/dsh-session-categories/) | 6 | 🟢 Low | clean |
 | [dsh-openrouter-providers](https://www.dsh.so/artifact/dsh-openrouter-providers/) | 6 | 🟢 Low | 2 warning · 7 info |
@@ -28016,7 +28028,7 @@
 | [dsh-activity-pane](https://www.dsh.so/artifact/dsh-activity-pane/) | 5 | 🟢 Low | 2 info |
 | [dsh-hindsight](https://www.dsh.so/artifact/dsh-hindsight/) | 5 | 🟢 Low | 1 info |
 | [dsh-session-persistence-mysql](https://www.dsh.so/artifact/dsh-session-persistence-mysql/) | 5 | 🟢 Low | 1 info |
-| [dsh-ticktick](https://www.dsh.so/artifact/dsh-ticktick-2/) | 5 | 🟢 Low | clean |
+| [dsh-ticktick](https://www.dsh.so/artifact/dsh-ticktick-2/) | 5 | 🟢 Low | 1 warning · 8 info |
 | [lyshell-archive](https://www.dsh.so/artifact/lyshell-archive/) | 5 | 🟢 Low | 3 warning · 3 info |
 | [dsh-later](https://www.dsh.so/artifact/dsh-later/) | 5 | 🟢 Low | clean |
 | [@brunhildzhou/dsh-context-zip](https://www.dsh.so/artifact/dsh-context-zip/) | 5 | 🟢 Low | clean |
@@ -28178,7 +28190,7 @@
 | [@LanFeng97/dsh-bottom-cost](https://www.dsh.so/artifact/dsh-bottom-cost/) | 3 | 🟢 Low | 3 info |
 | [@Li-0803/dsh-session-search](https://www.dsh.so/artifact/dsh-session-search-8/) | 3 | 🟢 Low | 2 info |
 | [@Rice00/dsh-tree-view](https://www.dsh.so/artifact/dsh-tree-view/) | 3 | 🟢 Low | 13 info |
-| [@zhang-guo-wen/dsh-mcp-manager](https://www.dsh.so/artifact/dsh-mcp-manager-20/) | 3 | 🟢 Low | 3 info |
+| [@zhang-guo-wen/dsh-mcp-manager](https://www.dsh.so/artifact/dsh-mcp-manager-20/) | 3 | 🟢 Low | clean |
 | [@Huo-yang/dsh-session-trash](https://www.dsh.so/artifact/dsh-session-trash-2/) | 3 | 🟢 Low | 6 info |
 | [@OtterMind/sqlx](https://www.dsh.so/artifact/sqlx/) | 3 | 🟢 Low | clean |
 | [@ytftu/dsh-session-cost](https://www.dsh.so/artifact/dsh-session-cost-13/) | 3 | 🟢 Low | 1 warning · 7 info |
@@ -28341,7 +28353,7 @@
 | [dsh-plugin-context-trim](https://www.dsh.so/artifact/dsh-plugin-context-trim/) | 2 | 🟢 Low | 7 info |
 | [dsh-todo-float-ball](https://www.dsh.so/artifact/dsh-todo-float-ball/) | 2 | 🟢 Low | 4 info |
 | [dsh-session-management](https://www.dsh.so/artifact/dsh-session-management-2/) | 2 | 🟢 Low | clean |
-| [dsh-plugin-kit](https://www.dsh.so/artifact/dsh-plugin-kit-4/) | 2 | 🟢 Low | clean |
+| [dsh-plugin-kit](https://www.dsh.so/artifact/dsh-plugin-kit-4/) | 2 | 🟢 Low | 2 info |
 | [dsh-plugin-session-notes](https://www.dsh.so/artifact/dsh-plugin-session-notes/) | 2 | 🟢 Low | 2 info |
 | [dsh-error-audit](https://www.dsh.so/artifact/dsh-error-audit/) | 2 | 🟢 Low | 2 info |
 | [work-charter-dsh](https://www.dsh.so/artifact/work-charter-dsh/) | 2 | 🟢 Low | clean |
@@ -28432,7 +28444,7 @@
 | [@Linusteller/dsh-session-delete](https://www.dsh.so/artifact/dsh-session-delete-43/) | 2 | 🟢 Low | 2 info |
 | [@zuoyunlai/dsh-pet-plugin](https://www.dsh.so/artifact/dsh-pet-plugin-2/) | 2 | 🟢 Low | 10 info |
 | [@uugvkbvkdjbsdbvwxxl/dsh-plugin-web-annotate](https://www.dsh.so/artifact/dsh-plugin-web-annotate/) | 2 | 🟢 Low | 2 info |
-| [@Natsubrei/dsh-comfyui-panel](https://www.dsh.so/artifact/dsh-comfyui-panel-2/) | 2 | 🟢 Low | 5 warning · 13 info |
+| [@Natsubrei/dsh-comfyui-panel](https://www.dsh.so/artifact/dsh-comfyui-panel-2/) | 2 | 🟢 Low | 5 warning · 14 info |
 | [@dream-fish69/dsh-session-workspace-organizer](https://www.dsh.so/artifact/dsh-session-workspace-organizer/) | 2 | 🟢 Low | 6 warning · 10 info |
 | [@hxql666/dsh-persona-manager](https://www.dsh.so/artifact/dsh-persona-manager/) | 2 | 🟢 Low | 4 info |
 | [@chameleonn4/dsh-codex-history](https://www.dsh.so/artifact/dsh-codex-history/) | 2 | 🟢 Low | 5 warning · 19 info |
@@ -28453,8 +28465,8 @@
 | [@qinghuaju/dsh-memory-tree](https://www.dsh.so/artifact/dsh-memory-tree/) | 2 | 🟢 Low | 5 info |
 | [@Augl-l/dsh-session-search](https://www.dsh.so/artifact/dsh-session-search-13/) | 2 | 🟢 Low | 2 info |
 | [@BuvkB/dsh-ugreen-nas](https://www.dsh.so/artifact/dsh-ugreen-nas/) | 2 | 🟢 Low | 1 warning · 2 info |
-| [@dryw/dsh-egm](https://www.dsh.so/artifact/dsh-egm-2/) | 2 | 🟢 Low | 5 info |
-| [@RayrunOS/dsh-rayrun-computer](https://www.dsh.so/artifact/dsh-rayrun-computer/) | 2 | 🟢 Low | 3 critical · 3 warning · 23 info |
+| [@dryw/dsh-egm](https://www.dsh.so/artifact/dsh-egm-2/) | 2 | 🟢 Low | 1 warning · 6 info |
+| [@RayrunOS/dsh-rayrun-computer](https://www.dsh.so/artifact/dsh-rayrun-computer/) | 2 | 🟢 Low | 3 critical · 3 warning · 16 info |
 | [@easychen/dsh-workspace-recent-sort](https://www.dsh.so/artifact/dsh-workspace-recent-sort/) | 2 | 🟢 Low | 2 info |
 | [dsh-safe-delete](https://www.dsh.so/artifact/dsh-safe-delete/) | 1 | 🟢 Low | clean |
 | [dsh-archive-manager](https://www.dsh.so/artifact/dsh-archive-manager/) | 1 | 🟢 Low | 1 info |
@@ -28748,6 +28760,7 @@
 | [dsh-self-improvement](https://www.dsh.so/artifact/dsh-self-improvement/) | 1 | 🟢 Low | 3 info |
 | [dsh-session-migration-repair](https://www.dsh.so/artifact/dsh-session-migration-repair/) | 1 | 🟢 Low | 2 info |
 | [dsh-token-live](https://www.dsh.so/artifact/dsh-token-live/) | 1 | 🟢 Low | clean |
+| [dsh-file-explorer](https://www.dsh.so/artifact/dsh-file-explorer-9/) | 1 | 🟢 Low | clean |
 | [dsh-project-context](https://www.dsh.so/artifact/dsh-project-context-2/) | 1 | 🟢 Low | clean |
 | [dsh-chat-cost](https://www.dsh.so/artifact/dsh-chat-cost/) | 1 | 🟢 Low | 2 warning · 8 info |
 | [dsh-rewind](https://www.dsh.so/artifact/dsh-rewind-9/) | 1 | 🟢 Low | 1 warning |
@@ -29049,7 +29062,7 @@
 | [@Aizai9527/dsh-session-finder](https://www.dsh.so/artifact/dsh-session-finder/) | 1 | 🟢 Low | 7 info |
 | [@qiaozheng9/dsh-delete-session](https://www.dsh.so/artifact/dsh-delete-session-8/) | 1 | 🟢 Low | 9 info |
 | [@seally-web/dsh-matlab-runner](https://www.dsh.so/artifact/dsh-matlab-runner/) | 1 | 🟢 Low | 4 warning · 15 info |
-| [@good-saltfish/dsh-multi-session](https://www.dsh.so/artifact/dsh-multi-session/) | 1 | 🟢 Low | 1 warning · 11 info |
+| [@good-saltfish/dsh-multi-session](https://www.dsh.so/artifact/dsh-multi-session/) | 1 | 🟢 Low | 2 warning · 12 info |
 | [@koi128bit/dsh-session-git](https://www.dsh.so/artifact/dsh-session-git-2/) | 1 | 🟢 Low | 2 warning · 5 info |
 | [@CalamitySpiritKite/dsh-session-fix](https://www.dsh.so/artifact/dsh-session-fix/) | 1 | 🟢 Low | 2 info |
 | [@nuet9/dsh-session-categories](https://www.dsh.so/artifact/dsh-session-categories-3/) | 1 | 🟢 Low | 4 info |
@@ -29066,8 +29079,11 @@
 | [@YokosWY/dsh-guard](https://www.dsh.so/artifact/dsh-guard-3/) | 1 | 🟢 Low | 5 info |
 | [@xuedipiaofei/dsh-session-title-stamp](https://www.dsh.so/artifact/dsh-session-title-stamp/) | 1 | 🟢 Low | 2 info |
 | [@hhuapen/dsh-per-session-folder](https://www.dsh.so/artifact/dsh-per-session-folder/) | 1 | 🟢 Low | 1 info |
-| [@TLEWA/dsh-sidebar-row-menu](https://www.dsh.so/artifact/dsh-sidebar-row-menu/) | 1 | 🟢 Low | 2 warning · 7 info |
+| [@TLEWA/dsh-sidebar-row-menu](https://www.dsh.so/artifact/dsh-sidebar-row-menu/) | 1 | 🟢 Low | 2 warning · 12 info |
 | [@xiaoran0829/dsh-session-deliverables](https://www.dsh.so/artifact/dsh-session-deliverables/) | 1 | 🟢 Low | 1 info |
+| [@mxw0808/dsh-cookie-guard](https://www.dsh.so/artifact/dsh-cookie-guard-6/) | 1 | 🟢 Low | 1 warning · 1 info |
+| [@qyy2005/dsh-session-trash](https://www.dsh.so/artifact/dsh-session-trash-10/) | 1 | 🟢 Low | 3 info |
+| [@Lumivox-wiz/memory-lattice](https://www.dsh.so/artifact/memory-lattice/) | 1 | 🟢 Low | 1 warning · 4 info |
 | [dsh-local-filetree](https://www.dsh.so/artifact/dsh-local-filetree/) | 0 | 🟢 Low | 2 info |
 | [dsh-memory](https://www.dsh.so/artifact/dsh-memory/) | 0 | 🟢 Low | clean |
 | [dsh-plugin-wepre](https://www.dsh.so/artifact/dsh-plugin-wepre/) | 0 | 🟢 Low | 4 info |
@@ -29675,7 +29691,7 @@
 | [@1959377950-dotcom/dsh-workspace-archive-all](https://www.dsh.so/artifact/dsh-workspace-archive-all/) | 0 | 🟢 Low | clean |
 | [@xchannel1987/dsh-sdd-progress-xc](https://www.dsh.so/artifact/dsh-sdd-progress-xc/) | 0 | 🟢 Low | 2 info |
 | [@yixiuzhemu/dsh-redis-plugin](https://www.dsh.so/artifact/dsh-redis-plugin/) | 0 | 🟢 Low | 1 info |
-| [@zhang-guo-wen/dsh-worktree](https://www.dsh.so/artifact/dsh-worktree-9/) | 0 | 🟢 Low | 1 warning · 1 info |
+| [@zhang-guo-wen/dsh-worktree](https://www.dsh.so/artifact/dsh-worktree-9/) | 0 | 🟢 Low | clean |
 | [@boyl/dsh-sidebar-pins](https://www.dsh.so/artifact/dsh-sidebar-pins/) | 0 | 🟢 Low | 6 info |
 | [@TOP1Wu/dsh-session-isolation](https://www.dsh.so/artifact/dsh-session-isolation-2/) | 0 | 🟢 Low | 1 info |
 | [@wuenna/dsh-deepseek-cost](https://www.dsh.so/artifact/dsh-deepseek-cost/) | 0 | 🟢 Low | 1 info |
@@ -30265,7 +30281,7 @@
 | [@7gzgn/dsh-tool-gate](https://www.dsh.so/artifact/dsh-tool-gate/) | 0 | 🟢 Low | 1 info |
 | [@marya505/dsh-fs-compact](https://www.dsh.so/artifact/dsh-fs-compact/) | 0 | 🟢 Low | clean |
 | [@ugg-ki/dsh-skill-manager](https://www.dsh.so/artifact/dsh-skill-manager-34/) | 0 | 🟢 Low | 1 critical · 2 info |
-| [@dafantong01/dsh-memory-palace](https://www.dsh.so/artifact/dsh-memory-palace-2/) | 0 | 🟢 Low | 10 warning · 5 info |
+| [@dafantong01/dsh-memory-palace](https://www.dsh.so/artifact/dsh-memory-palace-2/) | 0 | 🟢 Low | 11 warning · 5 info |
 | [@CoCoCoDeDeDe/dsh-session-notifier](https://www.dsh.so/artifact/dsh-session-notifier/) | 0 | 🟢 Low | 7 warning · 6 info |
 | [@rrkyd/dsh-ca-image](https://www.dsh.so/artifact/dsh-ca-image/) | 0 | 🟢 Low | clean |
 | [@Denis-Tang/dsh-agent-board](https://www.dsh.so/artifact/dsh-agent-board-3/) | 0 | 🟢 Low | clean |
@@ -30435,7 +30451,7 @@
 | [@Dax233/dsh-sidebar-ux](https://www.dsh.so/artifact/dsh-sidebar-ux/) | 0 | 🟢 Low | clean |
 | [@adithyanraj03/dsh-mcp-summon](https://www.dsh.so/artifact/dsh-mcp-summon/) | 0 | 🟢 Low | 1 warning · 2 info |
 | [@ReWebaiyu/dsh-qq-console](https://www.dsh.so/artifact/dsh-qq-console-2/) | 0 | 🟢 Low | 8 warning · 15 info |
-| [@brantshin/dsh-hotkey-enhance](https://www.dsh.so/artifact/dsh-hotkey-enhance/) | 0 | 🟢 Low | 2 info |
+| [@brantshin/dsh-hotkey-enhance](https://www.dsh.so/artifact/dsh-hotkey-enhance/) | 0 | 🟢 Low | 3 info |
 | [@ZX-yiyuzheluoji/dsh-font-wheel](https://www.dsh.so/artifact/dsh-font-wheel/) | 0 | 🟢 Low | 2 info |
 | [@Naiqey-Star/dsh-aichat-bridge](https://www.dsh.so/artifact/dsh-aichat-bridge/) | 0 | 🟢 Low | 1 warning · 3 info |
 | [@dingchenhui0618-arch/dsh-pet-ledger](https://www.dsh.so/artifact/dsh-pet-ledger/) | 0 | 🟢 Low | 4 info |
@@ -30483,7 +30499,7 @@
 | [@wiiwings1988/dsh-agent-bridge](https://www.dsh.so/artifact/dsh-agent-bridge-5/) | 0 | 🟢 Low | 5 info |
 | [@JKBJ828/dsh-context-manager](https://www.dsh.so/artifact/dsh-context-manager-2/) | 0 | 🟢 Low | 1 info |
 | [@wodexiaoling/dsh-plugin-memory-four-books](https://www.dsh.so/artifact/dsh-plugin-memory-four-books/) | 0 | 🟢 Low | 3 warning · 1 info |
-| [@HCQM/dsh-session-merge](https://www.dsh.so/artifact/dsh-session-merge-2/) | 0 | 🟢 Low | 1 warning · 1 info |
+| [@HCQM/dsh-session-merge](https://www.dsh.so/artifact/dsh-session-merge-2/) | 0 | 🟢 Low | 4 warning · 3 info |
 | [@deqingLv/dsh-slash-new](https://www.dsh.so/artifact/dsh-slash-new/) | 0 | 🟢 Low | clean |
 | [@OnebugIS/dsh-storage-inspector](https://www.dsh.so/artifact/dsh-storage-inspector/) | 0 | 🟢 Low | 1 warning · 6 info |
 | [@ozjxnxh/dsh-prompt-enhance-keyless](https://www.dsh.so/artifact/dsh-prompt-enhance-keyless/) | 0 | 🟢 Low | 1 warning · 6 info |
@@ -30535,7 +30551,7 @@
 | [@Gentaine/dsh-qq-memory](https://www.dsh.so/artifact/dsh-qq-memory-2/) | 0 | 🟢 Low | 3 info |
 | [@3542967095/dsh-session-delete](https://www.dsh.so/artifact/dsh-session-delete-54/) | 0 | 🟢 Low | 7 info |
 | [@Tracest/dsh-session-inbox](https://www.dsh.so/artifact/dsh-session-inbox/) | 0 | 🟢 Low | 4 info |
-| [@Github-Anderson/dsh-shanghaitech-genai](https://www.dsh.so/artifact/dsh-shanghaitech-genai/) | 0 | 🟢 Low | 1 warning · 6 info |
+| [@Github-Anderson/dsh-shanghaitech-genai](https://www.dsh.so/artifact/dsh-shanghaitech-genai/) | 0 | 🟢 Low | 1 warning · 7 info |
 | [@chilingling/dsh-session-pause](https://www.dsh.so/artifact/dsh-session-pause-2/) | 0 | 🟢 Low | 3 info |
 | [@yukingm/dsh-plugin-layout](https://www.dsh.so/artifact/dsh-plugin-layout/) | 0 | 🟢 Low | 2 info |
 | [@notpdpton/dsh-session-continue](https://www.dsh.so/artifact/dsh-session-continue-2/) | 0 | 🟢 Low | 2 info |
@@ -30565,7 +30581,7 @@
 | [@imchangchang/dsh-tab](https://www.dsh.so/artifact/dsh-tab/) | 0 | 🟢 Low | 3 info |
 | [@xkzm123/dsh-browser-bridge](https://www.dsh.so/artifact/dsh-browser-bridge-4/) | 0 | 🟢 Low | 1 warning · 3 info |
 | [@taoziliyouchong/dsh-session-autarchive](https://www.dsh.so/artifact/dsh-session-autarchive/) | 0 | 🟢 Low | 6 info |
-| [@bloodarea/dsh-pets](https://www.dsh.so/artifact/dsh-pets-4/) | 0 | 🟢 Low | 6 info |
+| [@bloodarea/dsh-pets](https://www.dsh.so/artifact/dsh-pets-4/) | 0 | 🟢 Low | 1 warning · 3 info |
 | [@liaoli-hero/dsh-retro](https://www.dsh.so/artifact/dsh-retro-2/) | 0 | 🟢 Low | 2 critical · 4 info |
 | [@yueyexiayu/dsh-tongji](https://www.dsh.so/artifact/dsh-tongji/) | 0 | 🟢 Low | 1 info |
 | [@JohnnnSinaaa/dsh-report-fix](https://www.dsh.so/artifact/dsh-report-fix/) | 0 | 🟢 Low | clean |
@@ -30626,12 +30642,17 @@
 | [@devzer0o0/dsh-grok-buddy](https://www.dsh.so/artifact/dsh-grok-buddy/) | 0 | 🟢 Low | 2 info |
 | [@nobodyhere34/dsh-session-subagent-models](https://www.dsh.so/artifact/dsh-session-subagent-models/) | 0 | 🟢 Low | 1 warning · 3 info |
 | [@wzciczw/dsh-worktree-toggle](https://www.dsh.so/artifact/dsh-worktree-toggle/) | 0 | 🟢 Low | 1 warning · 1 info |
-| [@astephengoo-arch/dsh-task-deck](https://www.dsh.so/artifact/dsh-task-deck/) | 0 | 🟢 Low | 3 info |
+| [@astephengoo-arch/dsh-task-deck](https://www.dsh.so/artifact/dsh-task-deck/) | 0 | 🟢 Low | 1 warning · 3 info |
 | [@hangdingding/breezetts-dsh-0.2-archive](https://www.dsh.so/artifact/breezetts-dsh-0-2-archive/) | 0 | 🟢 Low | 2 critical · 1 warning · 11 info |
 | [@xiaobaga281/dsh-session-manager](https://www.dsh.so/artifact/dsh-session-manager-27/) | 0 | 🟢 Low | 1 warning · 3 info |
 | [@zach-bworld/dsh-session-notify](https://www.dsh.so/artifact/dsh-session-notify-5/) | 0 | 🟢 Low | clean |
 | [@LittleLemonJam/dsh-quick-notes](https://www.dsh.so/artifact/dsh-quick-notes/) | 0 | 🟢 Low | 7 info |
 | [@lixiangzhong/dsh-active-chat](https://www.dsh.so/artifact/dsh-active-chat/) | 0 | 🟢 Low | clean |
+| [@5ysy/dsh-jingle-notch](https://www.dsh.so/artifact/dsh-jingle-notch/) | 0 | 🟢 Low | 4 warning · 9 info |
+| [@flyeasy/dsh-session-overview](https://www.dsh.so/artifact/dsh-session-overview/) | 0 | 🟢 Low | 2 info |
+| [@zhezhi33/dsh-session-recycle](https://www.dsh.so/artifact/dsh-session-recycle-2/) | 0 | 🟢 Low | 2 warning · 1 info |
+| [@XunWuJian/dsh-git-session-vault](https://www.dsh.so/artifact/dsh-git-session-vault/) | 0 | 🟢 Low | 1 warning · 6 info |
+| [@quanwenbo/dsh-wide-focus](https://www.dsh.so/artifact/dsh-wide-focus/) | 0 | 🟢 Low | 4 warning · 18 info |
 | [@qiz029/dscode](https://www.dsh.so/artifact/dscode/) | 999 | unknown | — |
 | [dsh-plugin-skills](https://www.dsh.so/artifact/dsh-plugin-skills/) | 14 | unknown | clean |
 | [@gluztm/DSHGuard](https://www.dsh.so/artifact/dshguard/) | 5 | unknown | clean |
@@ -30640,14 +30661,10 @@
 | [dsh-session-plugin-manager](https://www.dsh.so/artifact/dsh-session-plugin-manager/) | 1 | unknown | 1 info |
 | [dsh-channel-spec](https://www.dsh.so/artifact/dsh-channel-spec/) | 1 | unknown | clean |
 | [dsh-plugin-authoring-guide](https://www.dsh.so/artifact/dsh-plugin-authoring-guide/) | 1 | unknown | clean |
-| [dsh-file-explorer](https://www.dsh.so/artifact/dsh-file-explorer-9/) | 1 | unknown | clean |
 | [@cyh3436332528/dsh-plugin-session-purge](https://www.dsh.so/artifact/dsh-plugin-session-purge/) | 1 | unknown | clean |
 | [@wuwaka/dsh-rehearsal](https://www.dsh.so/artifact/dsh-rehearsal/) | 1 | unknown | — |
 | [@ruiyukirin/dsh-prompt-enhance-kirin](https://www.dsh.so/artifact/dsh-prompt-enhance-kirin/) | 1 | unknown | — |
 | [@racheren/dsh-plugin-restart](https://www.dsh.so/artifact/dsh-plugin-restart-4/) | 1 | unknown | — |
-| [@mxw0808/dsh-cookie-guard](https://www.dsh.so/artifact/dsh-cookie-guard-6/) | 1 | unknown | — |
-| [@qyy2005/dsh-session-trash](https://www.dsh.so/artifact/dsh-session-trash-10/) | 1 | unknown | — |
-| [@Lumivox-wiz/memory-lattice](https://www.dsh.so/artifact/memory-lattice/) | 1 | unknown | — |
 | [timeweave-harness-plugin](https://www.dsh.so/artifact/timeweave-harness-plugin/) | 0 | unknown | clean |
 | [dsh-j-space](https://www.dsh.so/artifact/dsh-j-space/) | 0 | unknown | clean |
 | [feedback-loop-dsh](https://www.dsh.so/artifact/feedback-loop-dsh/) | 0 | unknown | clean |
@@ -30681,11 +30698,8 @@
 | [@railgun20001/dsh-session-hub](https://www.dsh.so/artifact/dsh-session-hub-2/) | 0 | unknown | — |
 | [@xclj123/dsh-effort-auto-toggle](https://www.dsh.so/artifact/dsh-effort-auto-toggle/) | 0 | unknown | — |
 | [@EndlessPoem/dsh-session-delete](https://www.dsh.so/artifact/dsh-session-delete-53/) | 0 | unknown | — |
-| [@5ysy/dsh-jingle-notch](https://www.dsh.so/artifact/dsh-jingle-notch/) | 0 | unknown | — |
-| [@flyeasy/dsh-session-overview](https://www.dsh.so/artifact/dsh-session-overview/) | 0 | unknown | — |
-| [@zhezhi33/dsh-session-recycle](https://www.dsh.so/artifact/dsh-session-recycle-2/) | 0 | unknown | — |
-| [@XunWuJian/dsh-git-session-vault](https://www.dsh.so/artifact/dsh-git-session-vault/) | 0 | unknown | — |
-| [@quanwenbo/dsh-wide-focus](https://www.dsh.so/artifact/dsh-wide-focus/) | 0 | unknown | — |
+| [@jihaoran222/dsh-qq-violet](https://www.dsh.so/artifact/dsh-qq-violet/) | 0 | unknown | — |
+| [@voltarenyah/dsh-prompt-note](https://www.dsh.so/artifact/dsh-prompt-note/) | 0 | unknown | — |
 
 ## automation — 2834 个
 
@@ -30812,7 +30826,7 @@
 | [@niubi6668889595/dsh-autoupdater](https://www.dsh.so/artifact/dsh-autoupdater/) | 1 | 🟡 Medium | 1 critical · 7 warning · 12 info |
 | [@aitcmhk-web/DSH-bot](https://www.dsh.so/artifact/dsh-bot-2/) | 1 | 🟡 Medium | 8 warning · 9 info |
 | [@xiamubumu/dsh-composer-launcher](https://www.dsh.so/artifact/dsh-composer-launcher/) | 1 | 🟡 Medium | 12 warning · 20 info |
-| [@111xjyuan/dsh-desktop-sidecar](https://www.dsh.so/artifact/dsh-desktop-sidecar/) | 1 | 🟡 Medium | 5 warning · 2 info |
+| [@111xjyuan/dsh-desktop-sidecar](https://www.dsh.so/artifact/dsh-desktop-sidecar/) | 1 | 🟡 Medium | 6 warning · 2 info |
 | [@songmingjun3/dsh-kitchen-plugin](https://www.dsh.so/artifact/dsh-kitchen-plugin/) | 1 | 🟡 Medium | 2 warning · 3 info |
 | [@Moosphan/dsh-qq-farm](https://www.dsh.so/artifact/dsh-qq-farm/) | 1 | 🟡 Medium | 11 warning · 29 info |
 | [dsh-omnibridge](https://www.dsh.so/artifact/dsh-omnibridge/) | 0 | 🟡 Medium | 3 critical · 4 warning · 22 info |
@@ -30873,8 +30887,8 @@
 | [@Windfarer/dsh-wechat-ai-bridge](https://www.dsh.so/artifact/dsh-wechat-ai-bridge/) | 0 | 🟡 Medium | 7 warning · 6 info |
 | [@1708994293-hue/dsh-auto-update](https://www.dsh.so/artifact/dsh-auto-update-4/) | 0 | 🟡 Medium | 6 warning · 8 info |
 | [@Bear0117/dsh-plugin-recursive-harness](https://www.dsh.so/artifact/dsh-plugin-recursive-harness/) | 0 | 🟡 Medium | 9 warning · 6 info |
-| [@lixiangdong122333/dsh-notify](https://www.dsh.so/artifact/dsh-notify-37/) | 0 | 🟡 Medium | 3 warning · 10 info |
-| [@Eason-22/dsh-autorestart](https://www.dsh.so/artifact/dsh-autorestart/) | 0 | 🟡 Medium | 1 critical · 5 warning · 7 info |
+| [@lixiangdong122333/dsh-notify](https://www.dsh.so/artifact/dsh-notify-37/) | 0 | 🟡 Medium | 2 warning · 11 info |
+| [@Eason-22/dsh-autorestart](https://www.dsh.so/artifact/dsh-autorestart/) | 0 | 🟡 Medium | 2 critical · 6 warning · 10 info |
 | [@757400/dsh-workbuddy-checkin](https://www.dsh.so/artifact/dsh-workbuddy-checkin-2/) | 0 | 🟡 Medium | 1 warning · 6 info |
 | [@zdd3143/dsh-vision-click](https://www.dsh.so/artifact/dsh-vision-click/) | 0 | 🟡 Medium | 4 warning · 3 info |
 | [@xieyh2002/dsh-hark-bridge](https://www.dsh.so/artifact/dsh-hark-bridge/) | 0 | 🟡 Medium | 1 critical · 4 warning · 6 info |
@@ -31134,7 +31148,7 @@
 | [ha-orchestrator](https://www.dsh.so/artifact/ha-orchestrator/) | 9 | 🟢 Low | clean |
 | [dsh-kanban](https://www.dsh.so/artifact/dsh-kanban-2/) | 9 | 🟢 Low | 5 info |
 | [dsh-ha-orchestrator](https://www.dsh.so/artifact/dsh-ha-orchestrator/) | 9 | 🟢 Low | clean |
-| [deepseek-harness-for-ide](https://www.dsh.so/artifact/deepseek-harness-for-ide/) | 9 | 🟢 Low | 4 info |
+| [deepseek-harness-for-ide](https://www.dsh.so/artifact/deepseek-harness-for-ide/) | 9 | 🟢 Low | 7 info |
 | [dsh-worktime-board](https://www.dsh.so/artifact/dsh-worktime-board/) | 9 | 🟢 Low | 5 info |
 | [ai-company-framework](https://www.dsh.so/artifact/ai-company-framework/) | 9 | 🟢 Low | 5 info |
 | [dsh-continue](https://www.dsh.so/artifact/dsh-continue-3/) | 9 | 🟢 Low | 7 info |
@@ -31271,7 +31285,7 @@
 | [dsh-messenger-gateway](https://www.dsh.so/artifact/dsh-messenger-gateway/) | 5 | 🟢 Low | 1 info |
 | [dsh-triad](https://www.dsh.so/artifact/dsh-triad/) | 5 | 🟢 Low | clean |
 | [dsh-gitea](https://www.dsh.so/artifact/dsh-gitea/) | 5 | 🟢 Low | clean |
-| [dsh-ticktick](https://www.dsh.so/artifact/dsh-ticktick-2/) | 5 | 🟢 Low | clean |
+| [dsh-ticktick](https://www.dsh.so/artifact/dsh-ticktick-2/) | 5 | 🟢 Low | 1 warning · 8 info |
 | [dsh-plugin-android-use](https://www.dsh.so/artifact/dsh-plugin-android-use/) | 5 | 🟢 Low | 3 info |
 | [maa-dsh-skill](https://www.dsh.so/artifact/maa-dsh-skill/) | 5 | 🟢 Low | 1 warning · 3 info |
 | [auto-pwa](https://www.dsh.so/artifact/auto-pwa/) | 5 | 🟢 Low | clean |
@@ -31292,7 +31306,7 @@
 | [@john-walks-slow/dsh-im-humanize](https://www.dsh.so/artifact/dsh-im-humanize/) | 5 | 🟢 Low | clean |
 | [@dsh-plugin-collection/dsh-later](https://www.dsh.so/artifact/dsh-later-2/) | 5 | 🟢 Low | clean |
 | [@achenjins/dsh-runninghub-plugin](https://www.dsh.so/artifact/dsh-runninghub-plugin/) | 5 | 🟢 Low | 1 warning |
-| [@mrzturn/dsh-switchman](https://www.dsh.so/artifact/dsh-switchman/) | 5 | 🟢 Low | 6 info |
+| [@mrzturn/dsh-switchman](https://www.dsh.so/artifact/dsh-switchman/) | 5 | 🟢 Low | 2 info |
 | [@ljcoder2015/dsh-canvas-flow](https://www.dsh.so/artifact/dsh-canvas-flow/) | 5 | 🟢 Low | clean |
 | [@pioneer666-user/specdev-workbench](https://www.dsh.so/artifact/specdev-workbench/) | 5 | 🟢 Low | 1 info |
 | [@ZSeven-W/dsh-qa](https://www.dsh.so/artifact/dsh-qa-2/) | 5 | 🟢 Low | clean |
@@ -31364,7 +31378,7 @@
 | [@ybh1291747665/dsh-peer-bus](https://www.dsh.so/artifact/dsh-peer-bus/) | 4 | 🟢 Low | 13 info |
 | [@Shuffle-1992/dsh-context-pilot](https://www.dsh.so/artifact/dsh-context-pilot/) | 4 | 🟢 Low | 2 warning · 1 info |
 | [@isheng-eqi/dsh-educoder](https://www.dsh.so/artifact/dsh-educoder/) | 4 | 🟢 Low | 1 info |
-| [@helloHub1212/dsh-windows-mcp](https://www.dsh.so/artifact/dsh-windows-mcp/) | 4 | 🟢 Low | 1 warning · 13 info |
+| [@helloHub1212/dsh-windows-mcp](https://www.dsh.so/artifact/dsh-windows-mcp/) | 4 | 🟢 Low | 1 warning · 17 info |
 | [@Fish-under-sea/dsh-agent-teams-fish](https://www.dsh.so/artifact/dsh-agent-teams-fish/) | 4 | 🟢 Low | 2 info |
 | [@dengpeihua/dsh-browser-use](https://www.dsh.so/artifact/dsh-browser-use-5/) | 4 | 🟢 Low | 2 info |
 | [@TNJ2026/promptaflow](https://www.dsh.so/artifact/promptaflow/) | 4 | 🟢 Low | clean |
@@ -31387,7 +31401,7 @@
 | [dsh-dashboard](https://www.dsh.so/artifact/dsh-dashboard/) | 3 | 🟢 Low | 2 warning · 1 info |
 | [dsh-dashboard](https://www.dsh.so/artifact/dsh-dashboard-2/) | 3 | 🟢 Low | clean |
 | [dsh-tool-browser](https://www.dsh.so/artifact/dsh-tool-browser-2/) | 3 | 🟢 Low | clean |
-| [dsh-dingtalk](https://www.dsh.so/artifact/dsh-dingtalk/) | 3 | 🟢 Low | 4 info |
+| [dsh-dingtalk](https://www.dsh.so/artifact/dsh-dingtalk/) | 3 | 🟢 Low | 5 info |
 | [dsh-vision-android](https://www.dsh.so/artifact/dsh-vision-android/) | 3 | 🟢 Low | 1 warning · 7 info |
 | [deepseek-harness-external-migration](https://www.dsh.so/artifact/deepseek-harness-external-migration/) | 3 | 🟢 Low | 3 info |
 | [dsh-task-planner](https://www.dsh.so/artifact/dsh-task-planner/) | 3 | 🟢 Low | clean |
@@ -31514,7 +31528,7 @@
 | [@flyinstar/dsh-qq-bridge](https://www.dsh.so/artifact/dsh-qq-bridge-8/) | 3 | 🟢 Low | 3 info |
 | [@Stijnus/dsh-move-to-workspace](https://www.dsh.so/artifact/dsh-move-to-workspace/) | 3 | 🟢 Low | 5 info |
 | [@AaronKal-ECU/offline-ai-agent](https://www.dsh.so/artifact/offline-ai-agent/) | 3 | 🟢 Low | 1 warning · 3 info |
-| [@tasuma-qwq/baifanyu-ofm-bridge](https://www.dsh.so/artifact/baifanyu-ofm-bridge/) | 3 | 🟢 Low | 9 warning · 9 info |
+| [@tasuma-qwq/baifanyu-ofm-bridge](https://www.dsh.so/artifact/baifanyu-ofm-bridge/) | 3 | 🟢 Low | 10 warning · 11 info |
 | [dsh-github-integration](https://www.dsh.so/artifact/dsh-github-integration/) | 2 | 🟢 Low | 2 info |
 | [dsh-kb-sieve](https://www.dsh.so/artifact/dsh-kb-sieve/) | 2 | 🟢 Low | clean |
 | [governed-workflow-for-dsh](https://www.dsh.so/artifact/governed-workflow-for-dsh/) | 2 | 🟢 Low | clean |
@@ -31718,7 +31732,7 @@
 | [@caizhidian-ops/always-on-board](https://www.dsh.so/artifact/always-on-board/) | 2 | 🟢 Low | 2 critical · 1 warning · 7 info |
 | [@spinoi-code/dsh-whale-commands](https://www.dsh.so/artifact/dsh-whale-commands/) | 2 | 🟢 Low | 5 warning · 19 info |
 | [@kx121/github-duty](https://www.dsh.so/artifact/github-duty/) | 2 | 🟢 Low | clean |
-| [@Natsubrei/dsh-comfyui-panel](https://www.dsh.so/artifact/dsh-comfyui-panel-2/) | 2 | 🟢 Low | 5 warning · 13 info |
+| [@Natsubrei/dsh-comfyui-panel](https://www.dsh.so/artifact/dsh-comfyui-panel-2/) | 2 | 🟢 Low | 5 warning · 14 info |
 | [@kx121/dsh-github-digest](https://www.dsh.so/artifact/dsh-github-digest/) | 2 | 🟢 Low | 1 info |
 | [@coii08o0o/dsh-bot-board](https://www.dsh.so/artifact/dsh-bot-board/) | 2 | 🟢 Low | clean |
 | [@Janrilw/dsh-gear-mode](https://www.dsh.so/artifact/dsh-gear-mode/) | 2 | 🟢 Low | 1 info |
@@ -32298,7 +32312,7 @@
 | [@Mutsum1-WY/dsh-work-chain](https://www.dsh.so/artifact/dsh-work-chain/) | 1 | 🟢 Low | 3 warning · 2 info |
 | [@white-source/dsh-xiaoqi-pet](https://www.dsh.so/artifact/dsh-xiaoqi-pet/) | 1 | 🟢 Low | 5 warning · 12 info |
 | [@MikatoMisaka/dsh-desktop-notify](https://www.dsh.so/artifact/dsh-desktop-notify-8/) | 1 | 🟢 Low | 5 warning · 8 info |
-| [@abbaababa/dsh-workplan](https://www.dsh.so/artifact/dsh-workplan/) | 1 | 🟢 Low | 3 info |
+| [@abbaababa/dsh-workplan](https://www.dsh.so/artifact/dsh-workplan/) | 1 | 🟢 Low | clean |
 | [@terry2010/dsh-loop-recover](https://www.dsh.so/artifact/dsh-loop-recover/) | 1 | 🟢 Low | clean |
 | [@AutumnFruit-1999/dsh-macos-automation](https://www.dsh.so/artifact/dsh-macos-automation/) | 1 | 🟢 Low | 1 info |
 | [@LaochenFEIZHAI/dsh-todo-progress-guard](https://www.dsh.so/artifact/dsh-todo-progress-guard/) | 1 | 🟢 Low | clean |
@@ -32311,6 +32325,7 @@
 | [@yashua233/dsh-qq-mail-notify](https://www.dsh.so/artifact/dsh-qq-mail-notify/) | 1 | 🟢 Low | 1 warning · 8 info |
 | [@Zci514/dsh-nightwatch](https://www.dsh.so/artifact/dsh-nightwatch/) | 1 | 🟢 Low | 4 info |
 | [@xin505/dsh-task-shelf](https://www.dsh.so/artifact/dsh-task-shelf/) | 1 | 🟢 Low | 5 info |
+| [@qianbkk/aardio-windows-mcp](https://www.dsh.so/artifact/aardio-windows-mcp/) | 1 | 🟢 Low | 3 warning · 6 info |
 | [@flynow-harness/dsh-plugin-agent-workflow](https://www.dsh.so/artifact/dsh-plugin-agent-workflow-3/) | 1 | 🟢 Low | 3 info |
 | [@yashua233/dsh-mail-command](https://www.dsh.so/artifact/dsh-mail-command/) | 1 | 🟢 Low | 1 warning · 2 info |
 | [@xiangshu2026/dsh-scheduled-reports](https://www.dsh.so/artifact/dsh-scheduled-reports/) | 1 | 🟢 Low | 1 warning · 3 info |
@@ -32328,7 +32343,9 @@
 | [@LongerWu2026/dsh-dev-workbench](https://www.dsh.so/artifact/dsh-dev-workbench/) | 1 | 🟢 Low | 1 warning · 3 info |
 | [@regrevia/dsh-vantage](https://www.dsh.so/artifact/dsh-vantage/) | 1 | 🟢 Low | 1 warning |
 | [@01men/kizuna](https://www.dsh.so/artifact/kizuna/) | 1 | 🟢 Low | 3 critical · 4 warning · 8 info |
+| [@cmm00100/dsh-autocad-bridge](https://www.dsh.so/artifact/dsh-autocad-bridge/) | 1 | 🟢 Low | 2 warning · 8 info |
 | [@TCY07/dsh-dont-stop](https://www.dsh.so/artifact/dsh-dont-stop/) | 1 | 🟢 Low | 2 warning · 2 info |
+| [@mxw0808/dsh-cookie-guard](https://www.dsh.so/artifact/dsh-cookie-guard-6/) | 1 | 🟢 Low | 1 warning · 1 info |
 | [dsh-routines](https://www.dsh.so/artifact/dsh-routines/) | 0 | 🟢 Low | clean |
 | [dsh-tool-browser](https://www.dsh.so/artifact/dsh-tool-browser/) | 0 | 🟢 Low | clean |
 | [dsh-tool-reqpipe](https://www.dsh.so/artifact/dsh-tool-reqpipe/) | 0 | 🟢 Low | 1 warning · 2 info |
@@ -32667,7 +32684,7 @@
 | [dsh-github-ci](https://www.dsh.so/artifact/dsh-github-ci/) | 0 | 🟢 Low | 10 info |
 | [HDCS](https://www.dsh.so/artifact/hdcs/) | 0 | 🟢 Low | 4 warning · 1 info |
 | [dsh-webhook-notifier](https://www.dsh.so/artifact/dsh-webhook-notifier/) | 0 | 🟢 Low | 6 info |
-| [dsh-catalog](https://www.dsh.so/artifact/dsh-catalog/) | 0 | 🟢 Low | 2 info |
+| [dsh-catalog](https://www.dsh.so/artifact/dsh-catalog/) | 0 | 🟢 Low | 3 info |
 | [dsh-plugin-better-plan](https://www.dsh.so/artifact/dsh-plugin-better-plan/) | 0 | 🟢 Low | clean |
 | [dsh-plugin-task-runner](https://www.dsh.so/artifact/dsh-plugin-task-runner/) | 0 | 🟢 Low | 2 info |
 | [dsh-plugin-task-notify](https://www.dsh.so/artifact/dsh-plugin-task-notify/) | 0 | 🟢 Low | 13 info |
@@ -33368,7 +33385,7 @@
 | [@xuemei-wintersweet/dsh-today](https://www.dsh.so/artifact/dsh-today/) | 0 | 🟢 Low | clean |
 | [@stitchmaps/dsh-todolist](https://www.dsh.so/artifact/dsh-todolist-2/) | 0 | 🟢 Low | 1 warning · 6 info |
 | [@erenamochizuki/dsh-starsector-mod-workflow](https://www.dsh.so/artifact/dsh-starsector-mod-workflow/) | 0 | 🟢 Low | 2 info |
-| [@Doya16/dsh-shorekeeper](https://www.dsh.so/artifact/dsh-shorekeeper/) | 0 | 🟢 Low | 1 warning · 5 info |
+| [@Doya16/dsh-shorekeeper](https://www.dsh.so/artifact/dsh-shorekeeper/) | 0 | 🟢 Low | 1 warning · 6 info |
 | [@liaoguogang-hub/dsh-remote-public](https://www.dsh.so/artifact/dsh-remote-public-2/) | 0 | 🟢 Low | 21 warning · 26 info |
 | [@xushilianzhuren/dsh-event-compress](https://www.dsh.so/artifact/dsh-event-compress/) | 0 | 🟢 Low | clean |
 | [@xushilianzhuren/dsh-xianyu-flow](https://www.dsh.so/artifact/dsh-xianyu-flow/) | 0 | 🟢 Low | clean |
@@ -33381,10 +33398,11 @@
 | [@Yearngg/dsh-cost-chip](https://www.dsh.so/artifact/dsh-cost-chip-2/) | 0 | 🟢 Low | 2 info |
 | [@yuna78/dsh-plugin-dev-workflow](https://www.dsh.so/artifact/dsh-plugin-dev-workflow/) | 0 | 🟢 Low | 3 info |
 | [@ORIOW/dsh-zcode-native](https://www.dsh.so/artifact/dsh-zcode-native/) | 0 | 🟢 Low | 4 warning · 14 info |
+| [@Weihao654/dsh-workflow](https://www.dsh.so/artifact/dsh-workflow-7/) | 0 | 🟢 Low | 2 warning · 3 info |
 | [@Platato-DA/dsh-task-center](https://www.dsh.so/artifact/dsh-task-center-2/) | 0 | 🟢 Low | 2 warning · 8 info |
 | [@Xumi0920/dsh-browser-harness](https://www.dsh.so/artifact/dsh-browser-harness-2/) | 0 | 🟢 Low | 1 info |
 | [@lengrufeng2008/dsh-skill-library](https://www.dsh.so/artifact/dsh-skill-library/) | 0 | 🟢 Low | clean |
-| [@bloodarea/dsh-pets](https://www.dsh.so/artifact/dsh-pets-4/) | 0 | 🟢 Low | 6 info |
+| [@bloodarea/dsh-pets](https://www.dsh.so/artifact/dsh-pets-4/) | 0 | 🟢 Low | 1 warning · 3 info |
 | [@liaoli-hero/dsh-retro](https://www.dsh.so/artifact/dsh-retro-2/) | 0 | 🟢 Low | 2 critical · 4 info |
 | [@duoemma/dsh-todo-widget](https://www.dsh.so/artifact/dsh-todo-widget/) | 0 | 🟢 Low | 21 info |
 | [@JohnnnSinaaa/dsh-report-fix](https://www.dsh.so/artifact/dsh-report-fix/) | 0 | 🟢 Low | clean |
@@ -33401,6 +33419,7 @@
 | [@scarf1985566475-cloud/dsh-voice](https://www.dsh.so/artifact/dsh-voice-20/) | 0 | 🟢 Low | 1 warning · 6 info |
 | [@proletari/shenshen-codex-companion](https://www.dsh.so/artifact/shenshen-codex-companion/) | 0 | 🟢 Low | 4 info |
 | [@SMPcosy/dsh-member-manager](https://www.dsh.so/artifact/dsh-member-manager/) | 0 | 🟢 Low | 2 warning · 5 info |
+| [@oxmumu3/dot-dsh-connector](https://www.dsh.so/artifact/dot-dsh-connector/) | 0 | 🟢 Low | 1 warning · 9 info |
 | [@Natte/dsh-sidebar-todo](https://www.dsh.so/artifact/dsh-sidebar-todo/) | 0 | 🟢 Low | 2 info |
 | [@mmcdrme/dsh-automation-console](https://www.dsh.so/artifact/dsh-automation-console/) | 0 | 🟢 Low | 1 warning · 2 info |
 | [@beiheng127/dsh-role-sum](https://www.dsh.so/artifact/dsh-role-sum/) | 0 | 🟢 Low | 2 warning · 5 info |
@@ -33430,11 +33449,13 @@
 | [@zhanglin-doudou/dsh-notifier](https://www.dsh.so/artifact/dsh-notifier-7/) | 0 | 🟢 Low | 1 warning · 4 info |
 | [@LIghtJUNction/dsh-red-green](https://www.dsh.so/artifact/dsh-red-green/) | 0 | 🟢 Low | 1 warning |
 | [@jerentpan-lab/dsh-task-heartbeat](https://www.dsh.so/artifact/dsh-task-heartbeat/) | 0 | 🟢 Low | 1 info |
-| [@astephengoo-arch/dsh-task-deck](https://www.dsh.so/artifact/dsh-task-deck/) | 0 | 🟢 Low | 3 info |
+| [@astephengoo-arch/dsh-task-deck](https://www.dsh.so/artifact/dsh-task-deck/) | 0 | 🟢 Low | 1 warning · 3 info |
 | [@ZhSM27/dsh-waymark](https://www.dsh.so/artifact/dsh-waymark/) | 0 | 🟢 Low | 1 info |
 | [@xiaobaga281/dsh-native-uia](https://www.dsh.so/artifact/dsh-native-uia/) | 0 | 🟢 Low | 4 warning · 8 info |
 | [@zach-bworld/dsh-session-notify](https://www.dsh.so/artifact/dsh-session-notify-5/) | 0 | 🟢 Low | clean |
 | [@zzz123123lll/workflow-canvas-sidebar](https://www.dsh.so/artifact/workflow-canvas-sidebar/) | 0 | 🟢 Low | clean |
+| [@LittleLemonJam/dsh-chat-background](https://www.dsh.so/artifact/dsh-chat-background-2/) | 0 | 🟢 Low | 1 warning · 10 info |
+| [@quanwenbo/dsh-wide-focus](https://www.dsh.so/artifact/dsh-wide-focus/) | 0 | 🟢 Low | 4 warning · 18 info |
 | [skill](https://www.dsh.so/artifact/skill-3/) | 9035 | unknown | — |
 | [dsh-routing-suite](https://www.dsh.so/artifact/dsh-routing-suite-2/) | 6995 | unknown | clean |
 | [ccg-workflow](https://www.dsh.so/artifact/ccg-workflow/) | 5959 | unknown | — |
@@ -33467,9 +33488,6 @@
 | [@ddtcorex/maestro-ci](https://www.dsh.so/artifact/maestro-ci/) | 1 | unknown | — |
 | [@DaYanCCC/DSH-Shortcut](https://www.dsh.so/artifact/dsh-shortcut-3/) | 1 | unknown | clean |
 | [@aliez656/pre-optimization-audit](https://www.dsh.so/artifact/pre-optimization-audit/) | 1 | unknown | clean |
-| [@qianbkk/aardio-windows-mcp](https://www.dsh.so/artifact/aardio-windows-mcp/) | 1 | unknown | — |
-| [@cmm00100/dsh-autocad-bridge](https://www.dsh.so/artifact/dsh-autocad-bridge/) | 1 | unknown | — |
-| [@mxw0808/dsh-cookie-guard](https://www.dsh.so/artifact/dsh-cookie-guard-6/) | 1 | unknown | — |
 | [git-skills](https://www.dsh.so/artifact/git-skills/) | 0 | unknown | clean |
 | [dsh-satori](https://www.dsh.so/artifact/dsh-satori/) | 0 | unknown | clean |
 | [dsh-plugin-doctor-action](https://www.dsh.so/artifact/dsh-plugin-doctor-action/) | 0 | unknown | clean |
@@ -33520,11 +33538,7 @@
 | [@dvddv9/my-dsh-plugin](https://www.dsh.so/artifact/my-dsh-plugin-2/) | 0 | unknown | — |
 | [@luxueliu/dsh-luxueliu-update](https://www.dsh.so/artifact/dsh-luxueliu-update/) | 0 | unknown | clean |
 | [@73427389729/dsh-workflow-map](https://www.dsh.so/artifact/dsh-workflow-map/) | 0 | unknown | — |
-| [@Weihao654/dsh-workflow](https://www.dsh.so/artifact/dsh-workflow-7/) | 0 | unknown | — |
-| [@oxmumu3/dot-dsh-connector](https://www.dsh.so/artifact/dot-dsh-connector/) | 0 | unknown | — |
 | [@PerryLink/dsh-plugin-dev](https://www.dsh.so/artifact/dsh-plugin-dev-11/) | 0 | unknown | — |
-| [@LittleLemonJam/dsh-chat-background](https://www.dsh.so/artifact/dsh-chat-background-2/) | 0 | unknown | — |
-| [@quanwenbo/dsh-wide-focus](https://www.dsh.so/artifact/dsh-wide-focus/) | 0 | unknown | — |
 
 ## Data exfiltration — 2742 个
 
@@ -33548,6 +33562,7 @@
 | [dsh-vsceditor](https://www.dsh.so/artifact/dsh-vsceditor/) | 10 | 🟠 High | 10 warning · 16 info |
 | [dsh-api-key-pool](https://www.dsh.so/artifact/dsh-api-key-pool/) | 8 | 🟠 High | 1 critical · 4 info |
 | [dsh-webgate](https://www.dsh.so/artifact/dsh-webgate/) | 7 | 🟠 High | 1 critical · 3 warning · 10 info |
+| [dsh-open-a2a-net](https://www.dsh.so/artifact/dsh-open-a2a-net/) | 6 | 🟠 High | clean |
 | [dsh-nuphus-mcp](https://www.dsh.so/artifact/dsh-nuphus-mcp/) | 5 | 🟠 High | 2 critical · 1 info |
 | [@Mzy123l/dsh-remote-access-cidr](https://www.dsh.so/artifact/dsh-remote-access-cidr/) | 5 | 🟠 High | 5 warning · 10 info |
 | [deepseek-harness-provider](https://www.dsh.so/artifact/deepseek-harness-provider/) | 4 | 🟠 High | 3 critical · 2 warning · 8 info |
@@ -33587,7 +33602,7 @@
 | [@wangzhongyang/dsh-endpoint](https://www.dsh.so/artifact/dsh-endpoint/) | 0 | 🟠 High | 3 info |
 | [Agentkey](https://www.dsh.so/artifact/agentkey/) | 660 | 🟡 Medium | 4 warning · 1 info |
 | [@Yuuyuko-uu/dsh-qq-bridge](https://www.dsh.so/artifact/dsh-qq-bridge-6/) | 152 | 🟡 Medium | 9 warning · 25 info |
-| [dsh-plugin-mobile-gateway](https://www.dsh.so/artifact/dsh-plugin-mobile-gateway/) | 133 | 🟡 Medium | 12 warning · 3 info |
+| [dsh-plugin-mobile-gateway](https://www.dsh.so/artifact/dsh-plugin-mobile-gateway/) | 133 | 🟡 Medium | 2 warning · 2 info |
 | [dsh-passwords](https://www.dsh.so/artifact/dsh-passwords/) | 80 | 🟡 Medium | 2 critical · 1 warning · 31 info |
 | [dsh-with-chatgpt](https://www.dsh.so/artifact/dsh-with-chatgpt/) | 64 | 🟡 Medium | clean |
 | [dsh-remote](https://www.dsh.so/artifact/dsh-remote-11/) | 54 | 🟡 Medium | 8 warning · 20 info |
@@ -33970,7 +33985,7 @@
 | [dsh-openai-oauth](https://www.dsh.so/artifact/dsh-openai-oauth-2/) | 9 | 🟢 Low | 6 info |
 | [dsh-chat-imagine](https://www.dsh.so/artifact/dsh-chat-imagine/) | 9 | 🟢 Low | 1 warning · 2 info |
 | [dsh-deepseek-usage](https://www.dsh.so/artifact/dsh-deepseek-usage-3/) | 9 | 🟢 Low | 1 info |
-| [deepseek-harness-for-ide](https://www.dsh.so/artifact/deepseek-harness-for-ide/) | 9 | 🟢 Low | 4 info |
+| [deepseek-harness-for-ide](https://www.dsh.so/artifact/deepseek-harness-for-ide/) | 9 | 🟢 Low | 7 info |
 | [dsh-mineru](https://www.dsh.so/artifact/dsh-mineru/) | 9 | 🟢 Low | 1 warning · 1 info |
 | [dsh-server-deck](https://www.dsh.so/artifact/dsh-server-deck/) | 9 | 🟢 Low | 6 info |
 | [@Rinai-R/kivotos](https://www.dsh.so/artifact/kivotos/) | 9 | 🟢 Low | clean |
@@ -34044,7 +34059,6 @@
 | [dsn-finance-lab](https://www.dsh.so/artifact/dsn-finance-lab/) | 6 | 🟢 Low | 1 warning · 4 info |
 | [dsh-message-gateway](https://www.dsh.so/artifact/dsh-message-gateway/) | 6 | 🟢 Low | 2 info |
 | [dsh-off-peak-message](https://www.dsh.so/artifact/dsh-off-peak-message/) | 6 | 🟢 Low | 2 info |
-| [dsh-open-a2a-net](https://www.dsh.so/artifact/dsh-open-a2a-net/) | 6 | 🟢 Low | 5 info |
 | [dsh-plugin-proxy](https://www.dsh.so/artifact/dsh-plugin-proxy/) | 6 | 🟢 Low | 5 warning · 10 info |
 | [dsh-web-network-optimizer](https://www.dsh.so/artifact/dsh-web-network-optimizer/) | 6 | 🟢 Low | 4 info |
 | [dsh-discovery](https://www.dsh.so/artifact/dsh-discovery-2/) | 6 | 🟢 Low | 3 warning · 3 info |
@@ -34191,7 +34205,7 @@
 | [dsh-git-credentials](https://www.dsh.so/artifact/dsh-git-credentials/) | 3 | 🟢 Low | 15 info |
 | [multimodal-bridge](https://www.dsh.so/artifact/multimodal-bridge/) | 3 | 🟢 Low | clean |
 | [intent-gate](https://www.dsh.so/artifact/intent-gate/) | 3 | 🟢 Low | 1 info |
-| [dsh-dingtalk](https://www.dsh.so/artifact/dsh-dingtalk/) | 3 | 🟢 Low | 4 info |
+| [dsh-dingtalk](https://www.dsh.so/artifact/dsh-dingtalk/) | 3 | 🟢 Low | 5 info |
 | [DeepSeek-Harness-linux-](https://www.dsh.so/artifact/deepseek-harness-linux/) | 3 | 🟢 Low | 1 critical · 7 warning · 8 info |
 | [dsh-Kimi-WebBridge](https://www.dsh.so/artifact/dsh-kimi-webbridge/) | 3 | 🟢 Low | 3 warning · 3 info |
 | [dsh-client-ui-monitor](https://www.dsh.so/artifact/dsh-client-ui-monitor/) | 3 | 🟢 Low | 6 info |
@@ -34272,7 +34286,7 @@
 | [@Movingelated/DSH-LocalModels-TokenSavior](https://www.dsh.so/artifact/dsh-localmodels-tokensavior/) | 3 | 🟢 Low | 2 warning · 12 info |
 | [@wlxyxykj/dsh-phone-remote](https://www.dsh.so/artifact/dsh-phone-remote/) | 3 | 🟢 Low | 2 warning · 8 info |
 | [@xiangrikuibaize/dsh-tide-badge](https://www.dsh.so/artifact/dsh-tide-badge/) | 3 | 🟢 Low | 11 info |
-| [@KouzakiUmi/dsh-subusage](https://www.dsh.so/artifact/dsh-subusage/) | 3 | 🟢 Low | 8 info |
+| [@KouzakiUmi/dsh-subusage](https://www.dsh.so/artifact/dsh-subusage/) | 3 | 🟢 Low | 3 info |
 | [@QIN-SMART/dsh-plugin-kit](https://www.dsh.so/artifact/dsh-plugin-kit-5/) | 3 | 🟢 Low | 3 warning · 12 info |
 | [@copylee711/dsh-remote-control](https://www.dsh.so/artifact/dsh-remote-control-4/) | 3 | 🟢 Low | clean |
 | [@tuoLuoSuan/dsh-peak-badge](https://www.dsh.so/artifact/dsh-peak-badge-2/) | 3 | 🟢 Low | 3 critical · 3 info |
@@ -34283,7 +34297,7 @@
 | [@mimoxh/dsh-searxng-search](https://www.dsh.so/artifact/dsh-searxng-search-2/) | 3 | 🟢 Low | 2 info |
 | [@baitouwuya/dsh-mcp-server](https://www.dsh.so/artifact/dsh-mcp-server/) | 3 | 🟢 Low | 1 warning · 5 info |
 | [@TC635807/better-crawler4agent](https://www.dsh.so/artifact/better-crawler4agent/) | 3 | 🟢 Low | 3 warning · 9 info |
-| [@zhang-guo-wen/dsh-mcp-manager](https://www.dsh.so/artifact/dsh-mcp-manager-20/) | 3 | 🟢 Low | 3 info |
+| [@zhang-guo-wen/dsh-mcp-manager](https://www.dsh.so/artifact/dsh-mcp-manager-20/) | 3 | 🟢 Low | clean |
 | [@yanwenzong1-pixel/xinlan-dsh-plugin](https://www.dsh.so/artifact/xinlan-dsh-plugin/) | 3 | 🟢 Low | 2 info |
 | [@MyPanda-Hash/CHENGXIAO](https://www.dsh.so/artifact/chengxiao/) | 3 | 🟢 Low | 2 warning · 10 info |
 | [@dingmengchang/dsh-OyamaMahiro](https://www.dsh.so/artifact/dsh-oyamamahiro/) | 3 | 🟢 Low | clean |
@@ -34296,7 +34310,7 @@
 | [@ChisaAlter/dsh-pad](https://www.dsh.so/artifact/dsh-pad/) | 3 | 🟢 Low | 1 critical |
 | [@gulagala001/dsh-deepseek-workbench](https://www.dsh.so/artifact/dsh-deepseek-workbench/) | 3 | 🟢 Low | 9 info |
 | [@AsterLuo/dsh-buddy-guard](https://www.dsh.so/artifact/dsh-buddy-guard/) | 3 | 🟢 Low | 3 info |
-| [@hxlog/dsh-mcp-tools](https://www.dsh.so/artifact/dsh-mcp-tools/) | 3 | 🟢 Low | 3 warning · 7 info |
+| [@hxlog/dsh-mcp-tools](https://www.dsh.so/artifact/dsh-mcp-tools/) | 3 | 🟢 Low | 3 warning · 6 info |
 | [@tangyixiao/dsh-workbuddy-connect-community](https://www.dsh.so/artifact/dsh-workbuddy-connect-community/) | 3 | 🟢 Low | 3 info |
 | [@2239058652/dsh-loomy-connect](https://www.dsh.so/artifact/dsh-loomy-connect-2/) | 3 | 🟢 Low | 3 warning · 13 info |
 | [@regrevia/dsh-fast-mode](https://www.dsh.so/artifact/dsh-fast-mode/) | 3 | 🟢 Low | 1 warning |
@@ -34989,6 +35003,7 @@
 | [@kevindawn11-hash/dsh-cookie-guard](https://www.dsh.so/artifact/dsh-cookie-guard-2/) | 1 | 🟢 Low | 1 info |
 | [@keyblues/dsh-fofatoto](https://www.dsh.so/artifact/dsh-fofatoto/) | 1 | 🟢 Low | 7 info |
 | [@g34y0r/dsh-deepseek-balance](https://www.dsh.so/artifact/dsh-deepseek-balance-22/) | 1 | 🟢 Low | 6 info |
+| [@qianbkk/aardio-windows-mcp](https://www.dsh.so/artifact/aardio-windows-mcp/) | 1 | 🟢 Low | 3 warning · 6 info |
 | [@Asheep233/dsh-channels](https://www.dsh.so/artifact/dsh-channels-2/) | 1 | 🟢 Low | 1 info |
 | [@Bai-2008/dsh-mcp-center](https://www.dsh.so/artifact/dsh-mcp-center-2/) | 1 | 🟢 Low | 10 info |
 | [@ShawnRen57/dsh-whoop-easy-connect](https://www.dsh.so/artifact/dsh-whoop-easy-connect/) | 1 | 🟢 Low | 1 warning · 5 info |
@@ -35421,6 +35436,7 @@
 | [dsh-llamacpp](https://www.dsh.so/artifact/dsh-llamacpp/) | 0 | 🟢 Low | 1 warning · 3 info |
 | [dsh-reverse-proxy-xc](https://www.dsh.so/artifact/dsh-reverse-proxy-xc/) | 0 | 🟢 Low | 1 warning · 9 info |
 | [xby-currency-and-oil](https://www.dsh.so/artifact/xby-currency-and-oil/) | 0 | 🟢 Low | 4 info |
+| [xby-cellosaurus](https://www.dsh.so/artifact/xby-cellosaurus/) | 0 | 🟢 Low | 4 info |
 | [dsh-web-search-anysearch](https://www.dsh.so/artifact/dsh-web-search-anysearch-6/) | 0 | 🟢 Low | 1 warning · 5 info |
 | [dsh-llm-proxy](https://www.dsh.so/artifact/dsh-llm-proxy-3/) | 0 | 🟢 Low | 1 warning · 8 info |
 | [dsh-mcp-loader](https://www.dsh.so/artifact/dsh-mcp-loader/) | 0 | 🟢 Low | 2 info |
@@ -35984,7 +36000,7 @@
 | [@toyangshome/dsh-cradle](https://www.dsh.so/artifact/dsh-cradle/) | 0 | 🟢 Low | 1 warning · 4 info |
 | [@Sheep1x/dsh-aimy](https://www.dsh.so/artifact/dsh-aimy/) | 0 | 🟢 Low | 3 info |
 | [@wuzhican/dsh-qbittorrent](https://www.dsh.so/artifact/dsh-qbittorrent/) | 0 | 🟢 Low | 1 warning · 5 info |
-| [@cyhddyx/dsh-qq-tools](https://www.dsh.so/artifact/dsh-qq-tools/) | 0 | 🟢 Low | 2 info |
+| [@cyhddyx/dsh-qq-tools](https://www.dsh.so/artifact/dsh-qq-tools/) | 0 | 🟢 Low | clean |
 | [@PonyDevAI/dsh-tailscale](https://www.dsh.so/artifact/dsh-tailscale/) | 0 | 🟢 Low | 1 critical · 3 warning · 14 info |
 | [@Sodapopper-pixel/dsh-cot-translator-plus](https://www.dsh.so/artifact/dsh-cot-translator-plus/) | 0 | 🟢 Low | 8 info |
 | [@KNLCXY/dsh-websift](https://www.dsh.so/artifact/dsh-websift/) | 0 | 🟢 Low | 6 warning · 13 info |
@@ -36126,7 +36142,7 @@
 | [@ZYH1207/dsh-manage-api](https://www.dsh.so/artifact/dsh-manage-api/) | 0 | 🟢 Low | 4 warning · 13 info |
 | [@jalilahmad/deepseek-peak-indicator](https://www.dsh.so/artifact/deepseek-peak-indicator/) | 0 | 🟢 Low | clean |
 | [@lowspecai/dsh-home-monitor](https://www.dsh.so/artifact/dsh-home-monitor/) | 0 | 🟢 Low | 1 info |
-| [@Hanson0901/dsh-line-bot](https://www.dsh.so/artifact/dsh-line-bot/) | 0 | 🟢 Low | 8 warning · 7 info |
+| [@Hanson0901/dsh-line-bot](https://www.dsh.so/artifact/dsh-line-bot/) | 0 | 🟢 Low | 5 warning · 4 info |
 | [@Siselea/dsh-motrix-download](https://www.dsh.so/artifact/dsh-motrix-download/) | 0 | 🟢 Low | 1 warning · 8 info |
 | [@PerryLink/dsh-legal-intake](https://www.dsh.so/artifact/dsh-legal-intake/) | 0 | 🟢 Low | 1 info |
 | [@liaoguogang-hub/dsh-remote-public](https://www.dsh.so/artifact/dsh-remote-public-2/) | 0 | 🟢 Low | 21 warning · 26 info |
@@ -36149,6 +36165,7 @@
 | [@Chip-G0202/dsh-deepseek-search-account](https://www.dsh.so/artifact/dsh-deepseek-search-account/) | 0 | 🟢 Low | 2 info |
 | [@BG2FOU/dsh-draw-system-map](https://www.dsh.so/artifact/dsh-draw-system-map/) | 0 | 🟢 Low | 3 info |
 | [@lengrufeng2008/dsh-openapi-diff](https://www.dsh.so/artifact/dsh-openapi-diff/) | 0 | 🟢 Low | clean |
+| [@k-ying/dsh-proxy-switch](https://www.dsh.so/artifact/dsh-proxy-switch-3/) | 0 | 🟢 Low | 3 warning · 5 info |
 | [@dududreamer/dsh-cookie-janitor](https://www.dsh.so/artifact/dsh-cookie-janitor/) | 0 | 🟢 Low | 1 info |
 | [@ChencLi819/dsh-weixin-channel](https://www.dsh.so/artifact/dsh-weixin-channel-2/) | 0 | 🟢 Low | clean |
 | [@Ren-xing/dsh-audio-tools](https://www.dsh.so/artifact/dsh-audio-tools/) | 0 | 🟢 Low | 2 warning · 10 info |
@@ -36157,6 +36174,7 @@
 | [@lucagiftzek/DSH-Idle-Watchdog](https://www.dsh.so/artifact/dsh-idle-watchdog/) | 0 | 🟢 Low | 1 warning · 9 info |
 | [@TigerHour/DSH_Graph-Horses](https://www.dsh.so/artifact/dsh-graph-horses/) | 0 | 🟢 Low | clean |
 | [@dshapp/dsh-claude-subscription](https://www.dsh.so/artifact/dsh-claude-subscription-3/) | 0 | 🟢 Low | 1 warning · 4 info |
+| [@dshapp/dsh-proxy](https://www.dsh.so/artifact/dsh-proxy-7/) | 0 | 🟢 Low | 3 info |
 | [@noahchalifour/dsh-anthropic-request-size-guard](https://www.dsh.so/artifact/dsh-anthropic-request-size-guard/) | 0 | 🟢 Low | 1 info |
 | [@yachio-suki/dsh-plugin-free-web](https://www.dsh.so/artifact/dsh-plugin-free-web-2/) | 0 | 🟢 Low | 4 info |
 | [@maoyaoweii/dsh-connect-tabbit](https://www.dsh.so/artifact/dsh-connect-tabbit-2/) | 0 | 🟢 Low | 7 warning · 11 info |
@@ -36177,6 +36195,7 @@
 | [@shaot92-del/dsh-team](https://www.dsh.so/artifact/dsh-team-3/) | 0 | 🟢 Low | 13 warning · 28 info |
 | [@wsdfgf/dsh-qwen-asr](https://www.dsh.so/artifact/dsh-qwen-asr/) | 0 | 🟢 Low | 4 info |
 | [@Evil-Wideplain/kanbanniang](https://www.dsh.so/artifact/kanbanniang/) | 0 | 🟢 Low | clean |
+| [@Yuki-cutesnow/dsh-cookie-guard](https://www.dsh.so/artifact/dsh-cookie-guard-5/) | 0 | 🟢 Low | 4 warning · 5 info |
 | [@cyanxi-eb/dsh-mem](https://www.dsh.so/artifact/dsh-mem-3/) | 0 | 🟢 Low | 1 critical · 12 warning · 14 info |
 | [@lucagiftzek/dsh-request-image-cap](https://www.dsh.so/artifact/dsh-request-image-cap/) | 0 | 🟢 Low | clean |
 | [@Yslehui/dsh-rag-memory](https://www.dsh.so/artifact/dsh-rag-memory/) | 0 | 🟢 Low | 4 info |
@@ -36186,8 +36205,11 @@
 | [@vaniawang/dsh-trigger-hub](https://www.dsh.so/artifact/dsh-trigger-hub/) | 0 | 🟢 Low | 2 warning · 7 info |
 | [@anbulang/dsh-connect-teleagent](https://www.dsh.so/artifact/dsh-connect-teleagent/) | 0 | 🟢 Low | 8 warning · 9 info |
 | [@bowmark-ai/dsh-bowmark](https://www.dsh.so/artifact/dsh-bowmark/) | 0 | 🟢 Low | 1 info |
+| [@kocor01/dsh-model-auto-retry](https://www.dsh.so/artifact/dsh-model-auto-retry/) | 0 | 🟢 Low | clean |
 | [@hangdingding/breezetts-dsh-0.2-archive](https://www.dsh.so/artifact/breezetts-dsh-0-2-archive/) | 0 | 🟢 Low | 2 critical · 1 warning · 11 info |
 | [@hangdingding/breezetts-dsh](https://www.dsh.so/artifact/breezetts-dsh/) | 0 | 🟢 Low | 2 critical · 2 warning · 12 info |
+| [@shendao325/dsh-freebridge](https://www.dsh.so/artifact/dsh-freebridge/) | 0 | 🟢 Low | 3 warning · 6 info |
+| [@Lanlan-gys/dsh-network-proxy-plus](https://www.dsh.so/artifact/dsh-network-proxy-plus/) | 0 | 🟢 Low | 1 warning · 9 info |
 | [awesome-deepseek-harness](https://www.dsh.so/artifact/awesome-deepseek-harness-4/) | 1065 | unknown | clean |
 | [open-managed-agents](https://www.dsh.so/artifact/open-managed-agents/) | 346 | unknown | clean |
 | [open-console-gateway](https://www.dsh.so/artifact/open-console-gateway/) | 99 | unknown | — |
@@ -36208,7 +36230,6 @@
 | [@ClapEcho233/dsh-cli-provider](https://www.dsh.so/artifact/dsh-cli-provider/) | 1 | unknown | — |
 | [@namlxuit056/social-forex](https://www.dsh.so/artifact/social-forex/) | 1 | unknown | — |
 | [@Char0nChengg/dsh-remote](https://www.dsh.so/artifact/dsh-remote-17/) | 1 | unknown | — |
-| [@qianbkk/aardio-windows-mcp](https://www.dsh.so/artifact/aardio-windows-mcp/) | 1 | unknown | — |
 | [dsh-satori](https://www.dsh.so/artifact/dsh-satori/) | 0 | unknown | clean |
 | [dsh-xiaoyao-skins](https://www.dsh.so/artifact/dsh-xiaoyao-skins-2/) | 0 | unknown | clean |
 | [dsh-friendly-errors](https://www.dsh.so/artifact/dsh-friendly-errors/) | 0 | unknown | — |
@@ -36220,7 +36241,6 @@
 | [dsh-1clickreport](https://www.dsh.so/artifact/dsh-1clickreport/) | 0 | unknown | clean |
 | [wuming-books-mcp](https://www.dsh.so/artifact/wuming-books-mcp/) | 0 | unknown | clean |
 | [dsh-acp-activity](https://www.dsh.so/artifact/dsh-acp-activity/) | 0 | unknown | — |
-| [xby-cellosaurus](https://www.dsh.so/artifact/xby-cellosaurus/) | 0 | unknown | 4 info |
 | [dsh-web-search-perplexity-account](https://www.dsh.so/artifact/dsh-web-search-perplexity-account/) | 0 | unknown | — |
 | [@lifecoder1988/dsh-mcp-manager](https://www.dsh.so/artifact/dsh-mcp-manager-14/) | 0 | unknown | — |
 | [@xcr1234/dbhub](https://www.dsh.so/artifact/dbhub/) | 0 | unknown | — |
@@ -36264,14 +36284,8 @@
 | [@ClaudioShantel/dsh-unclesam](https://www.dsh.so/artifact/dsh-unclesam/) | 0 | unknown | — |
 | [@2927683690myn-rgb/dsh-sidebar-quiet](https://www.dsh.so/artifact/dsh-sidebar-quiet/) | 0 | unknown | — |
 | [@xclj123/dsh-effort-auto-toggle](https://www.dsh.so/artifact/dsh-effort-auto-toggle/) | 0 | unknown | — |
-| [@k-ying/dsh-proxy-switch](https://www.dsh.so/artifact/dsh-proxy-switch-3/) | 0 | unknown | — |
 | [@Elmeis/dsh-web-search-duckduckgo](https://www.dsh.so/artifact/dsh-web-search-duckduckgo-2/) | 0 | unknown | — |
-| [@dshapp/dsh-proxy](https://www.dsh.so/artifact/dsh-proxy-7/) | 0 | unknown | — |
-| [@Yuki-cutesnow/dsh-cookie-guard](https://www.dsh.so/artifact/dsh-cookie-guard-5/) | 0 | unknown | — |
-| [@kocor01/dsh-model-auto-retry](https://www.dsh.so/artifact/dsh-model-auto-retry/) | 0 | unknown | — |
 | [@ThomasTZh/dsh-kde-notify](https://www.dsh.so/artifact/dsh-kde-notify/) | 0 | unknown | — |
-| [@shendao325/dsh-freebridge](https://www.dsh.so/artifact/dsh-freebridge/) | 0 | unknown | — |
-| [@Lanlan-gys/dsh-network-proxy-plus](https://www.dsh.so/artifact/dsh-network-proxy-plus/) | 0 | unknown | — |
 
 ## productivity — 2486 个
 
@@ -36585,7 +36599,7 @@
 | [dsh-project-orchestrator](https://www.dsh.so/artifact/dsh-project-orchestrator/) | 5 | 🟢 Low | 1 warning · 4 info |
 | [dsh-notify-yimit](https://www.dsh.so/artifact/dsh-notify-yimit/) | 5 | 🟢 Low | 4 warning · 7 info |
 | [dsh-waimao](https://www.dsh.so/artifact/dsh-waimao/) | 5 | 🟢 Low | 3 info |
-| [dsh-ticktick](https://www.dsh.so/artifact/dsh-ticktick-2/) | 5 | 🟢 Low | clean |
+| [dsh-ticktick](https://www.dsh.so/artifact/dsh-ticktick-2/) | 5 | 🟢 Low | 1 warning · 8 info |
 | [dsh-later](https://www.dsh.so/artifact/dsh-later/) | 5 | 🟢 Low | clean |
 | [dsh-chattree](https://www.dsh.so/artifact/dsh-chattree/) | 5 | 🟢 Low | 5 info |
 | [agent-discord-presence](https://www.dsh.so/artifact/agent-discord-presence/) | 5 | 🟢 Low | clean |
@@ -36654,7 +36668,7 @@
 | [dsh-tool-time](https://www.dsh.so/artifact/dsh-tool-time/) | 3 | 🟢 Low | clean |
 | [dsh-win-notify](https://www.dsh.so/artifact/dsh-win-notify/) | 3 | 🟢 Low | 2 warning · 10 info |
 | [dsh-wordbox](https://www.dsh.so/artifact/dsh-wordbox/) | 3 | 🟢 Low | 3 info |
-| [dsh-dingtalk](https://www.dsh.so/artifact/dsh-dingtalk/) | 3 | 🟢 Low | 4 info |
+| [dsh-dingtalk](https://www.dsh.so/artifact/dsh-dingtalk/) | 3 | 🟢 Low | 5 info |
 | [dsh-Kimi-WebBridge](https://www.dsh.so/artifact/dsh-kimi-webbridge/) | 3 | 🟢 Low | 3 warning · 3 info |
 | [DeepSeek-harness-weixin](https://www.dsh.so/artifact/deepseek-harness-weixin/) | 3 | 🟢 Low | clean |
 | [dsh-conv-search](https://www.dsh.so/artifact/dsh-conv-search/) | 3 | 🟢 Low | 3 info |
@@ -37083,6 +37097,7 @@
 | [Kidai-Clipboard](https://www.dsh.so/artifact/kidai-clipboard/) | 1 | 🟢 Low | 2 warning · 19 info |
 | [dsh-lexiforge](https://www.dsh.so/artifact/dsh-lexiforge/) | 1 | 🟢 Low | 6 info |
 | [dsh-plugin-session-delete](https://www.dsh.so/artifact/dsh-plugin-session-delete-3/) | 1 | 🟢 Low | clean |
+| [dsh-mdvault](https://www.dsh.so/artifact/dsh-mdvault/) | 1 | 🟢 Low | 5 info |
 | [dsh-plugin-vllm-ascend-profiler](https://www.dsh.so/artifact/dsh-plugin-vllm-ascend-profiler/) | 1 | 🟢 Low | 4 info |
 | [zcode-usage-stats](https://www.dsh.so/artifact/zcode-usage-stats-2/) | 1 | 🟢 Low | 4 info |
 | [dsh-notify](https://www.dsh.so/artifact/dsh-notify-26/) | 1 | 🟢 Low | clean |
@@ -37364,6 +37379,7 @@
 | [@Dantwz7/dsh-doc-router](https://www.dsh.so/artifact/dsh-doc-router/) | 1 | 🟢 Low | 1 warning · 3 info |
 | [@KafukaTree/dsh-figmark](https://www.dsh.so/artifact/dsh-figmark/) | 1 | 🟢 Low | 3 warning · 3 info |
 | [@YokosWY/dsh-calibration-tier](https://www.dsh.so/artifact/dsh-calibration-tier/) | 1 | 🟢 Low | 3 warning · 17 info |
+| [@rrdongdong/dsh-pdf](https://www.dsh.so/artifact/dsh-pdf-4/) | 1 | 🟢 Low | 4 info |
 | [@LongerWu2026/dsh-dev-workbench](https://www.dsh.so/artifact/dsh-dev-workbench/) | 1 | 🟢 Low | 1 warning · 3 info |
 | [@xiaoran0829/dsh-session-deliverables](https://www.dsh.so/artifact/dsh-session-deliverables/) | 1 | 🟢 Low | 1 info |
 | [dsh-cloudflare-browser-run](https://www.dsh.so/artifact/dsh-cloudflare-browser-run/) | 0 | 🟢 Low | clean |
@@ -38633,7 +38649,7 @@
 | [@full-aigc-plugins/designcraft-plugin](https://www.dsh.so/artifact/designcraft-plugin/) | 0 | 🟢 Low | 2 info |
 | [@felixpu/dsh-suite](https://www.dsh.so/artifact/dsh-suite-4/) | 0 | 🟢 Low | clean |
 | [@fegnze/dsh-session-metrics](https://www.dsh.so/artifact/dsh-session-metrics-2/) | 0 | 🟢 Low | 1 warning · 4 info |
-| [@mengge237/dsh-composer-ease](https://www.dsh.so/artifact/dsh-composer-ease/) | 0 | 🟢 Low | 10 info |
+| [@mengge237/dsh-composer-ease](https://www.dsh.so/artifact/dsh-composer-ease/) | 0 | 🟢 Low | 3 info |
 | [@dongasai/dsh_editor](https://www.dsh.so/artifact/dsh-editor-3/) | 0 | 🟢 Low | clean |
 | [@bosenok/dsh-add-to-chat](https://www.dsh.so/artifact/dsh-add-to-chat-2/) | 0 | 🟢 Low | 3 info |
 | [@SilverLark257/move45clock](https://www.dsh.so/artifact/move45clock/) | 0 | 🟢 Low | 2 warning · 6 info |
@@ -38726,6 +38742,7 @@
 | [@v-hiker/dsh-message-export](https://www.dsh.so/artifact/dsh-message-export/) | 0 | 🟢 Low | 2 info |
 | [@herenfor/dsh-sentinel](https://www.dsh.so/artifact/dsh-sentinel-5/) | 0 | 🟢 Low | 7 warning · 8 info |
 | [@zach-bworld/dsh-session-notify](https://www.dsh.so/artifact/dsh-session-notify-5/) | 0 | 🟢 Low | clean |
+| [@jiuwu02/dsh-token-ledger](https://www.dsh.so/artifact/dsh-token-ledger-6/) | 0 | 🟢 Low | 6 info |
 | [@Rimagination/scansci-pdf](https://www.dsh.so/artifact/scansci-pdf/) | 1181 | unknown | — |
 | [everything-kiro](https://www.dsh.so/artifact/everything-kiro/) | 31 | unknown | clean |
 | [dsh-android-app](https://www.dsh.so/artifact/dsh-android-app/) | 30 | unknown | clean |
@@ -38736,12 +38753,10 @@
 | [daily-sanxing](https://www.dsh.so/artifact/daily-sanxing/) | 2 | unknown | clean |
 | [ai-keyboard](https://www.dsh.so/artifact/ai-keyboard/) | 1 | unknown | clean |
 | [DSH-peakseek](https://www.dsh.so/artifact/dsh-peakseek/) | 1 | unknown | clean |
-| [dsh-mdvault](https://www.dsh.so/artifact/dsh-mdvault/) | 1 | unknown | 5 info |
 | [@OMSociety/dsh-mineru](https://www.dsh.so/artifact/dsh-mineru-2/) | 1 | unknown | — |
 | [@MYanhui/DSH-plug-in](https://www.dsh.so/artifact/dsh-plug-in/) | 1 | unknown | clean |
 | [@wjw0419/-deadline-pulse](https://www.dsh.so/artifact/deadline-pulse/) | 1 | unknown | — |
 | [@bugtakue/ronge-skill-studio](https://www.dsh.so/artifact/ronge-skill-studio/) | 1 | unknown | — |
-| [@rrdongdong/dsh-pdf](https://www.dsh.so/artifact/dsh-pdf-4/) | 1 | unknown | — |
 | [Asian-Parents_agent-style](https://www.dsh.so/artifact/asian-parents-agent-style/) | 0 | unknown | clean |
 | [dsh-diagram](https://www.dsh.so/artifact/dsh-diagram-2/) | 0 | unknown | clean |
 | [construction-project-management](https://www.dsh.so/artifact/construction-project-management/) | 0 | unknown | clean |
@@ -38761,7 +38776,6 @@
 | [@O-OII/dsh-native-taskbar-badge](https://www.dsh.so/artifact/dsh-native-taskbar-badge/) | 0 | unknown | — |
 | [@2927683690myn-rgb/dsh-bili-subtitle](https://www.dsh.so/artifact/dsh-bili-subtitle/) | 0 | unknown | — |
 | [@73427389729/dsh-workflow-map](https://www.dsh.so/artifact/dsh-workflow-map/) | 0 | unknown | — |
-| [@jiuwu02/dsh-token-ledger](https://www.dsh.so/artifact/dsh-token-ledger-6/) | 0 | unknown | — |
 | [@reincarnationhurry-cell/dsh-fishmate](https://www.dsh.so/artifact/dsh-fishmate/) | 0 | unknown | — |
 
 ## Browser access — 2010 个
@@ -38904,7 +38918,7 @@
 | [@naiIong/dsh-webchat-bridge](https://www.dsh.so/artifact/dsh-webchat-bridge/) | 1 | 🟡 Medium | 1 critical · 3 info |
 | [@zhqowo/dsh-whale-tray](https://www.dsh.so/artifact/dsh-whale-tray/) | 1 | 🟡 Medium | 4 warning · 2 info |
 | [@shisuiqingqian/dsh-video-kit](https://www.dsh.so/artifact/dsh-video-kit/) | 1 | 🟡 Medium | 8 warning · 13 info |
-| [@111xjyuan/dsh-desktop-sidecar](https://www.dsh.so/artifact/dsh-desktop-sidecar/) | 1 | 🟡 Medium | 5 warning · 2 info |
+| [@111xjyuan/dsh-desktop-sidecar](https://www.dsh.so/artifact/dsh-desktop-sidecar/) | 1 | 🟡 Medium | 6 warning · 2 info |
 | [dsh-desktop](https://www.dsh.so/artifact/dsh-desktop-26/) | 0 | 🟡 Medium | 5 warning · 7 info |
 | [dsh-ui-wrapper](https://www.dsh.so/artifact/dsh-ui-wrapper/) | 0 | 🟡 Medium | 3 critical · 5 warning · 6 info |
 | [dsh-chrome-control](https://www.dsh.so/artifact/dsh-chrome-control/) | 0 | 🟡 Medium | 5 warning · 7 info |
@@ -39216,7 +39230,7 @@
 | [dsh-web-fetch-moli](https://www.dsh.so/artifact/dsh-web-fetch-moli/) | 5 | 🟢 Low | 1 warning · 6 info |
 | [@AnFRuJ/dsh-lark-plus](https://www.dsh.so/artifact/dsh-lark-plus/) | 5 | 🟢 Low | clean |
 | [@SciF-Lin/dsh-notify-sound-plus](https://www.dsh.so/artifact/dsh-notify-sound-plus/) | 5 | 🟢 Low | 3 warning · 2 info |
-| [@MoonlitDropOfBlood/dsh-deveco](https://www.dsh.so/artifact/dsh-deveco/) | 5 | 🟢 Low | 2 warning · 12 info |
+| [@MoonlitDropOfBlood/dsh-deveco](https://www.dsh.so/artifact/dsh-deveco/) | 5 | 🟢 Low | 4 warning · 28 info |
 | [@std-microblock/orange-bot](https://www.dsh.so/artifact/orange-bot/) | 5 | 🟢 Low | 1 warning · 1 info |
 | [@dsh-plugin-collection/dsh-later](https://www.dsh.so/artifact/dsh-later-2/) | 5 | 🟢 Low | clean |
 | [@ZSeven-W/dsh-qa](https://www.dsh.so/artifact/dsh-qa-2/) | 5 | 🟢 Low | clean |
@@ -39472,9 +39486,9 @@
 | [@Lequait/dsh-glm-web](https://www.dsh.so/artifact/dsh-glm-web/) | 2 | 🟢 Low | 5 info |
 | [@suufon/dsh-429-guard](https://www.dsh.so/artifact/dsh-429-guard/) | 2 | 🟢 Low | 1 warning · 6 info |
 | [@lildanger/dsh-skin-win2000](https://www.dsh.so/artifact/dsh-skin-win2000/) | 2 | 🟢 Low | 22 warning · 66 info |
-| [@BuvkB/dsh-vaultwarden](https://www.dsh.so/artifact/dsh-vaultwarden/) | 2 | 🟢 Low | 2 warning · 10 info |
+| [@BuvkB/dsh-vaultwarden](https://www.dsh.so/artifact/dsh-vaultwarden/) | 2 | 🟢 Low | 2 warning · 8 info |
 | [@ricardochen1996/dsh-browser-use](https://www.dsh.so/artifact/dsh-browser-use-4/) | 2 | 🟢 Low | 1 critical · 5 warning · 11 info |
-| [@day-day-dream/dsh-page-refresh](https://www.dsh.so/artifact/dsh-page-refresh/) | 2 | 🟢 Low | 1 warning · 7 info |
+| [@day-day-dream/dsh-page-refresh](https://www.dsh.so/artifact/dsh-page-refresh/) | 2 | 🟢 Low | 2 warning · 8 info |
 | [@Astemiir/dsh-client-locale-ru](https://www.dsh.so/artifact/dsh-client-locale-ru/) | 2 | 🟢 Low | clean |
 | [@Chaos-Paradox/dsh-web-search-searxng](https://www.dsh.so/artifact/dsh-web-search-searxng-6/) | 2 | 🟢 Low | 1 info |
 | [@felixpu/dsh-restart-autostart](https://www.dsh.so/artifact/dsh-restart-autostart/) | 2 | 🟢 Low | 20 warning · 10 info |
@@ -39497,14 +39511,14 @@
 | [@lm846802297-bit/dsh-yuanbao-t2i](https://www.dsh.so/artifact/dsh-yuanbao-t2i/) | 2 | 🟢 Low | 14 info |
 | [@wuaisaber/dsh-think-zh-plus](https://www.dsh.so/artifact/dsh-think-zh-plus/) | 2 | 🟢 Low | clean |
 | [@uugvkbvkdjbsdbvwxxl/dsh-plugin-web-annotate](https://www.dsh.so/artifact/dsh-plugin-web-annotate/) | 2 | 🟢 Low | 2 info |
-| [@Natsubrei/dsh-comfyui-panel](https://www.dsh.so/artifact/dsh-comfyui-panel-2/) | 2 | 🟢 Low | 5 warning · 13 info |
+| [@Natsubrei/dsh-comfyui-panel](https://www.dsh.so/artifact/dsh-comfyui-panel-2/) | 2 | 🟢 Low | 5 warning · 14 info |
 | [@WU079/dsh-douyin-subagent](https://www.dsh.so/artifact/dsh-douyin-subagent/) | 2 | 🟢 Low | 7 warning · 18 info |
 | [@cholot-Zhou/dsh-ui-overrides](https://www.dsh.so/artifact/dsh-ui-overrides/) | 2 | 🟢 Low | 1 info |
 | [@Venshell/dsh-zcode-startplan](https://www.dsh.so/artifact/dsh-zcode-startplan/) | 2 | 🟢 Low | 4 info |
 | [@lohana20061023-29/dsh-media-downloader](https://www.dsh.so/artifact/dsh-media-downloader/) | 2 | 🟢 Low | 21 warning · 29 info |
 | [@Saln137/dsh-balance](https://www.dsh.so/artifact/dsh-balance-33/) | 2 | 🟢 Low | 4 warning · 10 info |
 | [@TWFU-wcy/dsh-scroll-boost](https://www.dsh.so/artifact/dsh-scroll-boost/) | 2 | 🟢 Low | 2 info |
-| [@fellow99/dsh-desktop-ark](https://www.dsh.so/artifact/dsh-desktop-ark/) | 2 | 🟢 Low | 1 info |
+| [@fellow99/dsh-desktop-ark](https://www.dsh.so/artifact/dsh-desktop-ark/) | 2 | 🟢 Low | 1 warning · 3 info |
 | [@poliucode/dsh-balance](https://www.dsh.so/artifact/dsh-balance-34/) | 2 | 🟢 Low | 1 warning · 3 info |
 | [@RestRegular/dsh-visual-browser](https://www.dsh.so/artifact/dsh-visual-browser/) | 2 | 🟢 Low | 6 warning · 5 info |
 | [@zhuran305-web/dsh-cet-vocab](https://www.dsh.so/artifact/dsh-cet-vocab/) | 2 | 🟢 Low | clean |
@@ -39663,6 +39677,7 @@
 | [dsh-ego-browser](https://www.dsh.so/artifact/dsh-ego-browser-3/) | 1 | 🟢 Low | 3 info |
 | [dsh-devpanel](https://www.dsh.so/artifact/dsh-devpanel/) | 1 | 🟢 Low | clean |
 | [dsh-gate-game-plugin](https://www.dsh.so/artifact/dsh-gate-game-plugin/) | 1 | 🟢 Low | 4 info |
+| [dsh-artifact-viewer](https://www.dsh.so/artifact/dsh-artifact-viewer/) | 1 | 🟢 Low | clean |
 | [dsh-chat-log](https://www.dsh.so/artifact/dsh-chat-log/) | 1 | 🟢 Low | 2 warning · 2 info |
 | [DSH-mobile-remote-mode-plugin](https://www.dsh.so/artifact/dsh-mobile-remote-mode-plugin/) | 1 | 🟢 Low | 3 warning · 11 info |
 | [dsh-thumb](https://www.dsh.so/artifact/dsh-thumb/) | 1 | 🟢 Low | 1 info |
@@ -39706,6 +39721,7 @@
 | [dsh-tui-browser-use](https://www.dsh.so/artifact/dsh-tui-browser-use/) | 1 | 🟢 Low | clean |
 | [dsh-voice-input](https://www.dsh.so/artifact/dsh-voice-input-13/) | 1 | 🟢 Low | 2 warning · 11 info |
 | [dsh-desktop-pet](https://www.dsh.so/artifact/dsh-desktop-pet-11/) | 1 | 🟢 Low | clean |
+| [dsh-mdvault](https://www.dsh.so/artifact/dsh-mdvault/) | 1 | 🟢 Low | 5 info |
 | [dsh-terminal-plugin](https://www.dsh.so/artifact/dsh-terminal-plugin/) | 1 | 🟢 Low | 1 info |
 | [dsh-typst-preview](https://www.dsh.so/artifact/dsh-typst-preview/) | 1 | 🟢 Low | 1 warning · 8 info |
 | [dsh-header-balance](https://www.dsh.so/artifact/dsh-header-balance/) | 1 | 🟢 Low | 4 info |
@@ -39844,7 +39860,7 @@
 | [@stopperino/dsh-routerai-usage](https://www.dsh.so/artifact/dsh-routerai-usage/) | 1 | 🟢 Low | 9 info |
 | [@Synapse-ACh/dsh-subagent-cost](https://www.dsh.so/artifact/dsh-subagent-cost/) | 1 | 🟢 Low | 3 info |
 | [@skyhome000/dsh-free-web](https://www.dsh.so/artifact/dsh-free-web/) | 1 | 🟢 Low | 1 warning · 9 info |
-| [@Starp1ume/dsh-chat-mode](https://www.dsh.so/artifact/dsh-chat-mode-2/) | 1 | 🟢 Low | 8 info |
+| [@Starp1ume/dsh-chat-mode](https://www.dsh.so/artifact/dsh-chat-mode-2/) | 1 | 🟢 Low | 5 info |
 | [@Jimxinfang/dsh-theme-neo-brutalist](https://www.dsh.so/artifact/dsh-theme-neo-brutalist/) | 1 | 🟢 Low | 3 info |
 | [@regrevia/dsh-inner-browser-use](https://www.dsh.so/artifact/dsh-inner-browser-use/) | 1 | 🟢 Low | 14 warning · 38 info |
 | [@Zeppeli777/dsh-theme-stardew-fullskin](https://www.dsh.so/artifact/dsh-theme-stardew-fullskin/) | 1 | 🟢 Low | clean |
@@ -40690,12 +40706,15 @@
 | [@Xumi0920/dsh-browser-harness](https://www.dsh.so/artifact/dsh-browser-harness-2/) | 0 | 🟢 Low | 1 info |
 | [@imchangchang/dsh-tab](https://www.dsh.so/artifact/dsh-tab/) | 0 | 🟢 Low | 3 info |
 | [@xkzm123/dsh-browser-bridge](https://www.dsh.so/artifact/dsh-browser-bridge-4/) | 0 | 🟢 Low | 1 warning · 3 info |
-| [@ACGNnsj/dsh-conversation-find](https://www.dsh.so/artifact/dsh-conversation-find-2/) | 0 | 🟢 Low | 2 info |
+| [@ACGNnsj/dsh-conversation-find](https://www.dsh.so/artifact/dsh-conversation-find-2/) | 0 | 🟢 Low | 3 info |
 | [@llr-sketch/dsh-live-preview](https://www.dsh.so/artifact/dsh-live-preview-2/) | 0 | 🟢 Low | 23 warning · 21 info |
 | [@mkpoli/dsh-finish-sound](https://www.dsh.so/artifact/dsh-finish-sound/) | 0 | 🟢 Low | 3 info |
+| [@222wcnm/whalekeeper](https://www.dsh.so/artifact/whalekeeper/) | 0 | 🟢 Low | 10 warning · 14 info |
 | [@young-yyj/dsh-skill-browser](https://www.dsh.so/artifact/dsh-skill-browser-4/) | 0 | 🟢 Low | 2 info |
 | [@dshapp/dsh-chrome-extension](https://www.dsh.so/artifact/dsh-chrome-extension/) | 0 | 🟢 Low | clean |
+| [@Tindada/banso-dsh](https://www.dsh.so/artifact/banso-dsh/) | 0 | 🟢 Low | clean |
 | [@yachio-suki/dsh-plugin-free-web](https://www.dsh.so/artifact/dsh-plugin-free-web-2/) | 0 | 🟢 Low | 4 info |
+| [@GrgChain/deepseek-harness-cloud](https://www.dsh.so/artifact/deepseek-harness-cloud-2/) | 0 | 🟢 Low | clean |
 | [@AshenJyy/browser-bridge](https://www.dsh.so/artifact/browser-bridge-2/) | 0 | 🟢 Low | 2 warning · 9 info |
 | [@KagurazakaNyaa/dsh-web-login](https://www.dsh.so/artifact/dsh-web-login-2/) | 0 | 🟢 Low | 4 info |
 | [@ctcbyzx/baizhi-cloud-browser](https://www.dsh.so/artifact/baizhi-cloud-browser/) | 0 | 🟢 Low | 1 info |
@@ -40703,7 +40722,7 @@
 | [@KagurazakaNyaa/dsh-history-cache](https://www.dsh.so/artifact/dsh-history-cache/) | 0 | 🟢 Low | 1 info |
 | [@thatgfsj-dsh/dsh-phone](https://www.dsh.so/artifact/dsh-phone-8/) | 0 | 🟢 Low | 1 warning · 1 info |
 | [@Anarrogantcat/dsh-qqbot-refine](https://www.dsh.so/artifact/dsh-qqbot-refine/) | 0 | 🟢 Low | 1 warning · 1 info |
-| [@0xshawn/dsh-dev-plugins](https://www.dsh.so/artifact/dsh-dev-plugins/) | 0 | 🟢 Low | 1 warning · 9 info |
+| [@0xshawn/dsh-dev-plugins](https://www.dsh.so/artifact/dsh-dev-plugins/) | 0 | 🟢 Low | 1 warning · 6 info |
 | [@SyaJask/dsh-2sidebar](https://www.dsh.so/artifact/dsh-2sidebar/) | 0 | 🟢 Low | 2 info |
 | [@phoenixlucky/dsh-mcp-settings](https://www.dsh.so/artifact/dsh-mcp-settings-3/) | 0 | 🟢 Low | clean |
 | [@FujiwaraReisen/dsh-live2dwaifu](https://www.dsh.so/artifact/dsh-live2dwaifu/) | 0 | 🟢 Low | 6 info |
@@ -40726,6 +40745,7 @@
 | [@wjlfish/dsh-subscription-sim](https://www.dsh.so/artifact/dsh-subscription-sim/) | 0 | 🟢 Low | 3 info |
 | [@ASUKAq01/dsh-background-image](https://www.dsh.so/artifact/dsh-background-image-2/) | 0 | 🟢 Low | 4 info |
 | [@nuet9/dsh-internal-folder-browser](https://www.dsh.so/artifact/dsh-internal-folder-browser/) | 0 | 🟢 Low | 2 warning · 2 info |
+| [@0changandui0/dsh-browser-tabs](https://www.dsh.so/artifact/dsh-browser-tabs-2/) | 0 | 🟢 Low | 2 warning · 8 info |
 | [AI_Animation](https://www.dsh.so/artifact/ai-animation/) | 1693 | unknown | — |
 | [@qiz029/dscode](https://www.dsh.so/artifact/dscode/) | 999 | unknown | — |
 | [@ilyautov/humanizer-ru](https://www.dsh.so/artifact/humanizer-ru-2/) | 513 | unknown | — |
@@ -40742,10 +40762,8 @@
 | [dsh-starter](https://www.dsh.so/artifact/dsh-starter/) | 2 | unknown | clean |
 | [@Zephinel/dsh-intelligent-ui](https://www.dsh.so/artifact/dsh-intelligent-ui-9/) | 2 | unknown | clean |
 | [dsh-web-tailscale](https://www.dsh.so/artifact/dsh-web-tailscale/) | 1 | unknown | clean |
-| [dsh-artifact-viewer](https://www.dsh.so/artifact/dsh-artifact-viewer/) | 1 | unknown | clean |
 | [DSH-Shortcut](https://www.dsh.so/artifact/dsh-shortcut/) | 1 | unknown | clean |
 | [DSH-Shortcut](https://www.dsh.so/artifact/dsh-shortcut-2/) | 1 | unknown | clean |
-| [dsh-mdvault](https://www.dsh.so/artifact/dsh-mdvault/) | 1 | unknown | 5 info |
 | [@bloodarea/dsh-agent-team-browser](https://www.dsh.so/artifact/dsh-agent-team-browser/) | 1 | unknown | clean |
 | [@DaYanCCC/DSH-Shortcut](https://www.dsh.so/artifact/dsh-shortcut-3/) | 1 | unknown | clean |
 | [@IQzhan/dsh-rebooter](https://www.dsh.so/artifact/dsh-rebooter/) | 1 | unknown | — |
@@ -40773,13 +40791,9 @@
 | [@gghyoo/dsh-copy-image-menu](https://www.dsh.so/artifact/dsh-copy-image-menu/) | 0 | unknown | — |
 | [@QIUZAIYOU/dsh-prompt-vault](https://www.dsh.so/artifact/dsh-prompt-vault-2/) | 0 | unknown | — |
 | [@ClaudioShantel/dsh-unclesam](https://www.dsh.so/artifact/dsh-unclesam/) | 0 | unknown | — |
-| [@222wcnm/whalekeeper](https://www.dsh.so/artifact/whalekeeper/) | 0 | unknown | — |
-| [@Tindada/banso-dsh](https://www.dsh.so/artifact/banso-dsh/) | 0 | unknown | — |
-| [@GrgChain/deepseek-harness-cloud](https://www.dsh.so/artifact/deepseek-harness-cloud-2/) | 0 | unknown | — |
 | [@LingYuYo/dsh-qq-bridge](https://www.dsh.so/artifact/dsh-qq-bridge-11/) | 0 | unknown | — |
-| [@0changandui0/dsh-browser-tabs](https://www.dsh.so/artifact/dsh-browser-tabs-2/) | 0 | unknown | — |
 
-## data — 1704 个
+## data — 1706 个
 
 | 插件 | 星级 | 风险 | 命中 |
 |---|---|---|---|
@@ -41492,7 +41506,7 @@
 | [dsh-balance-monitor](https://www.dsh.so/artifact/dsh-balance-monitor-4/) | 1 | 🟢 Low | 1 info |
 | [dsh-agent-trace](https://www.dsh.so/artifact/dsh-agent-trace/) | 1 | 🟢 Low | clean |
 | [dsh-usage-board](https://www.dsh.so/artifact/dsh-usage-board/) | 1 | 🟢 Low | 4 info |
-| [dsh-hhxg-market](https://www.dsh.so/artifact/dsh-hhxg-market/) | 1 | 🟢 Low | 2 info |
+| [dsh-hhxg-market](https://www.dsh.so/artifact/dsh-hhxg-market/) | 1 | 🟢 Low | 1 info |
 | [dsh-channel-view](https://www.dsh.so/artifact/dsh-channel-view/) | 1 | 🟢 Low | clean |
 | [trcost-plugin](https://www.dsh.so/artifact/trcost-plugin/) | 1 | 🟢 Low | 3 info |
 | [dsh-weather](https://www.dsh.so/artifact/dsh-weather-3/) | 1 | 🟢 Low | 2 info |
@@ -41735,7 +41749,7 @@
 | [dsh-academy](https://www.dsh.so/artifact/dsh-academy/) | 0 | 🟢 Low | clean |
 | [dsh-html-parse](https://www.dsh.so/artifact/dsh-html-parse/) | 0 | 🟢 Low | clean |
 | [dsh-yaml](https://www.dsh.so/artifact/dsh-yaml/) | 0 | 🟢 Low | clean |
-| [dsh-plugin-catalog](https://www.dsh.so/artifact/dsh-plugin-catalog/) | 0 | 🟢 Low | clean |
+| [dsh-plugin-catalog](https://www.dsh.so/artifact/dsh-plugin-catalog/) | 0 | 🟢 Low | 4 info |
 | [dsh-financial-analysis](https://www.dsh.so/artifact/dsh-financial-analysis/) | 0 | 🟢 Low | clean |
 | [dsh-code-stats](https://www.dsh.so/artifact/dsh-code-stats/) | 0 | 🟢 Low | clean |
 | [dsh-usage-dashboard](https://www.dsh.so/artifact/dsh-usage-dashboard-4/) | 0 | 🟢 Low | 1 info |
@@ -42020,7 +42034,7 @@
 | [dsh-de-workbench](https://www.dsh.so/artifact/dsh-de-workbench/) | 0 | 🟢 Low | clean |
 | [dsh-d1](https://www.dsh.so/artifact/dsh-d1/) | 0 | 🟢 Low | 2 critical · 6 info |
 | [dsh-token-stats](https://www.dsh.so/artifact/dsh-token-stats-16/) | 0 | 🟢 Low | 7 info |
-| [dsh-catalog](https://www.dsh.so/artifact/dsh-catalog/) | 0 | 🟢 Low | 2 info |
+| [dsh-catalog](https://www.dsh.so/artifact/dsh-catalog/) | 0 | 🟢 Low | 3 info |
 | [dsh-log-viewer](https://www.dsh.so/artifact/dsh-log-viewer/) | 0 | 🟢 Low | 1 warning · 1 info |
 | [dsh-madrank](https://www.dsh.so/artifact/dsh-madrank/) | 0 | 🟢 Low | clean |
 | [dsh-algo-trainer](https://www.dsh.so/artifact/dsh-algo-trainer/) | 0 | 🟢 Low | 1 info |
@@ -42059,6 +42073,7 @@
 | [dsh-plugin-xparse](https://www.dsh.so/artifact/dsh-plugin-xparse/) | 0 | 🟢 Low | 1 info |
 | [xby-currency-and-oil](https://www.dsh.so/artifact/xby-currency-and-oil/) | 0 | 🟢 Low | 4 info |
 | [xby-generate-echarts](https://www.dsh.so/artifact/xby-generate-echarts/) | 0 | 🟢 Low | 4 info |
+| [xby-cellosaurus](https://www.dsh.so/artifact/xby-cellosaurus/) | 0 | 🟢 Low | 4 info |
 | [datatally](https://www.dsh.so/artifact/datatally/) | 0 | 🟢 Low | clean |
 | [dsh-signal](https://www.dsh.so/artifact/dsh-signal/) | 0 | 🟢 Low | 7 info |
 | [community](https://www.dsh.so/artifact/community-2/) | 0 | 🟢 Low | clean |
@@ -42447,8 +42462,9 @@
 | [@zach-bworld/dsh-mermaid](https://www.dsh.so/artifact/dsh-mermaid-7/) | 0 | 🟢 Low | 2 warning · 1 info |
 | [@gavinff1990/dsh-context-map](https://www.dsh.so/artifact/dsh-context-map-2/) | 0 | 🟢 Low | 3 info |
 | [@lucakaneshiro1/worldpulse](https://www.dsh.so/artifact/worldpulse/) | 0 | 🟢 Low | 5 info |
-| [@xiaobaga281/dsh-rea](https://www.dsh.so/artifact/dsh-rea-10/) | 0 | 🟢 Low | 3 warning · 6 info |
+| [@xiaobaga281/dsh-rea](https://www.dsh.so/artifact/dsh-rea-10/) | 0 | 🟢 Low | 3 warning · 10 info |
 | [@xiaobaga281/dsh-token-spend](https://www.dsh.so/artifact/dsh-token-spend/) | 0 | 🟢 Low | 1 warning · 3 info |
+| [@ggxx001/dsh-video-panel](https://www.dsh.so/artifact/dsh-video-panel/) | 0 | 🟢 Low | 3 warning · 6 info |
 | [ccg-workflow](https://www.dsh.so/artifact/ccg-workflow/) | 5959 | unknown | — |
 | [dsh-mobile](https://www.dsh.so/artifact/dsh-mobile-8/) | 32 | unknown | clean |
 | [@dshworks/awesome-dsh-plugins](https://www.dsh.so/artifact/awesome-dsh-plugins-9/) | 30 | unknown | — |
@@ -42466,7 +42482,6 @@
 | [dsh-qual](https://www.dsh.so/artifact/dsh-qual/) | 0 | unknown | clean |
 | [dsh-1clickreport](https://www.dsh.so/artifact/dsh-1clickreport/) | 0 | unknown | clean |
 | [dropshipping-product-scout](https://www.dsh.so/artifact/dropshipping-product-scout/) | 0 | unknown | clean |
-| [xby-cellosaurus](https://www.dsh.so/artifact/xby-cellosaurus/) | 0 | unknown | 4 info |
 | [code-ownership-audit-java](https://www.dsh.so/artifact/code-ownership-audit-java/) | 0 | unknown | clean |
 | [@yestone111/RTL_Cockpit](https://www.dsh.so/artifact/rtl-cockpit/) | 0 | unknown | — |
 | [@XG221B/dsh-peak-price](https://www.dsh.so/artifact/dsh-peak-price/) | 0 | unknown | — |
@@ -42484,11 +42499,12 @@
 | [@dvddv9/my-dsh-plugin](https://www.dsh.so/artifact/my-dsh-plugin-2/) | 0 | unknown | — |
 | [@weimin96/diagram-plugin](https://www.dsh.so/artifact/diagram-plugin/) | 0 | unknown | 1 warning · 1 info |
 | [@Cantarella-Fisalia/langcontour](https://www.dsh.so/artifact/langcontour/) | 0 | unknown | — |
-| [@imwhatiam/dsh-mosaic](https://www.dsh.so/artifact/dsh-mosaic/) | 0 | unknown | 9 info |
+| [@imwhatiam/dsh-mosaic](https://www.dsh.so/artifact/dsh-mosaic/) | 0 | unknown | 2 info |
 | [@waterfish111/dsh-glance](https://www.dsh.so/artifact/dsh-glance/) | 0 | unknown | — |
-| [@ggxx001/dsh-video-panel](https://www.dsh.so/artifact/dsh-video-panel/) | 0 | unknown | — |
+| [@Raven-Jackdaw/dsh-film-analysis](https://www.dsh.so/artifact/dsh-film-analysis/) | 0 | unknown | — |
+| [@JKL-3484/dsh-drive-manager](https://www.dsh.so/artifact/dsh-drive-manager/) | 0 | unknown | — |
 
-## vision — 1517 个
+## vision — 1518 个
 
 | 插件 | 星级 | 风险 | 命中 |
 |---|---|---|---|
@@ -42573,7 +42589,7 @@
 | [@liuhaolong16/dsh-hot-refresh](https://www.dsh.so/artifact/dsh-hot-refresh/) | 1 | 🟡 Medium | 1 critical · 3 warning · 7 info |
 | [@shisuiqingqian/dsh-video-kit](https://www.dsh.so/artifact/dsh-video-kit/) | 1 | 🟡 Medium | 8 warning · 13 info |
 | [@gulagala001/dsh-theme-plugin](https://www.dsh.so/artifact/dsh-theme-plugin-3/) | 1 | 🟡 Medium | 2 critical · 5 info |
-| [@111xjyuan/dsh-desktop-sidecar](https://www.dsh.so/artifact/dsh-desktop-sidecar/) | 1 | 🟡 Medium | 5 warning · 2 info |
+| [@111xjyuan/dsh-desktop-sidecar](https://www.dsh.so/artifact/dsh-desktop-sidecar/) | 1 | 🟡 Medium | 6 warning · 2 info |
 | [@Moosphan/dsh-qq-farm](https://www.dsh.so/artifact/dsh-qq-farm/) | 1 | 🟡 Medium | 11 warning · 29 info |
 | [dsh-skin-glass](https://www.dsh.so/artifact/dsh-skin-glass/) | 0 | 🟡 Medium | 6 warning · 10 info |
 | [mydsh](https://www.dsh.so/artifact/mydsh/) | 0 | 🟡 Medium | 12 warning · 7 info |
@@ -42625,7 +42641,7 @@
 | [PPT-Design-Skill](https://www.dsh.so/artifact/ppt-design-skill/) | 459 | 🟢 Low | 1 info |
 | [dsh-commandcode-provider](https://www.dsh.so/artifact/dsh-commandcode-provider/) | 447 | 🟢 Low | clean |
 | [dsh-ios](https://www.dsh.so/artifact/dsh-ios/) | 354 | 🟢 Low | clean |
-| [@SAOS-3624/dsh-video-storyboard](https://www.dsh.so/artifact/dsh-video-storyboard/) | 350 | 🟢 Low | 1 warning · 1 info |
+| [@SAOS-3624/dsh-video-storyboard](https://www.dsh.so/artifact/dsh-video-storyboard/) | 350 | 🟢 Low | 1 warning · 4 info |
 | [nuphus-mcp](https://www.dsh.so/artifact/nuphus-mcp/) | 332 | 🟢 Low | 6 info |
 | [notes](https://www.dsh.so/artifact/notes/) | 320 | 🟢 Low | 1 info |
 | [dsh-crew](https://www.dsh.so/artifact/dsh-crew/) | 192 | 🟢 Low | 1 warning · 4 info |
@@ -42656,7 +42672,7 @@
 | [dsh-pdf-mineru](https://www.dsh.so/artifact/dsh-pdf-mineru/) | 22 | 🟢 Low | 2 info |
 | [dsh-visual-plugin](https://www.dsh.so/artifact/dsh-visual-plugin/) | 21 | 🟢 Low | clean |
 | [dsh-bg-new](https://www.dsh.so/artifact/dsh-bg-new/) | 20 | 🟢 Low | 3 info |
-| [@SAOS-3624/dsh-see-now](https://www.dsh.so/artifact/dsh-see-now/) | 19 | 🟢 Low | 11 info |
+| [@SAOS-3624/dsh-see-now](https://www.dsh.so/artifact/dsh-see-now/) | 19 | 🟢 Low | 9 info |
 | [dsh-clawrouter](https://www.dsh.so/artifact/dsh-clawrouter/) | 18 | 🟢 Low | 1 critical · 5 info |
 | [mcp-server](https://www.dsh.so/artifact/mcp-server/) | 18 | 🟢 Low | clean |
 | [DeepSeek-Harness-Token-Free](https://www.dsh.so/artifact/deepseek-harness-token-free/) | 18 | 🟢 Low | clean |
@@ -43945,6 +43961,7 @@
 | [@drm-nz/dsh-model-advanced](https://www.dsh.so/artifact/dsh-model-advanced/) | 0 | 🟢 Low | 1 info |
 | [@ender-candle/dsh-llm-pi-ai-image-offload](https://www.dsh.so/artifact/dsh-llm-pi-ai-image-offload/) | 0 | 🟢 Low | clean |
 | [@ChencLi819/dsh-weixin-channel](https://www.dsh.so/artifact/dsh-weixin-channel-2/) | 0 | 🟢 Low | clean |
+| [@aisubei/CHAJIAN](https://www.dsh.so/artifact/chajian/) | 0 | 🟢 Low | 3 warning · 14 info |
 | [@iguanren/Ts-vision](https://www.dsh.so/artifact/ts-vision/) | 0 | 🟢 Low | 5 info |
 | [@cuteG41cute/dsh-screenshot](https://www.dsh.so/artifact/dsh-screenshot-13/) | 0 | 🟢 Low | clean |
 | [@DeadLink233/dsh-file-bridge](https://www.dsh.so/artifact/dsh-file-bridge-3/) | 0 | 🟢 Low | 2 warning · 13 info |
@@ -43961,7 +43978,8 @@
 | [@HtO404/screenshotpro](https://www.dsh.so/artifact/screenshotpro/) | 0 | 🟢 Low | 2 warning · 1 info |
 | [@ASUKAq01/dsh-background-image](https://www.dsh.so/artifact/dsh-background-image-2/) | 0 | 🟢 Low | 4 info |
 | [@Ganglith/dsh-wayland-use](https://www.dsh.so/artifact/dsh-wayland-use/) | 0 | 🟢 Low | 5 warning · 2 info |
-| [@yukimiracle/dsh-vision-capability](https://www.dsh.so/artifact/dsh-vision-capability/) | 0 | 🟢 Low | 3 info |
+| [@yukimiracle/dsh-vision-capability](https://www.dsh.so/artifact/dsh-vision-capability/) | 0 | 🟢 Low | 2 info |
+| [@kkkkk-tubu/dsh-longpress-shot](https://www.dsh.so/artifact/dsh-longpress-shot/) | 0 | 🟢 Low | 4 warning · 9 info |
 | [@savinglighting/dsh-sd-bridge-guard](https://www.dsh.so/artifact/dsh-sd-bridge-guard/) | 252 | unknown | — |
 | [@xbzbing/dsh-git-panel](https://www.dsh.so/artifact/dsh-git-panel-4/) | 33 | unknown | clean |
 | [dsh-modlens-installer](https://www.dsh.so/artifact/dsh-modlens-installer/) | 21 | unknown | clean |
@@ -44007,8 +44025,7 @@
 | [@17861102832/hanlin-scholar-agent](https://www.dsh.so/artifact/hanlin-scholar-agent/) | 0 | unknown | clean |
 | [@gghyoo/dsh-copy-image-menu](https://www.dsh.so/artifact/dsh-copy-image-menu/) | 0 | unknown | — |
 | [@waterfish111/dsh-glance](https://www.dsh.so/artifact/dsh-glance/) | 0 | unknown | — |
-| [@aisubei/CHAJIAN](https://www.dsh.so/artifact/chajian/) | 0 | unknown | — |
-| [@kkkkk-tubu/dsh-longpress-shot](https://www.dsh.so/artifact/dsh-longpress-shot/) | 0 | unknown | — |
+| [@Raven-Jackdaw/dsh-film-analysis](https://www.dsh.so/artifact/dsh-film-analysis/) | 0 | unknown | — |
 
 ## security — 1458 个
 
@@ -44259,7 +44276,7 @@
 | [dsh-memory](https://www.dsh.so/artifact/dsh-memory-21/) | 6 | 🟢 Low | 6 info |
 | [code-factory](https://www.dsh.so/artifact/code-factory/) | 6 | 🟢 Low | 3 info |
 | [aitoubiaoling-bid-review](https://www.dsh.so/artifact/aitoubiaoling-bid-review/) | 6 | 🟢 Low | clean |
-| [dsh-plugin-doctor](https://www.dsh.so/artifact/dsh-plugin-doctor-6/) | 6 | 🟢 Low | 1 warning · 10 info |
+| [dsh-plugin-doctor](https://www.dsh.so/artifact/dsh-plugin-doctor-6/) | 6 | 🟢 Low | 1 warning · 11 info |
 | [@Exagone313/dsh-podman](https://www.dsh.so/artifact/dsh-podman/) | 6 | 🟢 Low | clean |
 | [dsh-lan](https://www.dsh.so/artifact/dsh-lan/) | 5 | 🟢 Low | clean |
 | [dsh-tensorlake-sandbox](https://www.dsh.so/artifact/dsh-tensorlake-sandbox/) | 5 | 🟢 Low | 3 warning · 1 info |
@@ -44366,7 +44383,7 @@
 | [@acus9345/dsh-block-hanging-commands](https://www.dsh.so/artifact/dsh-block-hanging-commands/) | 3 | 🟢 Low | clean |
 | [@xiciyang/inference-diagnose](https://www.dsh.so/artifact/inference-diagnose/) | 3 | 🟢 Low | clean |
 | [@wufeng0105/dsh-enhance](https://www.dsh.so/artifact/dsh-enhance-6/) | 3 | 🟢 Low | 6 info |
-| [@tasuma-qwq/baifanyu-ofm-bridge](https://www.dsh.so/artifact/baifanyu-ofm-bridge/) | 3 | 🟢 Low | 9 warning · 9 info |
+| [@tasuma-qwq/baifanyu-ofm-bridge](https://www.dsh.so/artifact/baifanyu-ofm-bridge/) | 3 | 🟢 Low | 10 warning · 11 info |
 | [dsh-kb-sieve](https://www.dsh.so/artifact/dsh-kb-sieve/) | 2 | 🟢 Low | clean |
 | [sandbox-nono](https://www.dsh.so/artifact/sandbox-nono/) | 2 | 🟢 Low | clean |
 | [dsh-telemetry-redactor](https://www.dsh.so/artifact/dsh-telemetry-redactor/) | 2 | 🟢 Low | clean |
@@ -44438,7 +44455,7 @@
 | [@Yazzyk/dsh-file-shield](https://www.dsh.so/artifact/dsh-file-shield/) | 2 | 🟢 Low | 1 info |
 | [@bakasbk/dsh-connect-comate](https://www.dsh.so/artifact/dsh-connect-comate/) | 2 | 🟢 Low | 1 info |
 | [@ventisyn/dsh-approval-gate](https://www.dsh.so/artifact/dsh-approval-gate-3/) | 2 | 🟢 Low | clean |
-| [@BuvkB/dsh-vaultwarden](https://www.dsh.so/artifact/dsh-vaultwarden/) | 2 | 🟢 Low | 2 warning · 10 info |
+| [@BuvkB/dsh-vaultwarden](https://www.dsh.so/artifact/dsh-vaultwarden/) | 2 | 🟢 Low | 2 warning · 8 info |
 | [@lingyingaojue/dsh-dev-mode](https://www.dsh.so/artifact/dsh-dev-mode/) | 2 | 🟢 Low | 3 warning · 7 info |
 | [@longhao666666/dsh-ask-mode](https://www.dsh.so/artifact/dsh-ask-mode/) | 2 | 🟢 Low | 1 info |
 | [@CH2008445/dsh-api-balance](https://www.dsh.so/artifact/dsh-api-balance-11/) | 2 | 🟢 Low | 1 critical · 7 warning · 9 info |
@@ -44460,7 +44477,7 @@
 | [@Chr1sut1na/dsh-qqbot-guard](https://www.dsh.so/artifact/dsh-qqbot-guard/) | 2 | 🟢 Low | 1 warning · 2 info |
 | [@S0ra233/DSH-game-translate](https://www.dsh.so/artifact/dsh-game-translate/) | 2 | 🟢 Low | 1 info |
 | [@Dofang-C/dsh-file-integrity-check](https://www.dsh.so/artifact/dsh-file-integrity-check/) | 2 | 🟢 Low | 1 warning · 8 info |
-| [@RayrunOS/dsh-rayrun-computer](https://www.dsh.so/artifact/dsh-rayrun-computer/) | 2 | 🟢 Low | 3 critical · 3 warning · 23 info |
+| [@RayrunOS/dsh-rayrun-computer](https://www.dsh.so/artifact/dsh-rayrun-computer/) | 2 | 🟢 Low | 3 critical · 3 warning · 16 info |
 | [deep_option](https://www.dsh.so/artifact/deep-option/) | 1 | 🟢 Low | 1 critical · 3 warning · 5 info |
 | [sandbox-mxc](https://www.dsh.so/artifact/sandbox-mxc/) | 1 | 🟢 Low | clean |
 | [deepseek-harness-skillx](https://www.dsh.so/artifact/deepseek-harness-skillx/) | 1 | 🟢 Low | clean |
@@ -44755,7 +44772,7 @@
 | [@Gaudi-XIX/dsh-agy-cli](https://www.dsh.so/artifact/dsh-agy-cli/) | 1 | 🟢 Low | 1 info |
 | [@sakikoTGW/dsh-plugin-tailor](https://www.dsh.so/artifact/dsh-plugin-tailor/) | 1 | 🟢 Low | 1 warning · 1 info |
 | [@huangzuting/dsh-plugin-sql-security-validate](https://www.dsh.so/artifact/dsh-plugin-sql-security-validate/) | 1 | 🟢 Low | 5 info |
-| [@abbaababa/dsh-workplan](https://www.dsh.so/artifact/dsh-workplan/) | 1 | 🟢 Low | 3 info |
+| [@abbaababa/dsh-workplan](https://www.dsh.so/artifact/dsh-workplan/) | 1 | 🟢 Low | clean |
 | [@xiangshu2026/dsh-alpha-guard](https://www.dsh.so/artifact/dsh-alpha-guard/) | 1 | 🟢 Low | 7 warning · 5 info |
 | [@Soulmate793/dsh-memory](https://www.dsh.so/artifact/dsh-memory-57/) | 1 | 🟢 Low | 8 warning · 6 info |
 | [@tianye1999/dsb](https://www.dsh.so/artifact/dsb/) | 1 | 🟢 Low | 9 warning · 8 info |
@@ -45411,6 +45428,7 @@
 | [@ICE03E/dsh-ecosystem-audit](https://www.dsh.so/artifact/dsh-ecosystem-audit/) | 0 | 🟢 Low | 1 info |
 | [@xushilianzhuren/dsh-least-priv](https://www.dsh.so/artifact/dsh-least-priv/) | 0 | 🟢 Low | clean |
 | [@yanliao66/dsh-sentinel](https://www.dsh.so/artifact/dsh-sentinel-4/) | 0 | 🟢 Low | 2 critical · 3 warning · 3 info |
+| [@Weihao654/dsh-workflow](https://www.dsh.so/artifact/dsh-workflow-7/) | 0 | 🟢 Low | 2 warning · 3 info |
 | [@lengrufeng2008/dsh-secret-guard](https://www.dsh.so/artifact/dsh-secret-guard-2/) | 0 | 🟢 Low | clean |
 | [@drm-nz/dsh-redact](https://www.dsh.so/artifact/dsh-redact-2/) | 0 | 🟢 Low | 2 info |
 | [@lengrufeng2008/dsh-skill-scan](https://www.dsh.so/artifact/dsh-skill-scan/) | 0 | 🟢 Low | clean |
@@ -45470,7 +45488,6 @@
 | [@O-OII/dsh-agent-activity](https://www.dsh.so/artifact/dsh-agent-activity-2/) | 0 | unknown | — |
 | [@rogue-raiders/arc-vista](https://www.dsh.so/artifact/arc-vista/) | 0 | unknown | — |
 | [@hayou2002/dsh-vibecoding](https://www.dsh.so/artifact/dsh-vibecoding/) | 0 | unknown | clean |
-| [@Weihao654/dsh-workflow](https://www.dsh.so/artifact/dsh-workflow-7/) | 0 | unknown | — |
 | [@LingYuYo/dsh-qq-bridge](https://www.dsh.so/artifact/dsh-qq-bridge-11/) | 0 | unknown | — |
 
 ## media — 1454 个
@@ -45504,6 +45521,7 @@
 | [@feely0208/dsh-teardown-studio](https://www.dsh.so/artifact/dsh-teardown-studio/) | 0 | 🟠 High | 12 warning · 27 info |
 | [@643048695/dsh-mt-download](https://www.dsh.so/artifact/dsh-mt-download/) | 0 | 🟠 High | 4 warning · 9 info |
 | [@Vasyarot/voice-audio-rus](https://www.dsh.so/artifact/voice-audio-rus/) | 0 | 🟠 High | 1 critical · 4 warning · 13 info |
+| [@pyyxzi/dsh-deepmoyu](https://www.dsh.so/artifact/dsh-deepmoyu/) | 0 | 🟠 High | 11 info |
 | [dsh-plugin-tts](https://www.dsh.so/artifact/dsh-plugin-tts/) | 51 | 🟡 Medium | 9 warning · 14 info |
 | [@yanfei0725/dsh-qwen-paint](https://www.dsh.so/artifact/dsh-qwen-paint-2/) | 29 | 🟡 Medium | 8 warning · 15 info |
 | [dsh-music-player](https://www.dsh.so/artifact/dsh-music-player-2/) | 21 | 🟡 Medium | 1 critical · 8 info |
@@ -45578,9 +45596,9 @@
 | [@youxin484/qq-bridge-addons](https://www.dsh.so/artifact/qq-bridge-addons/) | 0 | 🟡 Medium | 5 warning · 9 info |
 | [@AIcivilization/dsh-audiobook](https://www.dsh.so/artifact/dsh-audiobook/) | 0 | 🟡 Medium | 5 warning · 17 info |
 | [@wangcd1313/dsh-plugin-speak](https://www.dsh.so/artifact/dsh-plugin-speak/) | 0 | 🟡 Medium | 6 warning · 5 info |
-| [@vlln/dsh-video2text](https://www.dsh.so/artifact/dsh-video2text/) | 0 | 🟡 Medium | 9 warning · 18 info |
+| [@vlln/dsh-video2text](https://www.dsh.so/artifact/dsh-video2text/) | 0 | 🟡 Medium | 8 warning · 17 info |
 | [@hstony7462/dsh-youtube-scroll](https://www.dsh.so/artifact/dsh-youtube-scroll/) | 0 | 🟡 Medium | 6 warning · 15 info |
-| [@dddmxza/dsh-mimo-voice](https://www.dsh.so/artifact/dsh-mimo-voice/) | 0 | 🟡 Medium | 5 warning · 6 info |
+| [@dddmxza/dsh-mimo-voice](https://www.dsh.so/artifact/dsh-mimo-voice/) | 0 | 🟡 Medium | 10 warning · 10 info |
 | [@hunyu-feng/dsh-video-digest](https://www.dsh.so/artifact/dsh-video-digest/) | 0 | 🟡 Medium | 3 warning · 12 info |
 | [@bgfhsnm/dsh-text2img](https://www.dsh.so/artifact/dsh-text2img/) | 0 | 🟡 Medium | 2 warning · 6 info |
 | [@Aliax-LI/dsh-photoshop-genfill](https://www.dsh.so/artifact/dsh-photoshop-genfill/) | 0 | 🟡 Medium | 2 critical · 1 warning · 2 info |
@@ -45599,12 +45617,13 @@
 | [tongflow](https://www.dsh.so/artifact/tongflow/) | 1049 | 🟢 Low | clean |
 | [PicGo-Core](https://www.dsh.so/artifact/picgo-core/) | 993 | 🟢 Low | clean |
 | [dsh-voice-ai-girlfriend](https://www.dsh.so/artifact/dsh-voice-ai-girlfriend/) | 875 | 🟢 Low | 2 warning · 8 info |
+| [@Alterssss/dsh-bili-whale](https://www.dsh.so/artifact/dsh-bili-whale/) | 838 | 🟢 Low | 7 info |
 | [oh-story-dsh](https://www.dsh.so/artifact/oh-story-dsh-3/) | 667 | 🟢 Low | clean |
 | [oh-story-dsh](https://www.dsh.so/artifact/oh-story-dsh-2/) | 666 | 🟢 Low | 2 warning · 3 info |
 | [dsh-meme](https://www.dsh.so/artifact/dsh-meme/) | 484 | 🟢 Low | 1 warning · 12 info |
 | [dsh-expression](https://www.dsh.so/artifact/dsh-expression/) | 479 | 🟢 Low | 7 info |
 | [@Ebony-Vinyl/EAC-design-world](https://www.dsh.so/artifact/eac-design-world/) | 398 | 🟢 Low | 3 warning · 12 info |
-| [@SAOS-3624/dsh-video-storyboard](https://www.dsh.so/artifact/dsh-video-storyboard/) | 350 | 🟢 Low | 1 warning · 1 info |
+| [@SAOS-3624/dsh-video-storyboard](https://www.dsh.so/artifact/dsh-video-storyboard/) | 350 | 🟢 Low | 1 warning · 4 info |
 | [ai-art-engine](https://www.dsh.so/artifact/ai-art-engine/) | 256 | 🟢 Low | clean |
 | [@accomplish07zrh-eng/dsh-aurabot-qq](https://www.dsh.so/artifact/dsh-aurabot-qq/) | 236 | 🟢 Low | 3 warning · 8 info |
 | [dsh-android](https://www.dsh.so/artifact/dsh-android/) | 214 | 🟢 Low | clean |
@@ -45675,7 +45694,7 @@
 | [tencentcloud-agentobs-sdk-dsh](https://www.dsh.so/artifact/tencentcloud-agentobs-sdk-dsh/) | 14 | 🟢 Low | 4 info |
 | [dsh-design-mode](https://www.dsh.so/artifact/dsh-design-mode/) | 14 | 🟢 Low | clean |
 | [@InariNGT-Ofiicial/dsh-anime-voice](https://www.dsh.so/artifact/dsh-anime-voice/) | 14 | 🟢 Low | clean |
-| [@SAOS-3624/dsh-watch-together](https://www.dsh.so/artifact/dsh-watch-together/) | 14 | 🟢 Low | 1 warning · 3 info |
+| [@SAOS-3624/dsh-watch-together](https://www.dsh.so/artifact/dsh-watch-together/) | 14 | 🟢 Low | clean |
 | [vocaloid-mcp](https://www.dsh.so/artifact/vocaloid-mcp/) | 13 | 🟢 Low | 1 warning · 5 info |
 | [dsh-bilibili](https://www.dsh.so/artifact/dsh-bilibili/) | 13 | 🟢 Low | 3 warning · 5 info |
 | [dsh-mmx-bridge](https://www.dsh.so/artifact/dsh-mmx-bridge/) | 13 | 🟢 Low | 3 warning · 3 info |
@@ -45966,7 +45985,7 @@
 | [@Yeezone/kanweave](https://www.dsh.so/artifact/kanweave/) | 2 | 🟢 Low | 10 info |
 | [@zuoyunlai/dsh-pet-plugin](https://www.dsh.so/artifact/dsh-pet-plugin-2/) | 2 | 🟢 Low | 10 info |
 | [@Esper967/dsh-music-insight](https://www.dsh.so/artifact/dsh-music-insight/) | 2 | 🟢 Low | clean |
-| [@Natsubrei/dsh-comfyui-panel](https://www.dsh.so/artifact/dsh-comfyui-panel-2/) | 2 | 🟢 Low | 5 warning · 13 info |
+| [@Natsubrei/dsh-comfyui-panel](https://www.dsh.so/artifact/dsh-comfyui-panel-2/) | 2 | 🟢 Low | 5 warning · 14 info |
 | [@tianfangliu98-cpu/dsh-image-hub](https://www.dsh.so/artifact/dsh-image-hub/) | 2 | 🟢 Low | 2 warning · 6 info |
 | [@JianHeShui/dsh-douyin](https://www.dsh.so/artifact/dsh-douyin-2/) | 2 | 🟢 Low | 2 warning · 15 info |
 | [@gitend/dsh-usd-brep](https://www.dsh.so/artifact/dsh-usd-brep/) | 2 | 🟢 Low | 2 critical · 2 warning · 2 info |
@@ -46681,7 +46700,7 @@
 | [@Lancang-hzau/dsh-live-terminal](https://www.dsh.so/artifact/dsh-live-terminal/) | 0 | 🟢 Low | clean |
 | [@Link-h1j/dsh-comfy](https://www.dsh.so/artifact/dsh-comfy/) | 0 | 🟢 Low | 6 warning · 25 info |
 | [@xiangwriter-dev/dsh-xiangwriter-svg-studio](https://www.dsh.so/artifact/dsh-xiangwriter-svg-studio/) | 0 | 🟢 Low | 2 warning · 8 info |
-| [@JOJO-Adam/dsh-blender](https://www.dsh.so/artifact/dsh-blender-2/) | 0 | 🟢 Low | clean |
+| [@JOJO-Adam/dsh-blender](https://www.dsh.so/artifact/dsh-blender-2/) | 0 | 🟢 Low | 1 warning |
 | [@knxi/dsh-grsai-canvas](https://www.dsh.so/artifact/dsh-grsai-canvas/) | 0 | 🟢 Low | 2 warning · 2 info |
 | [@dingchenhui0618-arch/dsh-readme-reel](https://www.dsh.so/artifact/dsh-readme-reel/) | 0 | 🟢 Low | 1 info |
 | [@dingchenhui0618-arch/dsh-voice-memo](https://www.dsh.so/artifact/dsh-voice-memo/) | 0 | 🟢 Low | 2 warning · 2 info |
@@ -46808,7 +46827,6 @@
 | [@hkhlpj/dsh-boot-theme](https://www.dsh.so/artifact/dsh-boot-theme/) | 0 | 🟢 Low | 1 warning · 6 info |
 | [@Doctor-Pan-code/ncm-player5](https://www.dsh.so/artifact/ncm-player5/) | 0 | 🟢 Low | 1 critical · 10 info |
 | [@machine202502/dsh-voice-ext](https://www.dsh.so/artifact/dsh-voice-ext/) | 0 | 🟢 Low | 2 warning · 8 info |
-| [@pyyxzi/dsh-deepmoyu](https://www.dsh.so/artifact/dsh-deepmoyu/) | 0 | 🟢 Low | 11 info |
 | [@machine202502/dsh-choice](https://www.dsh.so/artifact/dsh-choice/) | 0 | 🟢 Low | 1 warning · 3 info |
 | [@ZhiHui6/dsh-sound-notify](https://www.dsh.so/artifact/dsh-sound-notify-5/) | 0 | 🟢 Low | 1 critical · 1 info |
 | [@MuRanSea/dsh-mote-media](https://www.dsh.so/artifact/dsh-mote-media/) | 0 | 🟢 Low | 2 info |
@@ -46853,7 +46871,7 @@
 | [@sidifeng/dsh-companion](https://www.dsh.so/artifact/dsh-companion-16/) | 0 | 🟢 Low | 2 critical · 5 info |
 | [@kanmanJO/dsh-task-sfx](https://www.dsh.so/artifact/dsh-task-sfx/) | 0 | 🟢 Low | 6 info |
 | [@atzx/dsh-plugin-media-gen](https://www.dsh.so/artifact/dsh-plugin-media-gen/) | 0 | 🟢 Low | 5 info |
-| [@Doya16/dsh-shorekeeper](https://www.dsh.so/artifact/dsh-shorekeeper/) | 0 | 🟢 Low | 1 warning · 5 info |
+| [@Doya16/dsh-shorekeeper](https://www.dsh.so/artifact/dsh-shorekeeper/) | 0 | 🟢 Low | 1 warning · 6 info |
 | [@flynow-harness/dsh-plugin-ai-video](https://www.dsh.so/artifact/dsh-plugin-ai-video/) | 0 | 🟢 Low | 2 warning · 3 info |
 | [@keduoli-lovely/dsh-plugin-voice-studio](https://www.dsh.so/artifact/dsh-plugin-voice-studio/) | 0 | 🟢 Low | 5 warning · 20 info |
 | [@kelvmg/dsh-speech-to-text-gigaam](https://www.dsh.so/artifact/dsh-speech-to-text-gigaam/) | 0 | 🟢 Low | 3 warning · 3 info |
@@ -46869,7 +46887,7 @@
 | [@xushilianzhuren/dsh-speech-gate](https://www.dsh.so/artifact/dsh-speech-gate-2/) | 0 | 🟢 Low | clean |
 | [@XZPRX/dsh-watch](https://www.dsh.so/artifact/dsh-watch-3/) | 0 | 🟢 Low | 8 warning · 13 info |
 | [@almaziphone/dsh-speech-to-text-ru](https://www.dsh.so/artifact/dsh-speech-to-text-ru/) | 0 | 🟢 Low | 1 warning · 7 info |
-| [@bloodarea/dsh-pets](https://www.dsh.so/artifact/dsh-pets-4/) | 0 | 🟢 Low | 6 info |
+| [@bloodarea/dsh-pets](https://www.dsh.so/artifact/dsh-pets-4/) | 0 | 🟢 Low | 1 warning · 3 info |
 | [@xiazhiyehuo/dsh-dsgirl](https://www.dsh.so/artifact/dsh-dsgirl/) | 0 | 🟢 Low | 4 warning · 8 info |
 | [@Morrismht/dsh-video-studio](https://www.dsh.so/artifact/dsh-video-studio-5/) | 0 | 🟢 Low | 2 warning · 2 info |
 | [@liqiangai/dsh-tts-web](https://www.dsh.so/artifact/dsh-tts-web/) | 0 | 🟢 Low | 2 warning · 14 info |
@@ -46902,7 +46920,9 @@
 | [@lucagiftzek/dsh-voice](https://www.dsh.so/artifact/dsh-voice-21/) | 0 | 🟢 Low | 1 warning · 5 info |
 | [@LotusPrimeUmbra/dsh-plugin-tts](https://www.dsh.so/artifact/dsh-plugin-tts-2/) | 0 | 🟢 Low | 13 warning · 15 info |
 | [@Charles516z/dsh-win-pronounce](https://www.dsh.so/artifact/dsh-win-pronounce/) | 0 | 🟢 Low | 2 warning · 5 info |
-| [@Alterssss/dsh-bili-whale](https://www.dsh.so/artifact/dsh-bili-whale/) | 838 | unknown | — |
+| [@ggxx001/dsh-bili-whale](https://www.dsh.so/artifact/dsh-bili-whale-2/) | 0 | 🟢 Low | 7 info |
+| [@ggxx001/dsh-video-panel](https://www.dsh.so/artifact/dsh-video-panel/) | 0 | 🟢 Low | 3 warning · 6 info |
+| [@Root-7-KHX/ai-voice](https://www.dsh.so/artifact/ai-voice/) | 0 | 🟢 Low | 2 warning · 3 info |
 | [@NativeDog1/dsh-boot-animation](https://www.dsh.so/artifact/dsh-boot-animation/) | 394 | unknown | — |
 | [skill](https://www.dsh.so/artifact/skill/) | 8 | unknown | clean |
 | [@VibeDev-Si/dsh-film](https://www.dsh.so/artifact/dsh-film/) | 3 | unknown | 1 info |
@@ -46928,9 +46948,6 @@
 | [@ccawmiku/dsh-salon](https://www.dsh.so/artifact/dsh-salon/) | 0 | unknown | — |
 | [@2927683690myn-rgb/dsh-bili-subtitle](https://www.dsh.so/artifact/dsh-bili-subtitle/) | 0 | unknown | — |
 | [@zsenpro/DSH-Voice-output](https://www.dsh.so/artifact/dsh-voice-output/) | 0 | unknown | clean |
-| [@ggxx001/dsh-bili-whale](https://www.dsh.so/artifact/dsh-bili-whale-2/) | 0 | unknown | — |
-| [@ggxx001/dsh-video-panel](https://www.dsh.so/artifact/dsh-video-panel/) | 0 | unknown | — |
-| [@Root-7-KHX/ai-voice](https://www.dsh.so/artifact/ai-voice/) | 0 | unknown | — |
 
 ## terminal — 1429 个
 
@@ -47153,7 +47170,7 @@
 | [dsh-desktop](https://www.dsh.so/artifact/dsh-desktop-24/) | 22 | 🟢 Low | 5 info |
 | [dsh-ptc-plus](https://www.dsh.so/artifact/dsh-ptc-plus/) | 22 | 🟢 Low | clean |
 | [dsh-pi-tui](https://www.dsh.so/artifact/dsh-pi-tui/) | 21 | 🟢 Low | clean |
-| [dsh-hdc-bridge](https://www.dsh.so/artifact/dsh-hdc-bridge/) | 20 | 🟢 Low | 4 info |
+| [dsh-hdc-bridge](https://www.dsh.so/artifact/dsh-hdc-bridge/) | 20 | 🟢 Low | 5 info |
 | [dsh-codex-auth](https://www.dsh.so/artifact/dsh-codex-auth/) | 20 | 🟢 Low | clean |
 | [blue](https://www.dsh.so/artifact/blue/) | 20 | 🟢 Low | clean |
 | [dsh-console](https://www.dsh.so/artifact/dsh-console-4/) | 20 | 🟢 Low | 3 info |
@@ -47175,6 +47192,7 @@
 | [dsh-remote-ssh](https://www.dsh.so/artifact/dsh-remote-ssh/) | 13 | 🟢 Low | 1 warning · 2 info |
 | [dsh-plugin-codegraph](https://www.dsh.so/artifact/dsh-plugin-codegraph/) | 13 | 🟢 Low | clean |
 | [dsh-score](https://www.dsh.so/artifact/dsh-score/) | 13 | 🟢 Low | clean |
+| [@yh4922/dsh-workspace](https://www.dsh.so/artifact/dsh-workspace-6/) | 13 | 🟢 Low | clean |
 | [@rottenpen/agent-stardew](https://www.dsh.so/artifact/agent-stardew/) | 13 | 🟢 Low | 1 warning · 21 info |
 | [@JerryLiu369/agent-web-search](https://www.dsh.so/artifact/agent-web-search/) | 13 | 🟢 Low | clean |
 | [deepseek-harness-tui](https://www.dsh.so/artifact/deepseek-harness-tui/) | 12 | 🟢 Low | 2 info |
@@ -47372,7 +47390,7 @@
 | [@OtterMind/sqlx](https://www.dsh.so/artifact/sqlx/) | 3 | 🟢 Low | clean |
 | [@xiray-xia/dsh-remote-vs](https://www.dsh.so/artifact/dsh-remote-vs/) | 3 | 🟢 Low | clean |
 | [@acus9345/dsh-block-hanging-commands](https://www.dsh.so/artifact/dsh-block-hanging-commands/) | 3 | 🟢 Low | clean |
-| [@LiangshouX/dsh-ide-workbench](https://www.dsh.so/artifact/dsh-ide-workbench/) | 3 | 🟢 Low | 3 warning · 3 info |
+| [@LiangshouX/dsh-ide-workbench](https://www.dsh.so/artifact/dsh-ide-workbench/) | 3 | 🟢 Low | clean |
 | [@NoneadChina/dsh-nonead-prompt-recall](https://www.dsh.so/artifact/dsh-nonead-prompt-recall/) | 3 | 🟢 Low | 1 info |
 | [dsh-context-viewer](https://www.dsh.so/artifact/dsh-context-viewer/) | 2 | 🟢 Low | clean |
 | [dsh-playwright-cli](https://www.dsh.so/artifact/dsh-playwright-cli/) | 2 | 🟢 Low | 2 info |
@@ -47454,7 +47472,7 @@
 | [PTY-Agent](https://www.dsh.so/artifact/pty-agent/) | 2 | 🟢 Low | clean |
 | [DSH-Desktop](https://www.dsh.so/artifact/dsh-desktop-112/) | 2 | 🟢 Low | clean |
 | [dsh-accounts](https://www.dsh.so/artifact/dsh-accounts-2/) | 2 | 🟢 Low | 1 warning · 3 info |
-| [dsh-plugin-upgrade](https://www.dsh.so/artifact/dsh-plugin-upgrade/) | 2 | 🟢 Low | 3 warning · 4 info |
+| [dsh-plugin-upgrade](https://www.dsh.so/artifact/dsh-plugin-upgrade/) | 2 | 🟢 Low | clean |
 | [dsh-distillation-director](https://www.dsh.so/artifact/dsh-distillation-director/) | 2 | 🟢 Low | 6 info |
 | [dsh-openspec](https://www.dsh.so/artifact/dsh-openspec-2/) | 2 | 🟢 Low | 2 warning · 8 info |
 | [dsh-ide-lite](https://www.dsh.so/artifact/dsh-ide-lite/) | 2 | 🟢 Low | clean |
@@ -47760,8 +47778,8 @@
 | [@yanli-nyan/dsh-recycle-bin](https://www.dsh.so/artifact/dsh-recycle-bin-4/) | 1 | 🟢 Low | 1 warning |
 | [@easyzoom/dsh-pnpm-manager](https://www.dsh.so/artifact/dsh-pnpm-manager/) | 1 | 🟢 Low | 7 warning · 9 info |
 | [@deepseekv41flash/dsh-multi-shell](https://www.dsh.so/artifact/dsh-multi-shell/) | 1 | 🟢 Low | 5 info |
-| [@nhyo/dsh-maa-cli](https://www.dsh.so/artifact/dsh-maa-cli/) | 1 | 🟢 Low | 1 warning · 22 info |
-| [@WJDdidi-1/dsh-plugin-toolkit](https://www.dsh.so/artifact/dsh-plugin-toolkit-2/) | 1 | 🟢 Low | 6 warning · 1 info |
+| [@nhyo/dsh-maa-cli](https://www.dsh.so/artifact/dsh-maa-cli/) | 1 | 🟢 Low | 1 warning · 21 info |
+| [@WJDdidi-1/dsh-plugin-toolkit](https://www.dsh.so/artifact/dsh-plugin-toolkit-2/) | 1 | 🟢 Low | 6 warning · 2 info |
 | [@shuxidemosheng/dsh-skill-doctor](https://www.dsh.so/artifact/dsh-skill-doctor/) | 1 | 🟢 Low | clean |
 | [@redstonedust/dsh-solidworks-copilot](https://www.dsh.so/artifact/dsh-solidworks-copilot/) | 1 | 🟢 Low | 4 warning · 7 info |
 | [@KaiTeeDreamChai/dsh-Enslave-agy](https://www.dsh.so/artifact/dsh-enslave-agy/) | 1 | 🟢 Low | 3 warning · 4 info |
@@ -48294,6 +48312,7 @@
 | [@tututuhehehe/dsh-notion](https://www.dsh.so/artifact/dsh-notion-2/) | 0 | 🟢 Low | 2 warning · 3 info |
 | [@EviMing/dsh-qq-shell-commands](https://www.dsh.so/artifact/dsh-qq-shell-commands/) | 0 | 🟢 Low | 2 warning · 9 info |
 | [@lengrufeng2008/dsh-worktree](https://www.dsh.so/artifact/dsh-worktree-10/) | 0 | 🟢 Low | 3 warning |
+| [@k-ying/dsh-proxy-switch](https://www.dsh.so/artifact/dsh-proxy-switch-3/) | 0 | 🟢 Low | 3 warning · 5 info |
 | [@tony113/dsh-memory-atlas](https://www.dsh.so/artifact/dsh-memory-atlas/) | 0 | 🟢 Low | 3 info |
 | [@Tsurukyuha/dsh-mihealthlink](https://www.dsh.so/artifact/dsh-mihealthlink/) | 0 | 🟢 Low | 1 warning · 1 info |
 | [@lengrufeng2008/dsh-dockerfile-lint](https://www.dsh.so/artifact/dsh-dockerfile-lint/) | 0 | 🟢 Low | clean |
@@ -48319,6 +48338,7 @@
 | [@hangdingding/breezetts-dsh-0.2-archive](https://www.dsh.so/artifact/breezetts-dsh-0-2-archive/) | 0 | 🟢 Low | 2 critical · 1 warning · 11 info |
 | [@ThomasTZh/dsh-chat-preset](https://www.dsh.so/artifact/dsh-chat-preset-3/) | 0 | 🟢 Low | clean |
 | [@hangdingding/breezetts-dsh](https://www.dsh.so/artifact/breezetts-dsh/) | 0 | 🟢 Low | 2 critical · 2 warning · 12 info |
+| [@dongchiluo/dsh-compat-optimize](https://www.dsh.so/artifact/dsh-compat-optimize/) | 0 | 🟢 Low | 2 warning · 4 info |
 | [@Hmbown/Codewhale](https://www.dsh.so/artifact/codewhale/) | 41169 | unknown | — |
 | [@codewhale-hq/Codewhale](https://www.dsh.so/artifact/codewhale-2/) | 41169 | unknown | — |
 | [@qiz029/dscode](https://www.dsh.so/artifact/dscode/) | 999 | unknown | — |
@@ -48326,7 +48346,6 @@
 | [dsh-agy-link](https://www.dsh.so/artifact/dsh-agy-link/) | 139 | unknown | clean |
 | [dsh-mobile](https://www.dsh.so/artifact/dsh-mobile-8/) | 32 | unknown | clean |
 | [art-aesthetic-vault](https://www.dsh.so/artifact/art-aesthetic-vault/) | 19 | unknown | — |
-| [@yh4922/dsh-workspace](https://www.dsh.so/artifact/dsh-workspace-6/) | 13 | unknown | clean |
 | [elastic-compute-control-cli](https://www.dsh.so/artifact/elastic-compute-control-cli/) | 5 | unknown | — |
 | [dsh-no-cmd-launcher](https://www.dsh.so/artifact/dsh-no-cmd-launcher/) | 4 | unknown | clean |
 | [dsh-plugin-skill](https://www.dsh.so/artifact/dsh-plugin-skill/) | 3 | unknown | clean |
@@ -48363,8 +48382,6 @@
 | [@Broknsun/dsh-desktop-shell-plus](https://www.dsh.so/artifact/dsh-desktop-shell-plus/) | 0 | unknown | clean |
 | [@weiweisudo/dsh-plugin-remote-shell](https://www.dsh.so/artifact/dsh-plugin-remote-shell/) | 0 | unknown | — |
 | [@stevenzhao07/medxpert-reg-hub](https://www.dsh.so/artifact/medxpert-reg-hub/) | 0 | unknown | clean |
-| [@k-ying/dsh-proxy-switch](https://www.dsh.so/artifact/dsh-proxy-switch-3/) | 0 | unknown | — |
-| [@dongchiluo/dsh-compat-optimize](https://www.dsh.so/artifact/dsh-compat-optimize/) | 0 | unknown | — |
 
 ## content — 1066 个
 
@@ -48418,7 +48435,7 @@
 | [@vlln/dsh-share-link](https://www.dsh.so/artifact/dsh-share-link/) | 0 | 🟡 Medium | 3 info |
 | [@weijianguizhou/dsh-ppt-master](https://www.dsh.so/artifact/dsh-ppt-master-2/) | 0 | 🟡 Medium | 5 warning · 7 info |
 | [@basaltfold/douyin-expert](https://www.dsh.so/artifact/douyin-expert/) | 0 | 🟡 Medium | 1 critical · 2 warning · 4 info |
-| [@vlln/dsh-video2text](https://www.dsh.so/artifact/dsh-video2text/) | 0 | 🟡 Medium | 9 warning · 18 info |
+| [@vlln/dsh-video2text](https://www.dsh.so/artifact/dsh-video2text/) | 0 | 🟡 Medium | 8 warning · 17 info |
 | [@hstony7462/dsh-youtube-scroll](https://www.dsh.so/artifact/dsh-youtube-scroll/) | 0 | 🟡 Medium | 6 warning · 15 info |
 | [@feely0208/dsh-web-snapshot](https://www.dsh.so/artifact/dsh-web-snapshot/) | 0 | 🟡 Medium | 3 warning · 3 info |
 | [@Shang-ZZ/dsh-diagram-design](https://www.dsh.so/artifact/dsh-diagram-design-2/) | 0 | 🟡 Medium | 1 warning · 3 info |
@@ -48579,7 +48596,7 @@
 | [DeepSeek-Harness-biaoqingbao](https://www.dsh.so/artifact/deepseek-harness-biaoqingbao/) | 4 | 🟢 Low | 4 info |
 | [dsh-character-profiler](https://www.dsh.so/artifact/dsh-character-profiler/) | 4 | 🟢 Low | clean |
 | [dsh-auto-translate](https://www.dsh.so/artifact/dsh-auto-translate/) | 4 | 🟢 Low | 2 info |
-| [dsh-cc-studio](https://www.dsh.so/artifact/dsh-cc-studio/) | 4 | 🟢 Low | 4 info |
+| [dsh-cc-studio](https://www.dsh.so/artifact/dsh-cc-studio/) | 4 | 🟢 Low | 3 info |
 | [dsh-okf](https://www.dsh.so/artifact/dsh-okf/) | 4 | 🟢 Low | clean |
 | [apaper-plugin](https://www.dsh.so/artifact/apaper-plugin/) | 4 | 🟢 Low | clean |
 | [dsh-wechat-collector](https://www.dsh.so/artifact/dsh-wechat-collector/) | 4 | 🟢 Low | 1 warning · 4 info |
@@ -48653,7 +48670,6 @@
 | [dsh-content-lab](https://www.dsh.so/artifact/dsh-content-lab/) | 2 | 🟢 Low | clean |
 | [dsh-think-summary](https://www.dsh.so/artifact/dsh-think-summary/) | 2 | 🟢 Low | 3 info |
 | [dsh-zh-more](https://www.dsh.so/artifact/dsh-zh-more/) | 2 | 🟢 Low | 3 info |
-| [dsh-qingagent](https://www.dsh.so/artifact/dsh-qingagent/) | 2 | 🟢 Low | clean |
 | [dsh-agentmail](https://www.dsh.so/artifact/dsh-agentmail/) | 2 | 🟢 Low | 1 info |
 | [dsh-pet-StatusLight](https://www.dsh.so/artifact/dsh-pet-statuslight/) | 2 | 🟢 Low | 2 warning · 6 info |
 | [trajectory-zh-guide](https://www.dsh.so/artifact/trajectory-zh-guide/) | 2 | 🟢 Low | 2 warning · 5 info |
@@ -48707,7 +48723,7 @@
 | [@S0ra233/DSH-game-translate](https://www.dsh.so/artifact/dsh-game-translate/) | 2 | 🟢 Low | 1 info |
 | [@yr584/dsh-qq-sticker](https://www.dsh.so/artifact/dsh-qq-sticker/) | 2 | 🟢 Low | 3 warning · 13 info |
 | [@rnfmabjE/dsh-quiet-hours](https://www.dsh.so/artifact/dsh-quiet-hours/) | 2 | 🟢 Low | 4 warning · 5 info |
-| [@dryw/dsh-egm](https://www.dsh.so/artifact/dsh-egm-2/) | 2 | 🟢 Low | 5 info |
+| [@dryw/dsh-egm](https://www.dsh.so/artifact/dsh-egm-2/) | 2 | 🟢 Low | 1 warning · 6 info |
 | [@Meinianda-L/folio](https://www.dsh.so/artifact/folio-2/) | 2 | 🟢 Low | 6 warning · 6 info |
 | [content-to-editable-ppt-skill](https://www.dsh.so/artifact/content-to-editable-ppt-skill/) | 1 | 🟢 Low | clean |
 | [dsh-tool-hackernews](https://www.dsh.so/artifact/dsh-tool-hackernews/) | 1 | 🟢 Low | clean |
@@ -48802,6 +48818,7 @@
 | [subtitle-studio](https://www.dsh.so/artifact/subtitle-studio/) | 1 | 🟢 Low | 1 info |
 | [dsh-course-writer](https://www.dsh.so/artifact/dsh-course-writer/) | 1 | 🟢 Low | clean |
 | [dsh-teacher-preset](https://www.dsh.so/artifact/dsh-teacher-preset-2/) | 1 | 🟢 Low | clean |
+| [dsh-markdown-reader](https://www.dsh.so/artifact/dsh-markdown-reader/) | 1 | 🟢 Low | 6 info |
 | [dsh-writing-desk](https://www.dsh.so/artifact/dsh-writing-desk/) | 1 | 🟢 Low | 1 warning · 5 info |
 | [dsh-novel-reader](https://www.dsh.so/artifact/dsh-novel-reader-2/) | 1 | 🟢 Low | 5 info |
 | [luxueliu-dsh-md-writing-tools](https://www.dsh.so/artifact/luxueliu-dsh-md-writing-tools/) | 1 | 🟢 Low | 1 info |
@@ -49320,7 +49337,6 @@
 | [@full-aigc-plugins/wordcraft-plugin](https://www.dsh.so/artifact/wordcraft-plugin/) | 0 | 🟢 Low | 1 warning · 4 info |
 | [@full-aigc-plugins/figcraft-plugin](https://www.dsh.so/artifact/figcraft-plugin/) | 0 | 🟢 Low | 1 warning · 4 info |
 | [@X-Xyy/dsh-auto-email](https://www.dsh.so/artifact/dsh-auto-email/) | 0 | 🟢 Low | 11 info |
-| [@bosenok/dsh-mermaid](https://www.dsh.so/artifact/dsh-mermaid-6/) | 0 | 🟢 Low | 1 info |
 | [@chengzhao-dev/dsh-quarto-book](https://www.dsh.so/artifact/dsh-quarto-book/) | 0 | 🟢 Low | 3 info |
 | [@AidenWanggitgit/paper-skin](https://www.dsh.so/artifact/paper-skin/) | 0 | 🟢 Low | 2 info |
 | [@piaomiaozhilei/dsh-sacc-translator](https://www.dsh.so/artifact/dsh-sacc-translator/) | 0 | 🟢 Low | 2 warning · 2 info |
@@ -49367,7 +49383,7 @@
 | [@xanderVIA/dsh-session-organizer](https://www.dsh.so/artifact/dsh-session-organizer-2/) | 0 | 🟢 Low | 4 warning · 11 info |
 | [@HiBer2007/DSH-Document-Writer](https://www.dsh.so/artifact/dsh-document-writer/) | 0 | 🟢 Low | 3 warning |
 | [@wld12314/dsh-mind](https://www.dsh.so/artifact/dsh-mind/) | 0 | 🟢 Low | 3 warning · 12 info |
-| [@Doya16/dsh-shorekeeper](https://www.dsh.so/artifact/dsh-shorekeeper/) | 0 | 🟢 Low | 1 warning · 5 info |
+| [@Doya16/dsh-shorekeeper](https://www.dsh.so/artifact/dsh-shorekeeper/) | 0 | 🟢 Low | 1 warning · 6 info |
 | [@x01Jin/dsh-auto-i18n](https://www.dsh.so/artifact/dsh-auto-i18n/) | 0 | 🟢 Low | 5 info |
 | [@jcy0chenyuan0/dsh-plugin-translate](https://www.dsh.so/artifact/dsh-plugin-translate/) | 0 | 🟢 Low | 2 warning · 9 info |
 | [@ziluolanyongheng/dsh-webnovel](https://www.dsh.so/artifact/dsh-webnovel/) | 0 | 🟢 Low | clean |
@@ -49395,6 +49411,7 @@
 | [@kakabuxiangdong/qq-bot-pro](https://www.dsh.so/artifact/qq-bot-pro/) | 0 | 🟢 Low | 10 warning · 2 info |
 | [@fj7937290-sys/dsh-video-remix](https://www.dsh.so/artifact/dsh-video-remix/) | 0 | 🟢 Low | 1 warning · 13 info |
 | [@ymz001130/dsh-style-memory](https://www.dsh.so/artifact/dsh-style-memory/) | 0 | 🟢 Low | 7 info |
+| [@Lin-AxiomSight/dsh-zh-layer](https://www.dsh.so/artifact/dsh-zh-layer/) | 0 | 🟢 Low | 1 critical · 1 warning · 7 info |
 | [@DrizzleGig/dsh-novel-beat](https://www.dsh.so/artifact/dsh-novel-beat/) | 0 | 🟢 Low | clean |
 | [@wszw142857-beep/dsh-word-master](https://www.dsh.so/artifact/dsh-word-master/) | 0 | 🟢 Low | 2 warning · 4 info |
 | [@4444Hao/qiaodoc-dsh](https://www.dsh.so/artifact/qiaodoc-dsh/) | 0 | 🟢 Low | 1 warning · 1 info |
@@ -49404,13 +49421,13 @@
 | [dsh-report-html](https://www.dsh.so/artifact/dsh-report-html/) | 3 | unknown | 7 critical · 8 info |
 | [interaction-doc](https://www.dsh.so/artifact/interaction-doc/) | 2 | unknown | clean |
 | [dsh-story](https://www.dsh.so/artifact/dsh-story/) | 2 | unknown | clean |
+| [dsh-qingagent](https://www.dsh.so/artifact/dsh-qingagent/) | 2 | unknown | clean |
 | [Offical-paper-Wrighting--Chinese--skill](https://www.dsh.so/artifact/offical-paper-wrighting-chinese-skill/) | 2 | unknown | clean |
 | [@stargacha/stargacha-](https://www.dsh.so/artifact/stargacha/) | 2 | unknown | — |
 | [ecg-research-skill](https://www.dsh.so/artifact/ecg-research-skill/) | 1 | unknown | clean |
 | [dsh-skill-h3-prompt-writing](https://www.dsh.so/artifact/dsh-skill-h3-prompt-writing/) | 1 | unknown | clean |
 | [china-exec-report](https://www.dsh.so/artifact/china-exec-report/) | 1 | unknown | clean |
 | [cn-brand-voice](https://www.dsh.so/artifact/cn-brand-voice/) | 1 | unknown | clean |
-| [dsh-markdown-reader](https://www.dsh.so/artifact/dsh-markdown-reader/) | 1 | unknown | 6 info |
 | [dsh-code-poem](https://www.dsh.so/artifact/dsh-code-poem/) | 1 | unknown | — |
 | [@OMSociety/dsh-mineru](https://www.dsh.so/artifact/dsh-mineru-2/) | 1 | unknown | — |
 | [@Yien1024/de-ai-flavor](https://www.dsh.so/artifact/de-ai-flavor/) | 1 | unknown | clean |
@@ -49430,11 +49447,11 @@
 | [@KNLCXY/dsh-browser-kernel](https://www.dsh.so/artifact/dsh-browser-kernel/) | 0 | unknown | — |
 | [@17861102832/hanlin-scholar-agent](https://www.dsh.so/artifact/hanlin-scholar-agent/) | 0 | unknown | clean |
 | [@weimin96/diagram-plugin](https://www.dsh.so/artifact/diagram-plugin/) | 0 | unknown | 1 warning · 1 info |
+| [@bosenok/dsh-mermaid](https://www.dsh.so/artifact/dsh-mermaid-6/) | 0 | unknown | 1 info |
 | [@liuke101/dsh-PdfCraft](https://www.dsh.so/artifact/dsh-pdfcraft/) | 0 | unknown | — |
 | [@Natsubrei/dsh-mermaid-panel](https://www.dsh.so/artifact/dsh-mermaid-panel/) | 0 | unknown | clean |
 | [@zhrzs/dsh-selection-translate](https://www.dsh.so/artifact/dsh-selection-translate-3/) | 0 | unknown | — |
 | [@yingchaoyi/dsh-plugins](https://www.dsh.so/artifact/dsh-plugins-188/) | 0 | unknown | clean |
-| [@Lin-AxiomSight/dsh-zh-layer](https://www.dsh.so/artifact/dsh-zh-layer/) | 0 | unknown | — |
 | [@xia0ne/anti-defensive-dsh](https://www.dsh.so/artifact/anti-defensive-dsh/) | 0 | unknown | — |
 
 ## finance — 938 个
@@ -49609,7 +49626,7 @@
 | [dsh-peak-balance](https://www.dsh.so/artifact/dsh-peak-balance/) | 3 | 🟢 Low | 2 info |
 | [@linanbuan/dsh-usage](https://www.dsh.so/artifact/dsh-usage-8/) | 3 | 🟢 Low | 6 info |
 | [@xiangrikuibaize/dsh-tide-badge](https://www.dsh.so/artifact/dsh-tide-badge/) | 3 | 🟢 Low | 11 info |
-| [@KouzakiUmi/dsh-subusage](https://www.dsh.so/artifact/dsh-subusage/) | 3 | 🟢 Low | 8 info |
+| [@KouzakiUmi/dsh-subusage](https://www.dsh.so/artifact/dsh-subusage/) | 3 | 🟢 Low | 3 info |
 | [@tuoLuoSuan/dsh-peak-badge](https://www.dsh.so/artifact/dsh-peak-badge-2/) | 3 | 🟢 Low | 3 critical · 3 info |
 | [@fuqiancheng/dsh-commandcode-quota](https://www.dsh.so/artifact/dsh-commandcode-quota-3/) | 3 | 🟢 Low | 10 info |
 | [@LanFeng97/dsh-bottom-cost](https://www.dsh.so/artifact/dsh-bottom-cost/) | 3 | 🟢 Low | 3 info |
@@ -49619,7 +49636,7 @@
 | [@jyh5555/dsh-workbuddy-connect-pro](https://www.dsh.so/artifact/dsh-workbuddy-connect-pro/) | 3 | 🟢 Low | 7 info |
 | [@TinyBOOOOM/dsh-cliproxyapi-pro](https://www.dsh.so/artifact/dsh-cliproxyapi-pro/) | 3 | 🟢 Low | 2 info |
 | [@17-qxm/dsh-virtual-coding-plan](https://www.dsh.so/artifact/dsh-virtual-coding-plan/) | 3 | 🟢 Low | 3 warning · 4 info |
-| [@tasuma-qwq/baifanyu-ofm-bridge](https://www.dsh.so/artifact/baifanyu-ofm-bridge/) | 3 | 🟢 Low | 9 warning · 9 info |
+| [@tasuma-qwq/baifanyu-ofm-bridge](https://www.dsh.so/artifact/baifanyu-ofm-bridge/) | 3 | 🟢 Low | 10 warning · 11 info |
 | [@Yeoksin/dsh-usage-wallet](https://www.dsh.so/artifact/dsh-usage-wallet/) | 3 | 🟢 Low | 7 info |
 | [dsh-plugin-cost-tracker](https://www.dsh.so/artifact/dsh-plugin-cost-tracker/) | 2 | 🟢 Low | clean |
 | [dsh-cost](https://www.dsh.so/artifact/dsh-cost/) | 2 | 🟢 Low | 2 info |
@@ -49752,7 +49769,7 @@
 | [dsh-lan-access-for-windows](https://www.dsh.so/artifact/dsh-lan-access-for-windows/) | 1 | 🟢 Low | clean |
 | [dsh-gateway-wallet](https://www.dsh.so/artifact/dsh-gateway-wallet/) | 1 | 🟢 Low | 2 warning · 8 info |
 | [dsh-third-party-api-balance-wallet](https://www.dsh.so/artifact/dsh-third-party-api-balance-wallet/) | 1 | 🟢 Low | 6 info |
-| [dsh-hhxg-market](https://www.dsh.so/artifact/dsh-hhxg-market/) | 1 | 🟢 Low | 2 info |
+| [dsh-hhxg-market](https://www.dsh.so/artifact/dsh-hhxg-market/) | 1 | 🟢 Low | 1 info |
 | [dsh-strategy-deployment-review](https://www.dsh.so/artifact/dsh-strategy-deployment-review/) | 1 | 🟢 Low | 3 warning |
 | [dsh-plugin-catalog-agent](https://www.dsh.so/artifact/dsh-plugin-catalog-agent/) | 1 | 🟢 Low | 1 info |
 | [dsh-ticker-jp](https://www.dsh.so/artifact/dsh-ticker-jp/) | 1 | 🟢 Low | 5 info |
@@ -50337,7 +50354,7 @@
 | [@keyanc76/dsh-token-console](https://www.dsh.so/artifact/dsh-token-console/) | 0 | 🟢 Low | 2 warning · 7 info |
 | [@AkutagawaKoyori/dsh-zcode-start](https://www.dsh.so/artifact/dsh-zcode-start/) | 0 | 🟢 Low | 7 info |
 | [@zengxiangpeng123/dsh-our-free-model-balance-zxp](https://www.dsh.so/artifact/dsh-our-free-model-balance-zxp/) | 0 | 🟢 Low | 2 warning · 4 info |
-| [@Hongcheng-LI/dsh-magpie](https://www.dsh.so/artifact/dsh-magpie/) | 0 | 🟢 Low | 1 warning · 9 info |
+| [@Hongcheng-LI/dsh-magpie](https://www.dsh.so/artifact/dsh-magpie/) | 0 | 🟢 Low | 2 warning · 11 info |
 | [@zxz-feng/dsh-bili-scroll](https://www.dsh.so/artifact/dsh-bili-scroll-4/) | 0 | 🟢 Low | 10 warning · 25 info |
 | [@hherosoul/dsh-value-invest](https://www.dsh.so/artifact/dsh-value-invest/) | 0 | 🟢 Low | clean |
 | [@i1537725423-dotcom/dsh-plugin-task-budget](https://www.dsh.so/artifact/dsh-plugin-task-budget/) | 0 | 🟢 Low | 1 warning · 5 info |
@@ -50353,6 +50370,7 @@
 | [@zhxmt-xm/dsh-opencode-usage-dashboard](https://www.dsh.so/artifact/dsh-opencode-usage-dashboard/) | 0 | 🟢 Low | 5 warning · 8 info |
 | [@qc88620-crypto/aurora-infinite](https://www.dsh.so/artifact/aurora-infinite/) | 0 | 🟢 Low | 14 warning · 13 info |
 | [@Biggy1606/dsh-balance-whale-intl](https://www.dsh.so/artifact/dsh-balance-whale-intl/) | 0 | 🟢 Low | 1 warning · 10 info |
+| [@ggxx001/dsh-pet](https://www.dsh.so/artifact/dsh-pet-18/) | 0 | 🟢 Low | clean |
 | [awesome-dsh-plugin-stock](https://www.dsh.so/artifact/awesome-dsh-plugin-stock/) | 19 | unknown | clean |
 | [@jamesxxx-ai/ashare-agent](https://www.dsh.so/artifact/ashare-agent-2/) | 6 | unknown | — |
 | [owlx-mcp](https://www.dsh.so/artifact/owlx-mcp/) | 1 | unknown | clean |
@@ -50378,9 +50396,8 @@
 | [@2073493463-crypto/dsh-splash-animation-setup](https://www.dsh.so/artifact/dsh-splash-animation-setup/) | 0 | unknown | clean |
 | [@codeora-Kayson/dsh-cost-meter](https://www.dsh.so/artifact/dsh-cost-meter-16/) | 0 | unknown | — |
 | [@Jim0403/taoist-a-share-trader](https://www.dsh.so/artifact/taoist-a-share-trader/) | 0 | unknown | — |
-| [@ggxx001/dsh-pet](https://www.dsh.so/artifact/dsh-pet-18/) | 0 | unknown | — |
 
-## uncategorized — 918 个
+## uncategorized — 923 个
 
 | 插件 | 星级 | 风险 | 命中 |
 |---|---|---|---|
@@ -50393,7 +50410,7 @@
 | [@MaoYouShiJie/dsh-providers-hub](https://www.dsh.so/artifact/dsh-providers-hub-2/) | 0 | 🟠 High | clean |
 | [@vaspike/dsh-web-fetch-fakeip](https://www.dsh.so/artifact/dsh-web-fetch-fakeip-2/) | 0 | 🟠 High | 5 info |
 | [@Dusty-Dustin55/dsh-file-context-menu](https://www.dsh.so/artifact/dsh-file-context-menu-2/) | 0 | 🟠 High | 3 warning · 7 info |
-| [@kizaki-R/Antigravity-Next-for-DSH](https://www.dsh.so/artifact/antigravity-next-for-dsh/) | 0 | 🟠 High | 8 info |
+| [@kizaki-R/Antigravity-Next-for-DSH](https://www.dsh.so/artifact/antigravity-next-for-dsh/) | 0 | 🟠 High | 1 warning · 8 info |
 | [@Ffwjl010831/dsh-plugin-kassel-boot](https://www.dsh.so/artifact/dsh-plugin-kassel-boot/) | 0 | 🟠 High | 4 warning |
 | [@7gzgn/dsh-self-restart](https://www.dsh.so/artifact/dsh-self-restart-5/) | 0 | 🟡 Medium | 8 warning · 11 info |
 | [dsh-fs-encoding](https://www.dsh.so/artifact/dsh-fs-encoding/) | 17 | 🟢 Low | clean |
@@ -50547,6 +50564,7 @@
 | [@gx18391303625-afk/xander-zaozao-xiaban](https://www.dsh.so/artifact/xander-zaozao-xiaban/) | 1 | 🟢 Low | 3 warning · 1 info |
 | [@MoJIeAIGC/dsh-mojie-model-provider](https://www.dsh.so/artifact/dsh-mojie-model-provider/) | 1 | 🟢 Low | clean |
 | [@5yeah/Aiscribe](https://www.dsh.so/artifact/aiscribe/) | 1 | 🟢 Low | 3 info |
+| [@ElioFanyu/dsh-recovery](https://www.dsh.so/artifact/dsh-recovery-3/) | 1 | 🟢 Low | 6 warning · 4 info |
 | [@neko461/genshin_trpg](https://www.dsh.so/artifact/genshin-trpg/) | 1 | 🟢 Low | 4 warning · 13 info |
 | [@9840333w/dsh-file-tracker](https://www.dsh.so/artifact/dsh-file-tracker-2/) | 1 | 🟢 Low | 1 warning · 7 info |
 | [@observer130/dsh-peerbar](https://www.dsh.so/artifact/dsh-peerbar/) | 1 | 🟢 Low | 10 warning · 9 info |
@@ -50569,6 +50587,7 @@
 | [@Aquarius07212/dsh-plugin-effort-panel](https://www.dsh.so/artifact/dsh-plugin-effort-panel/) | 1 | 🟢 Low | clean |
 | [@little-fire9552/dsh-healthkit-report](https://www.dsh.so/artifact/dsh-healthkit-report/) | 1 | 🟢 Low | 1 warning · 4 info |
 | [@yoinchen23-oss/dsh-message-branch](https://www.dsh.so/artifact/dsh-message-branch/) | 1 | 🟢 Low | clean |
+| [@jamen-jiang/dsh-qoder-worktree](https://www.dsh.so/artifact/dsh-qoder-worktree/) | 1 | 🟢 Low | 3 warning · 5 info |
 | [vite-plugin-aipanel](https://www.dsh.so/artifact/vite-plugin-aipanel/) | 0 | 🟢 Low | clean |
 | [dsh-composer-pause](https://www.dsh.so/artifact/dsh-composer-pause/) | 0 | 🟢 Low | 3 info |
 | [changelog-capture](https://www.dsh.so/artifact/changelog-capture/) | 0 | 🟢 Low | clean |
@@ -50623,7 +50642,7 @@
 | [@ggxx001/dsh-plugin-purge](https://www.dsh.so/artifact/dsh-plugin-purge/) | 0 | 🟢 Low | 5 info |
 | [@liyuxuan20111101/dsh-ui-stronger](https://www.dsh.so/artifact/dsh-ui-stronger/) | 0 | 🟢 Low | 2 warning · 5 info |
 | [@Latrell233/dsh-cetacea-preset](https://www.dsh.so/artifact/dsh-cetacea-preset/) | 0 | 🟢 Low | 3 info |
-| [@waning-sun/dsh-napcat-keeper](https://www.dsh.so/artifact/dsh-napcat-keeper/) | 0 | 🟢 Low | 11 warning · 9 info |
+| [@waning-sun/dsh-napcat-keeper](https://www.dsh.so/artifact/dsh-napcat-keeper/) | 0 | 🟢 Low | 12 warning · 11 info |
 | [@2bigpig/dsh-gargantua](https://www.dsh.so/artifact/dsh-gargantua/) | 0 | 🟢 Low | clean |
 | [@jin1254/dsh-annotations](https://www.dsh.so/artifact/dsh-annotations-2/) | 0 | 🟢 Low | 1 info |
 | [@YMC521/dsh-model-groups](https://www.dsh.so/artifact/dsh-model-groups-2/) | 0 | 🟢 Low | 3 warning · 17 info |
@@ -50843,7 +50862,7 @@
 | [@Stella-Mira/mira_qqbot](https://www.dsh.so/artifact/mira-qqbot/) | 0 | 🟢 Low | 6 warning · 11 info |
 | [@UniversalCAI/dsh-account-model-hub](https://www.dsh.so/artifact/dsh-account-model-hub/) | 0 | 🟢 Low | clean |
 | [@Cck423/dsh-persona-dafeiyu-solo](https://www.dsh.so/artifact/dsh-persona-dafeiyu-solo/) | 0 | 🟢 Low | 3 warning · 7 info |
-| [@meshy-dev/meshy-dsh](https://www.dsh.so/artifact/meshy-dsh/) | 0 | 🟢 Low | 1 warning · 1 info |
+| [@meshy-dev/meshy-dsh](https://www.dsh.so/artifact/meshy-dsh/) | 0 | 🟢 Low | 1 warning · 4 info |
 | [@mulqizamzam/mulqi--reasll](https://www.dsh.so/artifact/mulqi-reasll/) | 0 | 🟢 Low | clean |
 | [@yeemio/dsh-owlrunkit](https://www.dsh.so/artifact/dsh-owlrunkit/) | 0 | 🟢 Low | clean |
 | [@Wang-Chuming/dsh-obsidian-file-opener](https://www.dsh.so/artifact/dsh-obsidian-file-opener/) | 0 | 🟢 Low | 1 warning · 6 info |
@@ -50852,7 +50871,7 @@
 | [@SQDR2/dsh-ssh-remote](https://www.dsh.so/artifact/dsh-ssh-remote-5/) | 0 | 🟢 Low | 2 critical · 1 warning · 4 info |
 | [@icymint0220/dsh-restart-switch](https://www.dsh.so/artifact/dsh-restart-switch/) | 0 | 🟢 Low | 3 warning · 4 info |
 | [@zhangrui824/dsh-upgrade-assistant](https://www.dsh.so/artifact/dsh-upgrade-assistant/) | 0 | 🟢 Low | 2 warning · 6 info |
-| [@anwesc/dsh-qqbot-guard](https://www.dsh.so/artifact/dsh-qqbot-guard-3/) | 0 | 🟢 Low | 6 info |
+| [@anwesc/dsh-qqbot-guard](https://www.dsh.so/artifact/dsh-qqbot-guard-3/) | 0 | 🟢 Low | 8 info |
 | [@kankanfs/dsh-chat-first](https://www.dsh.so/artifact/dsh-chat-first/) | 0 | 🟢 Low | 1 warning |
 | [@AkiNoYo-desu/dsh-effort-slider-universal](https://www.dsh.so/artifact/dsh-effort-slider-universal/) | 0 | 🟢 Low | 3 info |
 | [@Song2012/dsh-cost-row](https://www.dsh.so/artifact/dsh-cost-row/) | 0 | 🟢 Low | clean |
@@ -50885,7 +50904,9 @@
 | [@mzk0709/dsh-quote-tray](https://www.dsh.so/artifact/dsh-quote-tray/) | 0 | 🟢 Low | 9 info |
 | [@apopov-app/dsh-plugins](https://www.dsh.so/artifact/dsh-plugins-193/) | 0 | 🟢 Low | 1 warning · 8 info |
 | [@liuyize-CHE/dsh-spanish-tutor](https://www.dsh.so/artifact/dsh-spanish-tutor/) | 0 | 🟢 Low | 2 info |
+| [@louxi9/luoxi-dsh](https://www.dsh.so/artifact/luoxi-dsh/) | 0 | 🟢 Low | 14 warning · 19 info |
 | [@Traveritas/dsh-workspace-cards](https://www.dsh.so/artifact/dsh-workspace-cards/) | 0 | 🟢 Low | 3 info |
+| [@Kfytm/QQ-DeepSeek-Harness-bridge](https://www.dsh.so/artifact/qq-deepseek-harness-bridge/) | 0 | 🟢 Low | 2 warning · 7 info |
 | [@DSH-Extensions-list/dsh-deckforge](https://www.dsh.so/artifact/dsh-deckforge/) | 0 | 🟢 Low | 1 warning · 2 info |
 | [@SweetenedSuzuka/dsh-zh-number-format](https://www.dsh.so/artifact/dsh-zh-number-format/) | 0 | 🟢 Low | clean |
 | [@43aquarius/luna-fact-gate](https://www.dsh.so/artifact/luna-fact-gate/) | 0 | 🟢 Low | clean |
@@ -50895,6 +50916,7 @@
 | [@agoudbg/agou-dsh-plugins](https://www.dsh.so/artifact/agou-dsh-plugins/) | 0 | 🟢 Low | clean |
 | [@43aquarius/luna-threshold-guard](https://www.dsh.so/artifact/luna-threshold-guard/) | 0 | 🟢 Low | clean |
 | [@YuWan886/dsh-sts2](https://www.dsh.so/artifact/dsh-sts2/) | 0 | 🟢 Low | 5 info |
+| [@louxi9/luoxi-plugin-dsh](https://www.dsh.so/artifact/luoxi-plugin-dsh/) | 0 | 🟢 Low | 1 warning · 6 info |
 | [@43aquarius/luna-no-fluff](https://www.dsh.so/artifact/luna-no-fluff/) | 0 | 🟢 Low | clean |
 | [@PerryLink/dsh-bankrec](https://www.dsh.so/artifact/dsh-bankrec/) | 0 | 🟢 Low | 1 info |
 | [@PerryLink/dsh-policy-ledger](https://www.dsh.so/artifact/dsh-policy-ledger/) | 0 | 🟢 Low | 5 info |
@@ -50923,6 +50945,7 @@
 | [@quekenao/dsh-auto-continue-community](https://www.dsh.so/artifact/dsh-auto-continue-community/) | 0 | 🟢 Low | 3 info |
 | [@qiongqi-empty/dsh-cookie-fix](https://www.dsh.so/artifact/dsh-cookie-fix/) | 0 | 🟢 Low | clean |
 | [@tokenaissance/dsh-router](https://www.dsh.so/artifact/dsh-router-2/) | 0 | 🟢 Low | 8 info |
+| [@Zzz11042/dsh-research-kit](https://www.dsh.so/artifact/dsh-research-kit-2/) | 0 | 🟢 Low | 1 warning |
 | [@1497105876/dsh-tools-manager](https://www.dsh.so/artifact/dsh-tools-manager/) | 0 | 🟢 Low | 2 info |
 | [@sdlhs/dsh-interject](https://www.dsh.so/artifact/dsh-interject/) | 0 | 🟢 Low | 2 warning · 3 info |
 | [@yuna78/dsh-quick-resume](https://www.dsh.so/artifact/dsh-quick-resume-2/) | 0 | 🟢 Low | 2 info |
@@ -50931,7 +50954,9 @@
 | [@DavidCarliez/dsh-fastcel](https://www.dsh.so/artifact/dsh-fastcel/) | 0 | 🟢 Low | 1 warning · 6 info |
 | [@ikun1031/dsh-effort-dial-plus](https://www.dsh.so/artifact/dsh-effort-dial-plus/) | 0 | 🟢 Low | 3 info |
 | [@Orchidroot/dsh-friends-plugin](https://www.dsh.so/artifact/dsh-friends-plugin/) | 0 | 🟢 Low | 2 warning · 4 info |
+| [@Nobodyanonymou-s/dsh-recipe-homie](https://www.dsh.so/artifact/dsh-recipe-homie/) | 0 | 🟢 Low | 2 info |
 | [@backtomyfuture/dsh-resource-center](https://www.dsh.so/artifact/dsh-resource-center-2/) | 0 | 🟢 Low | 4 warning · 13 info |
+| [@Orchidroot/dsh-friends](https://www.dsh.so/artifact/dsh-friends-3/) | 0 | 🟢 Low | 7 info |
 | [@wuying1630/dsh-chain-check](https://www.dsh.so/artifact/dsh-chain-check/) | 0 | 🟢 Low | 1 critical · 5 warning · 8 info |
 | [@2869949486/dsh-opencode-usage](https://www.dsh.so/artifact/dsh-opencode-usage-7/) | 0 | 🟢 Low | 7 info |
 | [@Planetpai/dsh-worth-check](https://www.dsh.so/artifact/dsh-worth-check/) | 0 | 🟢 Low | 1 info |
@@ -50987,6 +51012,7 @@
 | [@ozanstn1-stack/dsh-port-map](https://www.dsh.so/artifact/dsh-port-map/) | 0 | 🟢 Low | 1 warning · 3 info |
 | [@rz-123/dsh-plugin-conversation-purge](https://www.dsh.so/artifact/dsh-plugin-conversation-purge/) | 0 | 🟢 Low | 1 warning · 4 info |
 | [@Jisiyong-A/dsh-plugin-background-compaction](https://www.dsh.so/artifact/dsh-plugin-background-compaction/) | 0 | 🟢 Low | 1 warning · 5 info |
+| [@cc1104666/dsh-plugins](https://www.dsh.so/artifact/dsh-plugins-194/) | 0 | 🟢 Low | 6 warning · 8 info |
 | [@tsuixl/dsh-stylebook](https://www.dsh.so/artifact/dsh-stylebook/) | 0 | 🟢 Low | 4 info |
 | [@suveng/dsh-plugin-feishu](https://www.dsh.so/artifact/dsh-plugin-feishu-2/) | 0 | 🟢 Low | 2 info |
 | [@palx666/dsh-batch-review](https://www.dsh.so/artifact/dsh-batch-review/) | 0 | 🟢 Low | 2 warning · 7 info |
@@ -50998,10 +51024,17 @@
 | [@bitqyh/dsh-codex-bridge](https://www.dsh.so/artifact/dsh-codex-bridge-9/) | 0 | 🟢 Low | 14 warning · 18 info |
 | [@TaoLe-si/dsh-perf-guard](https://www.dsh.so/artifact/dsh-perf-guard/) | 0 | 🟢 Low | 5 info |
 | [@caimc21069065-prog/dsh-gitlab-panel](https://www.dsh.so/artifact/dsh-gitlab-panel/) | 0 | 🟢 Low | 2 warning · 6 info |
+| [@wngzwng/dsh-plugins](https://www.dsh.so/artifact/dsh-plugins-195/) | 0 | 🟢 Low | 4 info |
 | [@zhuziddl/my](https://www.dsh.so/artifact/my/) | 0 | 🟢 Low | 2 info |
 | [@kw12121212/strict-spec-driven](https://www.dsh.so/artifact/strict-spec-driven/) | 0 | 🟢 Low | clean |
+| [@Lidozs55/dsh-schedule-plugins](https://www.dsh.so/artifact/dsh-schedule-plugins/) | 0 | 🟢 Low | 3 info |
+| [@starkingcn/dsh-story](https://www.dsh.so/artifact/dsh-story-5/) | 0 | 🟢 Low | clean |
+| [@BossKrabs/product](https://www.dsh.so/artifact/product/) | 0 | 🟢 Low | 1 warning · 3 info |
+| [@1960697431/dsh-difficulty-router](https://www.dsh.so/artifact/dsh-difficulty-router/) | 0 | 🟢 Low | 1 warning · 2 info |
+| [@778672151/my-fullstack-journey](https://www.dsh.so/artifact/my-fullstack-journey/) | 0 | 🟢 Low | 3 warning |
 | [@flyingludens/dsh-side-dir](https://www.dsh.so/artifact/dsh-side-dir-2/) | 0 | 🟢 Low | 3 critical |
 | [@liudiw/dsh-balance](https://www.dsh.so/artifact/dsh-balance-36/) | 0 | 🟢 Low | 8 info |
+| [@gonglinglei/dsh-kanban](https://www.dsh.so/artifact/dsh-kanban-11/) | 0 | 🟢 Low | clean |
 | [@sandeep-alluru/deepseek-harness-rc](https://www.dsh.so/artifact/deepseek-harness-rc/) | 0 | 🟢 Low | 6 info |
 | [@5530-ok/5530](https://www.dsh.so/artifact/5530/) | 0 | 🟢 Low | 4 warning · 6 info |
 | [@vb2250158/dsh-proactive-questioning](https://www.dsh.so/artifact/dsh-proactive-questioning/) | 0 | 🟢 Low | 2 info |
@@ -51010,13 +51043,16 @@
 | [@altmanWang/dsh_plugin_btc_dashboard](https://www.dsh.so/artifact/dsh-plugin-btc-dashboard/) | 0 | 🟢 Low | 1 warning · 3 info |
 | [@reina0721/dsh-mythor-plugin](https://www.dsh.so/artifact/dsh-mythor-plugin-2/) | 0 | 🟢 Low | clean |
 | [@z-y-q/dsh-mcp-apps](https://www.dsh.so/artifact/dsh-mcp-apps-4/) | 0 | 🟢 Low | clean |
+| [@thiscp/dsh-push](https://www.dsh.so/artifact/dsh-push-3/) | 0 | 🟢 Low | 1 critical · 4 warning · 5 info |
 | [@yueyexiayu/dsh-xuxie](https://www.dsh.so/artifact/dsh-xuxie/) | 0 | 🟢 Low | clean |
 | [@onesmash/dsh-reflex](https://www.dsh.so/artifact/dsh-reflex/) | 0 | 🟢 Low | clean |
 | [@208c/dsh-mica](https://www.dsh.so/artifact/dsh-mica/) | 0 | 🟢 Low | 4 warning · 12 info |
 | [@hxd3tomato/iso_analyze_finding_GB19001-2016](https://www.dsh.so/artifact/iso-analyze-finding-gb19001-2016/) | 0 | 🟢 Low | 1 warning · 9 info |
+| [@YingkeSu/dsh-lab](https://www.dsh.so/artifact/dsh-lab-4/) | 0 | 🟢 Low | 2 critical · 3 warning · 10 info |
 | [@westanke/dsh-companion](https://www.dsh.so/artifact/dsh-companion-17/) | 0 | 🟢 Low | 3 warning · 8 info |
 | [@zfwoo/dsh-splash](https://www.dsh.so/artifact/dsh-splash/) | 0 | 🟢 Low | 3 warning · 7 info |
 | [@LeoGoat2004/dsh-eval-harness](https://www.dsh.so/artifact/dsh-eval-harness-2/) | 0 | 🟢 Low | 3 info |
+| [@OpenVulcan/vulcan-decision-guard](https://www.dsh.so/artifact/vulcan-decision-guard/) | 0 | 🟢 Low | 5 warning · 4 info |
 | [@PerryLink/dsh-checkers](https://www.dsh.so/artifact/dsh-checkers/) | 0 | 🟢 Low | clean |
 | [@minutiae3/dsh-tier-brain](https://www.dsh.so/artifact/dsh-tier-brain/) | 0 | 🟢 Low | 2 info |
 | [@sxwpskd/dsh-milieu](https://www.dsh.so/artifact/dsh-milieu/) | 0 | 🟢 Low | clean |
@@ -51036,6 +51072,7 @@
 | [@jeskoky-pixel/amadeus-state](https://www.dsh.so/artifact/amadeus-state/) | 0 | 🟢 Low | 1 warning · 6 info |
 | [@Charles950311/dsh-plugin-hub](https://www.dsh.so/artifact/dsh-plugin-hub-13/) | 0 | 🟢 Low | 6 info |
 | [@yujiashancheshen/dsh-runstat](https://www.dsh.so/artifact/dsh-runstat/) | 0 | 🟢 Low | 4 info |
+| [@MisakaGordon/whalestory](https://www.dsh.so/artifact/whalestory/) | 0 | 🟢 Low | 5 info |
 | [@FallenWings27/dsh-provider-card-release](https://www.dsh.so/artifact/dsh-provider-card-release/) | 0 | 🟢 Low | 1 warning · 2 info |
 | [@rokyaria/dsh-watch-kit-plugin](https://www.dsh.so/artifact/dsh-watch-kit-plugin/) | 0 | 🟢 Low | 1 info |
 | [@GraptK/dsh-quick-restart](https://www.dsh.so/artifact/dsh-quick-restart-5/) | 0 | 🟢 Low | 8 warning · 10 info |
@@ -51058,6 +51095,7 @@
 | [@yangdw2024/gaussian-dsh-plugin](https://www.dsh.so/artifact/gaussian-dsh-plugin/) | 0 | 🟢 Low | clean |
 | [@raoain/dsh-notebook](https://www.dsh.so/artifact/dsh-notebook-6/) | 0 | 🟢 Low | clean |
 | [@SShiRkiT/dsh-orchestrator](https://www.dsh.so/artifact/dsh-orchestrator-5/) | 0 | 🟢 Low | clean |
+| [@liuming-dev/dsh-plugins](https://www.dsh.so/artifact/dsh-plugins-197/) | 0 | 🟢 Low | 4 info |
 | [@nlflora/dsh-empty-turn-guard](https://www.dsh.so/artifact/dsh-empty-turn-guard-2/) | 0 | 🟢 Low | clean |
 | [@Orliba/dsh-context-keeper](https://www.dsh.so/artifact/dsh-context-keeper/) | 0 | 🟢 Low | 2 info |
 | [@hestudio-community/dsh-plugin-onenote](https://www.dsh.so/artifact/dsh-plugin-onenote/) | 0 | 🟢 Low | 6 info |
@@ -51070,9 +51108,10 @@
 | [@ggxx001/dsh-workspace-pin](https://www.dsh.so/artifact/dsh-workspace-pin-3/) | 0 | 🟢 Low | 2 info |
 | [@Deiael/change-review](https://www.dsh.so/artifact/change-review/) | 0 | 🟢 Low | 1 warning · 1 info |
 | [@Wcof/PlugBox](https://www.dsh.so/artifact/plugbox/) | 0 | 🟢 Low | 2 warning · 4 info |
+| [@ThomasTZh/dsh-setup](https://www.dsh.so/artifact/dsh-setup-3/) | 0 | 🟢 Low | clean |
 | [@Geang-yy/dsh-senses](https://www.dsh.so/artifact/dsh-senses/) | 0 | 🟢 Low | 4 warning · 4 info |
 | [@William20100221/dsh-clear-conversation](https://www.dsh.so/artifact/dsh-clear-conversation/) | 0 | 🟢 Low | 4 info |
-| [@ssy-in/dsh-my-phone](https://www.dsh.so/artifact/dsh-my-phone/) | 0 | 🟢 Low | clean |
+| [@ssy-in/dsh-my-phone](https://www.dsh.so/artifact/dsh-my-phone/) | 0 | 🟢 Low | 10 warning · 25 info |
 | [@dungsil/dsh-plugins](https://www.dsh.so/artifact/dsh-plugins-198/) | 0 | 🟢 Low | clean |
 | [@YurinKonstantin/dsh-deepseek-peak-badge](https://www.dsh.so/artifact/dsh-deepseek-peak-badge/) | 0 | 🟢 Low | clean |
 | [@YukimuraSol/dsh-ui-block](https://www.dsh.so/artifact/dsh-ui-block/) | 0 | 🟢 Low | 2 critical · 6 warning · 16 info |
@@ -51107,13 +51146,15 @@
 | [@1jincheng/dsh-first-paint](https://www.dsh.so/artifact/dsh-first-paint/) | 0 | 🟢 Low | 1 info |
 | [@aichixiaojuzi/dsh-model-quick-switch](https://www.dsh.so/artifact/dsh-model-quick-switch/) | 0 | 🟢 Low | 2 info |
 | [@lucagiftzek/dsh-subagent-tiering](https://www.dsh.so/artifact/dsh-subagent-tiering/) | 0 | 🟢 Low | clean |
+| [@amd47802574/dsh-auto-full-permission](https://www.dsh.so/artifact/dsh-auto-full-permission/) | 0 | 🟢 Low | clean |
 | [@lucagiftzek/dsh-plugin-updates](https://www.dsh.so/artifact/dsh-plugin-updates-3/) | 0 | 🟢 Low | 5 info |
+| [@vicfei/dsh-plugin-atlas](https://www.dsh.so/artifact/dsh-plugin-atlas-2/) | 0 | 🟢 Low | 2 info |
 | [@hhuangpanda/dsh-tool-deny](https://www.dsh.so/artifact/dsh-tool-deny/) | 0 | 🟢 Low | clean |
-| [@Practice019/dsh-fingerprint](https://www.dsh.so/artifact/dsh-fingerprint-2/) | 0 | 🟢 Low | 1 critical · 3 warning · 16 info |
+| [@Practice019/dsh-fingerprint](https://www.dsh.so/artifact/dsh-fingerprint-2/) | 0 | 🟢 Low | 2 warning · 10 info |
 | [@WhXcjm/dsh-cost-bar](https://www.dsh.so/artifact/dsh-cost-bar/) | 0 | 🟢 Low | 2 info |
 | [@starry-sky-blip/dsh-tri-model](https://www.dsh.so/artifact/dsh-tri-model/) | 0 | 🟢 Low | 3 info |
 | [@Asern-l/dsh-plugin-test-controller-public](https://www.dsh.so/artifact/dsh-plugin-test-controller-public/) | 0 | 🟢 Low | 2 warning · 5 info |
-| [@G-Grant/dsh-worktree-manager](https://www.dsh.so/artifact/dsh-worktree-manager-2/) | 0 | 🟢 Low | 2 info |
+| [@G-Grant/dsh-worktree-manager](https://www.dsh.so/artifact/dsh-worktree-manager-2/) | 0 | 🟢 Low | clean |
 | [@Xun209/dsh-fatfish-usage-xun209](https://www.dsh.so/artifact/dsh-fatfish-usage-xun209/) | 0 | 🟢 Low | clean |
 | [@NingYuanLee/dsh-jev-mcp](https://www.dsh.so/artifact/dsh-jev-mcp/) | 0 | 🟢 Low | clean |
 | [@Simon-Kuo/dsh-sync-ui](https://www.dsh.so/artifact/dsh-sync-ui/) | 0 | 🟢 Low | 1 warning · 4 info |
@@ -51121,13 +51162,14 @@
 | [@lin114514-desng/dsh-chat-gutter](https://www.dsh.so/artifact/dsh-chat-gutter/) | 0 | 🟢 Low | 1 info |
 | [@wangjiaxi/dsh-scheduled-send](https://www.dsh.so/artifact/dsh-scheduled-send-2/) | 0 | 🟢 Low | 3 info |
 | [@floatDreamWithSong/dsh-lifecycle](https://www.dsh.so/artifact/dsh-lifecycle/) | 0 | 🟢 Low | 1 warning · 5 info |
-| [@LINGTIAN303/dsh-agents-visualization](https://www.dsh.so/artifact/dsh-agents-visualization/) | 0 | 🟢 Low | 1 warning · 4 info |
+| [@LINGTIAN303/dsh-agents-visualization](https://www.dsh.so/artifact/dsh-agents-visualization/) | 0 | 🟢 Low | 1 warning · 3 info |
 | [@wangjiaxi/dsh-peak-valley](https://www.dsh.so/artifact/dsh-peak-valley-4/) | 0 | 🟢 Low | clean |
 | [@xinstart-1/dsh-rollback](https://www.dsh.so/artifact/dsh-rollback-4/) | 0 | 🟢 Low | 2 info |
 | [@LIghtJUNction/dsh-file-context](https://www.dsh.so/artifact/dsh-file-context/) | 0 | 🟢 Low | 1 warning · 1 info |
-| [@wodaimnd/dsh-offload](https://www.dsh.so/artifact/dsh-offload/) | 0 | 🟢 Low | 4 warning · 6 info |
+| [@wodaimnd/dsh-offload](https://www.dsh.so/artifact/dsh-offload/) | 0 | 🟢 Low | 1 warning · 3 info |
 | [@13052293681-blip/dsh-facet-cards](https://www.dsh.so/artifact/dsh-facet-cards/) | 0 | 🟢 Low | 6 info |
 | [@Bismuth-209/DSHCmdGuard](https://www.dsh.so/artifact/dshcmdguard/) | 0 | 🟢 Low | 2 critical · 3 warning · 2 info |
+| [@dok4everak47/dsh-backends](https://www.dsh.so/artifact/dsh-backends/) | 0 | 🟢 Low | clean |
 | [@LIghtJUNction/dsh-hashline](https://www.dsh.so/artifact/dsh-hashline-2/) | 0 | 🟢 Low | clean |
 | [@lyy-hast/dsh-coros-plugin](https://www.dsh.so/artifact/dsh-coros-plugin/) | 0 | 🟢 Low | 2 warning · 8 info |
 | [@LIghtJUNction/dsh-rtk-optimizer](https://www.dsh.so/artifact/dsh-rtk-optimizer-2/) | 0 | 🟢 Low | 1 warning |
@@ -51136,6 +51178,7 @@
 | [@xinstart-1/dsh-any-rollback](https://www.dsh.so/artifact/dsh-any-rollback/) | 0 | 🟢 Low | 2 info |
 | [@LIghtJUNction/dsh-dotenv](https://www.dsh.so/artifact/dsh-dotenv-2/) | 0 | 🟢 Low | 1 info |
 | [@xnwang1999/dsh-dragon-maid-pet](https://www.dsh.so/artifact/dsh-dragon-maid-pet/) | 0 | 🟢 Low | 4 info |
+| [@qiubai-di/dsh-chatgpt-subscription](https://www.dsh.so/artifact/dsh-chatgpt-subscription-4/) | 0 | 🟢 Low | 2 warning · 6 info |
 | [@oooplz/dsh-stitch-mcp](https://www.dsh.so/artifact/dsh-stitch-mcp/) | 0 | 🟢 Low | 3 warning · 6 info |
 | [@KrimsonSun/dsh-result-check](https://www.dsh.so/artifact/dsh-result-check/) | 0 | 🟢 Low | clean |
 | [@jerentpan-lab/dsh-attention-router](https://www.dsh.so/artifact/dsh-attention-router/) | 0 | 🟢 Low | clean |
@@ -51143,7 +51186,16 @@
 | [@ThomasTZh/dsh-mcp-auto-permission](https://www.dsh.so/artifact/dsh-mcp-auto-permission/) | 0 | 🟢 Low | clean |
 | [@s17765152890-gif/dsh-usage-quota](https://www.dsh.so/artifact/dsh-usage-quota/) | 0 | 🟢 Low | 7 info |
 | [@43aquarius/luna-threshold-cool](https://www.dsh.so/artifact/luna-threshold-cool/) | 0 | 🟢 Low | clean |
-| [@GXinnnnnn/dsh-SAO](https://www.dsh.so/artifact/dsh-sao/) | 0 | 🟢 Low | clean |
+| [@GXinnnnnn/dsh-SAO](https://www.dsh.so/artifact/dsh-sao/) | 0 | 🟢 Low | 2 info |
+| [@qiaozheng9/dsh-side-chat](https://www.dsh.so/artifact/dsh-side-chat-14/) | 0 | 🟢 Low | 1 info |
+| [@Adingo001/dsh-agy-staff](https://www.dsh.so/artifact/dsh-agy-staff/) | 0 | 🟢 Low | 1 critical · 12 warning · 9 info |
+| [@Sillykjs/dsh-agents-md](https://www.dsh.so/artifact/dsh-agents-md-5/) | 0 | 🟢 Low | 2 warning · 2 info |
+| [@pelucoola/dsh-plugin-remote-ssh](https://www.dsh.so/artifact/dsh-plugin-remote-ssh-2/) | 0 | 🟢 Low | 1 critical · 2 warning · 6 info |
+| [@hengyun721/dsh-finalize](https://www.dsh.so/artifact/dsh-finalize/) | 0 | 🟢 Low | 3 info |
+| [@staryu5463/dsh-starter-packs](https://www.dsh.so/artifact/dsh-starter-packs/) | 0 | 🟢 Low | clean |
+| [@zemyao7/dsh-academic-skills](https://www.dsh.so/artifact/dsh-academic-skills-2/) | 0 | 🟢 Low | clean |
+| [@ChencLi819/dsh-otherbot-radar](https://www.dsh.so/artifact/dsh-otherbot-radar/) | 0 | 🟢 Low | 1 warning · 5 info |
+| [@ice-ai-lab/dsh-system-view](https://www.dsh.so/artifact/dsh-system-view/) | 0 | 🟢 Low | clean |
 | [@OpenBMB/StaffDeck](https://www.dsh.so/artifact/staffdeck/) | 2149 | unknown | — |
 | [dsh-plugin-radar](https://www.dsh.so/artifact/dsh-plugin-radar-4/) | 1490 | unknown | — |
 | [Sponsio](https://www.dsh.so/artifact/sponsio/) | 454 | unknown | — |
@@ -51173,8 +51225,6 @@
 | [@racheren/dsh-plugin-member-manager](https://www.dsh.so/artifact/dsh-plugin-member-manager/) | 1 | unknown | — |
 | [@SUJIElearning/sensenova-duokey](https://www.dsh.so/artifact/sensenova-duokey/) | 1 | unknown | — |
 | [@piggy00544/dsh-plugin-finder](https://www.dsh.so/artifact/dsh-plugin-finder-4/) | 1 | unknown | — |
-| [@ElioFanyu/dsh-recovery](https://www.dsh.so/artifact/dsh-recovery-3/) | 1 | unknown | — |
-| [@jamen-jiang/dsh-qoder-worktree](https://www.dsh.so/artifact/dsh-qoder-worktree/) | 1 | unknown | — |
 | [trAIcker](https://www.dsh.so/artifact/traicker/) | 0 | unknown | — |
 | [Airu](https://www.dsh.so/artifact/airu/) | 0 | unknown | — |
 | [dsh-human-agent-paradigm-web](https://www.dsh.so/artifact/dsh-human-agent-paradigm-web/) | 0 | unknown | — |
@@ -51252,56 +51302,28 @@
 | [@luomingxin1949/feiyu-armor](https://www.dsh.so/artifact/feiyu-armor/) | 0 | unknown | — |
 | [@beiqiping-boop/DeepSeek-Harness-pulgin](https://www.dsh.so/artifact/deepseek-harness-pulgin/) | 0 | unknown | clean |
 | [@yingqi-studio/md2chat-dsh-share](https://www.dsh.so/artifact/md2chat-dsh-share/) | 0 | unknown | 2 info |
-| [@louxi9/luoxi-dsh](https://www.dsh.so/artifact/luoxi-dsh/) | 0 | unknown | — |
-| [@Kfytm/QQ-DeepSeek-Harness-bridge](https://www.dsh.so/artifact/qq-deepseek-harness-bridge/) | 0 | unknown | — |
-| [@louxi9/luoxi-plugin-dsh](https://www.dsh.so/artifact/luoxi-plugin-dsh/) | 0 | unknown | — |
 | [@slient555/dsh-startup-screen-mecha](https://www.dsh.so/artifact/dsh-startup-screen-mecha/) | 0 | unknown | clean |
 | [@Nobodyanonymou-s/dsh-foodbot](https://www.dsh.so/artifact/dsh-foodbot/) | 0 | unknown | — |
-| [@Zzz11042/dsh-research-kit](https://www.dsh.so/artifact/dsh-research-kit-2/) | 0 | unknown | — |
-| [@Nobodyanonymou-s/dsh-recipe-homie](https://www.dsh.so/artifact/dsh-recipe-homie/) | 0 | unknown | — |
 | [@Lby-2007/dsh-splash-fish](https://www.dsh.so/artifact/dsh-splash-fish/) | 0 | unknown | — |
-| [@Orchidroot/dsh-friends](https://www.dsh.so/artifact/dsh-friends-3/) | 0 | unknown | — |
 | [@WhatCannotBeSaid/dsh-blackhole-radio-lab](https://www.dsh.so/artifact/dsh-blackhole-radio-lab/) | 0 | unknown | clean |
 | [@RootAndSource/dsh-plugin-dynamic-competition-four-images](https://www.dsh.so/artifact/dsh-plugin-dynamic-competition-four-images/) | 0 | unknown | — |
 | [@taoziliyouchong/dafeiyu_dsh_reload_buttons](https://www.dsh.so/artifact/dafeiyu-dsh-reload-buttons/) | 0 | unknown | — |
-| [@cc1104666/dsh-plugins](https://www.dsh.so/artifact/dsh-plugins-194/) | 0 | unknown | — |
 | [@lengrufeng2008/dsh-skill-packs](https://www.dsh.so/artifact/dsh-skill-packs/) | 0 | unknown | clean |
-| [@wngzwng/dsh-plugins](https://www.dsh.so/artifact/dsh-plugins-195/) | 0 | unknown | — |
-| [@Lidozs55/dsh-schedule-plugins](https://www.dsh.so/artifact/dsh-schedule-plugins/) | 0 | unknown | — |
-| [@starkingcn/dsh-story](https://www.dsh.so/artifact/dsh-story-5/) | 0 | unknown | — |
-| [@BossKrabs/product](https://www.dsh.so/artifact/product/) | 0 | unknown | — |
-| [@1960697431/dsh-difficulty-router](https://www.dsh.so/artifact/dsh-difficulty-router/) | 0 | unknown | — |
-| [@778672151/my-fullstack-journey](https://www.dsh.so/artifact/my-fullstack-journey/) | 0 | unknown | — |
-| [@gonglinglei/dsh-kanban](https://www.dsh.so/artifact/dsh-kanban-11/) | 0 | unknown | — |
 | [@dshapp/dsh-miniapp](https://www.dsh.so/artifact/dsh-miniapp/) | 0 | unknown | — |
-| [@thiscp/dsh-push](https://www.dsh.so/artifact/dsh-push-3/) | 0 | unknown | — |
-| [@YingkeSu/dsh-lab](https://www.dsh.so/artifact/dsh-lab-4/) | 0 | unknown | — |
 | [@lvy-jsd/dsh-tool-ultra](https://www.dsh.so/artifact/dsh-tool-ultra/) | 0 | unknown | — |
-| [@OpenVulcan/vulcan-decision-guard](https://www.dsh.so/artifact/vulcan-decision-guard/) | 0 | unknown | — |
 | [@Lionad-Morotar/dsh-plugins](https://www.dsh.so/artifact/dsh-plugins-196/) | 0 | unknown | — |
-| [@MisakaGordon/whalestory](https://www.dsh.so/artifact/whalestory/) | 0 | unknown | — |
-| [@liuming-dev/dsh-plugins](https://www.dsh.so/artifact/dsh-plugins-197/) | 0 | unknown | — |
-| [@ThomasTZh/dsh-setup](https://www.dsh.so/artifact/dsh-setup-3/) | 0 | unknown | — |
-| [@amd47802574/dsh-auto-full-permission](https://www.dsh.so/artifact/dsh-auto-full-permission/) | 0 | unknown | — |
-| [@vicfei/dsh-plugin-atlas](https://www.dsh.so/artifact/dsh-plugin-atlas-2/) | 0 | unknown | — |
-| [@dok4everak47/dsh-backends](https://www.dsh.so/artifact/dsh-backends/) | 0 | unknown | — |
-| [@qiubai-di/dsh-chatgpt-subscription](https://www.dsh.so/artifact/dsh-chatgpt-subscription-4/) | 0 | unknown | — |
-| [@qiaozheng9/dsh-side-chat](https://www.dsh.so/artifact/dsh-side-chat-14/) | 0 | unknown | — |
-| [@Adingo001/dsh-agy-staff](https://www.dsh.so/artifact/dsh-agy-staff/) | 0 | unknown | — |
 | [@mxn404/deepseek-plugins](https://www.dsh.so/artifact/deepseek-plugins-2/) | 0 | unknown | — |
-| [@Sillykjs/dsh-agents-md](https://www.dsh.so/artifact/dsh-agents-md-5/) | 0 | unknown | — |
-| [@pelucoola/dsh-plugin-remote-ssh](https://www.dsh.so/artifact/dsh-plugin-remote-ssh-2/) | 0 | unknown | — |
-| [@hengyun721/dsh-finalize](https://www.dsh.so/artifact/dsh-finalize/) | 0 | unknown | — |
 | [@liuhange789/party-eco-agent](https://www.dsh.so/artifact/party-eco-agent/) | 0 | unknown | — |
 | [@PerryLink/dsh-plugin-ready](https://www.dsh.so/artifact/dsh-plugin-ready/) | 0 | unknown | — |
-| [@staryu5463/dsh-starter-packs](https://www.dsh.so/artifact/dsh-starter-packs/) | 0 | unknown | — |
-| [@zemyao7/dsh-academic-skills](https://www.dsh.so/artifact/dsh-academic-skills-2/) | 0 | unknown | — |
-| [@ChencLi819/dsh-otherbot-radar](https://www.dsh.so/artifact/dsh-otherbot-radar/) | 0 | unknown | — |
 | [@PerryLink/dsh-plugin-start](https://www.dsh.so/artifact/dsh-plugin-start/) | 0 | unknown | — |
-| [@ice-ai-lab/dsh-system-view](https://www.dsh.so/artifact/dsh-system-view/) | 0 | unknown | — |
 | [@PerryLink/dsh-plugin-tools](https://www.dsh.so/artifact/dsh-plugin-tools-2/) | 0 | unknown | — |
 | [@jadebin/dsh-plugin-wangcai](https://www.dsh.so/artifact/dsh-plugin-wangcai/) | 0 | unknown | — |
 | [dsh-local-catalog](https://www.dsh.so/artifact/dsh-local-catalog/) | 0 | unknown | — |
+| [@jesongit/dsh-nextline](https://www.dsh.so/artifact/dsh-nextline/) | 0 | unknown | — |
+| [@XuanCenXuKe/dsh-ziwei-doushu](https://www.dsh.so/artifact/dsh-ziwei-doushu/) | 0 | unknown | — |
+| [@gandig/dsh-build-resolver-java](https://www.dsh.so/artifact/dsh-build-resolver-java/) | 0 | unknown | — |
+| [@gavinff1990/fanggao-pet](https://www.dsh.so/artifact/fanggao-pet/) | 0 | unknown | — |
+| [@sharework-ai/dsh-docwright](https://www.dsh.so/artifact/dsh-docwright/) | 0 | unknown | — |
 
 ## game — 421 个
 
@@ -51355,7 +51377,7 @@
 | [dsh-whale-pet](https://www.dsh.so/artifact/dsh-whale-pet-6/) | 42 | 🟢 Low | 3 info |
 | [dsh-whale-girl-pet](https://www.dsh.so/artifact/dsh-whale-girl-pet/) | 42 | 🟢 Low | 1 warning · 10 info |
 | [dsh-whale-galgame](https://www.dsh.so/artifact/dsh-whale-galgame/) | 39 | 🟢 Low | 5 info |
-| [minecraft-dev](https://www.dsh.so/artifact/minecraft-dev/) | 39 | 🟢 Low | 3 info |
+| [minecraft-dev](https://www.dsh.so/artifact/minecraft-dev/) | 39 | 🟢 Low | 1 info |
 | [dsh-minigames](https://www.dsh.so/artifact/dsh-minigames/) | 36 | 🟢 Low | clean |
 | [@gychen-NJU/dsh-game-daily](https://www.dsh.so/artifact/dsh-game-daily/) | 35 | 🟢 Low | 14 warning · 18 info |
 | [@op7418/malfoy-desktop](https://www.dsh.so/artifact/malfoy-desktop/) | 35 | 🟢 Low | clean |
@@ -51720,6 +51742,7 @@
 | [@zhangyuzhangyu233/dsh-arcade](https://www.dsh.so/artifact/dsh-arcade-2/) | 0 | 🟢 Low | clean |
 | [@Tea-2026/dsh-minigame-list](https://www.dsh.so/artifact/dsh-minigame-list/) | 0 | 🟢 Low | clean |
 | [@nobu2333/dsh-game-bridge](https://www.dsh.so/artifact/dsh-game-bridge/) | 0 | 🟢 Low | 4 warning · 6 info |
+| [@x-cores/dsh-3d-mine-game](https://www.dsh.so/artifact/dsh-3d-mine-game/) | 0 | 🟢 Low | clean |
 | [dsh-meme-hub](https://www.dsh.so/artifact/dsh-meme-hub/) | 38 | unknown | clean |
 | [HDSL](https://www.dsh.so/artifact/hdsl/) | 11 | unknown | clean |
 | [dsh-story](https://www.dsh.so/artifact/dsh-story/) | 2 | unknown | clean |
@@ -51727,7 +51750,6 @@
 | [dsh-minecraft-skin](https://www.dsh.so/artifact/dsh-minecraft-skin/) | 0 | unknown | clean |
 | [dsh-pokemon-evo-lee](https://www.dsh.so/artifact/dsh-pokemon-evo-lee/) | 0 | unknown | — |
 | [@cat-fairy-fat-fish-a-mon-jing/dsh-game-memory](https://www.dsh.so/artifact/dsh-game-memory/) | 0 | unknown | — |
-| [@x-cores/dsh-3d-mine-game](https://www.dsh.so/artifact/dsh-3d-mine-game/) | 0 | unknown | — |
 
 ## launcher — 323 个
 

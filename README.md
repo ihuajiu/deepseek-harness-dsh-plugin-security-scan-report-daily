@@ -4,19 +4,19 @@
 
 [中文版 (Chinese)](./README.zh-CN.md)
 
-![Plugins](https://img.shields.io/badge/plugins-28578-brightgreen) ![Scanned](https://img.shields.io/badge/scanned-27611-blue) ![Critical](https://img.shields.io/badge/critical-19-red) ![High](https://img.shields.io/badge/high-370-orange) ![Medium](https://img.shields.io/badge/medium-1196-yellow) ![Low](https://img.shields.io/badge/low-26026-green)
+![Plugins](https://img.shields.io/badge/plugins-28590-brightgreen) ![Scanned](https://img.shields.io/badge/scanned-27709-blue) ![Critical](https://img.shields.io/badge/critical-19-red) ![High](https://img.shields.io/badge/high-371-orange) ![Medium](https://img.shields.io/badge/medium-1196-yellow) ![Low](https://img.shields.io/badge/low-26123-green)
 
-**Scan date: 2026-11-02** · 28578 plugins indexed · 27611 scanned (97%)
+**Scan date: 2026-11-03** · 28590 plugins indexed · 27709 scanned (97%)
 
 ## Latest Full Scan
 
 | Level | Count |
 |---|---|
 | 🔴 Critical | 19 |
-| 🟠 High | 370 |
+| 🟠 High | 371 |
 | 🟡 Medium | 1196 |
-| 🟢 Low | 26026 |
-| ⏳ Pending | 967 |
+| 🟢 Low | 26123 |
+| ⏳ Pending | 881 |
 
 ## 🔴 Critical Risk — 19 plugins
 
@@ -42,7 +42,7 @@
 | [@Guuu16/dsh-remote](https://www.dsh.so/artifact/dsh-remote-13/) | 0 | 5 warning · 27 info |
 | [@AlannerFranklin/dsh-relay-isolation](https://www.dsh.so/artifact/dsh-relay-isolation/) | 0 | 2 warning · 4 info |
 
-## 🟠 High Risk — 370 plugins (Top 20)
+## 🟠 High Risk — 371 plugins (Top 20)
 
 | Plugin | Stars | Hits |
 |---|---|---|
@@ -69,16 +69,16 @@
 
 ## 🟡 Medium Risk — 1196 plugins
 
-1196 plugins with moderate findings. Full list: [reports/full/2026-11-02.md](./reports/full/2026-11-02.md)
+1196 plugins with moderate findings. Full list: [reports/full/2026-11-03.md](./reports/full/2026-11-03.md)
 
-## 🟢 Low Risk — 26026 plugins
+## 🟢 Low Risk — 26123 plugins
 
-26026 plugins with no significant findings. Full list: [reports/full/2026-11-02.md](./reports/full/2026-11-02.md)
+26123 plugins with no significant findings. Full list: [reports/full/2026-11-03.md](./reports/full/2026-11-03.md)
 
 ## Today's Changes vs Yesterday
 
 - Critical-risk plugins: 18
-- High-risk plugins: 304
+- High-risk plugins: 305
 - Medium-risk plugins: 1093
 - Tier caliber: the effective tier (a dynamic-audit conclusion is authoritative where present; otherwise the static scan tier) — 2092 dynamic conclusions in force (1300 raised / 141 lowered).
 
@@ -86,17 +86,17 @@
 
 | Date | Critical | High | Medium | Low |
 |---|---|---|---|---|
-| 2026-11-02 | 19 | 370 | 1196 | 26026 |
+| 2026-11-03 | 19 | 371 | 1196 | 26123 |
 
 ## Report Archive
 
-- 📦 Full scan list (by category): [reports/full/](./reports/full/) — latest: [2026-11-02.md](./reports/full/2026-11-02.md), categories: [by-category.md](./reports/full/by-category.md)
-- 📅 Daily reports: [reports/daily/](./reports/daily/) — latest: [2026-11-02.md](./reports/daily/2026-11-02.md)
+- 📦 Full scan list (by category): [reports/full/](./reports/full/) — latest: [2026-11-03.md](./reports/full/2026-11-03.md), categories: [by-category.md](./reports/full/by-category.md)
+- 📅 Daily reports: [reports/daily/](./reports/daily/) — latest: [2026-11-03.md](./reports/daily/2026-11-03.md)
 - 🗓️ Weekly reports: [reports/weekly/](./reports/weekly/) — this week: [2026-W45.md](./reports/weekly/2026-W45.md)
 
 ## About dsh.so
 
-**dsh.so** is the DSH plugin registry — 28578 plugins, each verified against the GitHub API and scored across **Verification / Security / Health / Trust**.
+**dsh.so** is the DSH plugin registry — 28590 plugins, each verified against the GitHub API and scored across **Verification / Security / Health / Trust**.
 
 👉 [Browse all plugins](https://www.dsh.so/artifacts/) · [Security audit](https://www.dsh.so/security/) · [Scan report](https://www.dsh.so/security-report/) · [GitHub](https://github.com/ihuajiu/dsh.so)
 
