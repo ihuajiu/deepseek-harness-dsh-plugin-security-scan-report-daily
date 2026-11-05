@@ -4,9 +4,9 @@
 
 [English](./README.md)
 
-![Plugins](https://img.shields.io/badge/plugins-28597-brightgreen) ![Scanned](https://img.shields.io/badge/scanned-27734-blue) ![Critical](https://img.shields.io/badge/critical-19-red) ![High](https://img.shields.io/badge/high-371-orange) ![Medium](https://img.shields.io/badge/medium-1206-yellow) ![Low](https://img.shields.io/badge/low-26138-green)
+![Plugins](https://img.shields.io/badge/plugins-28609-brightgreen) ![Scanned](https://img.shields.io/badge/scanned-27717-blue) ![Critical](https://img.shields.io/badge/critical-19-red) ![High](https://img.shields.io/badge/high-371-orange) ![Medium](https://img.shields.io/badge/medium-1196-yellow) ![Low](https://img.shields.io/badge/low-26131-green)
 
-**扫描日期：2026-11-04** · 收录 28597 个插件 · 已扫描 27734（97%）
+**扫描日期：2026-11-05** · 收录 28609 个插件 · 已扫描 27717（97%）
 
 ## 最新全量扫描
 
@@ -14,9 +14,9 @@
 |---|---|
 | 🔴 Critical 严重 | 19 |
 | 🟠 High 高风险 | 371 |
-| 🟡 Medium 中风险 | 1206 |
-| 🟢 Low 低风险 | 26138 |
-| ⏳ Pending 待扫描 | 863 |
+| 🟡 Medium 中风险 | 1196 |
+| 🟢 Low 低风险 | 26131 |
+| ⏳ Pending 待扫描 | 892 |
 
 ## 🔴 严重风险 — 19 个
 
@@ -67,13 +67,13 @@
 | [dsh-remote](https://www.dsh.so/artifact/dsh-remote-7/) | 53 | 8 warning · 20 info |
 | [dsh-science](https://www.dsh.so/artifact/dsh-science/) | 45 | 2 critical · 3 warning · 8 info |
 
-## 🟡 中风险 — 1206 个
+## 🟡 中风险 — 1196 个
 
-共 1206 个插件存在中等级别发现（完整清单见 [reports/full/2026-11-04.md](./reports/full/2026-11-04.md)）。
+共 1196 个插件存在中等级别发现（完整清单见 [reports/full/2026-11-05.md](./reports/full/2026-11-05.md)）。
 
-## 🟢 低风险 — 26138 个
+## 🟢 低风险 — 26131 个
 
-共 26138 个插件未发现明显风险（完整清单见 [reports/full/2026-11-04.md](./reports/full/2026-11-04.md)）。
+共 26131 个插件未发现明显风险（完整清单见 [reports/full/2026-11-05.md](./reports/full/2026-11-05.md)）。
 
 ## 今日变化（对比昨日）
 
@@ -86,17 +86,17 @@
 
 | 日期 | Critical | High | Medium | Low |
 |---|---|---|---|---|
-| 2026-11-04 | 19 | 371 | 1206 | 26138 |
+| 2026-11-05 | 19 | 371 | 1196 | 26131 |
 
 ## 报告档案
 
-- 📦 全量扫描（含按功能分类）：[reports/full/](./reports/full/) — 最新：[2026-11-04.md](./reports/full/2026-11-04.md)，分类：[by-category.md](./reports/full/by-category.md)
-- 📅 每日报告：[reports/daily/](./reports/daily/) — 最新：[2026-11-04.md](./reports/daily/2026-11-04.md)
+- 📦 全量扫描（含按功能分类）：[reports/full/](./reports/full/) — 最新：[2026-11-05.md](./reports/full/2026-11-05.md)，分类：[by-category.md](./reports/full/by-category.md)
+- 📅 每日报告：[reports/daily/](./reports/daily/) — 最新：[2026-11-05.md](./reports/daily/2026-11-05.md)
 - 🗓️ 每周报告：[reports/weekly/](./reports/weekly/) — 本周：[2026-W45.md](./reports/weekly/2026-W45.md)
 
 ## 关于 dsh.so
 
-**dsh.so** 是 DSH 插件注册中心，收录 28597 个插件，每一条都通过 GitHub API 验证真实存在，并从验证 / 安全 / 健康 / 信任四个维度评估。
+**dsh.so** 是 DSH 插件注册中心，收录 28609 个插件，每一条都通过 GitHub API 验证真实存在，并从验证 / 安全 / 健康 / 信任四个维度评估。
 
 👉 [浏览全部插件](https://www.dsh.so/artifacts/) · [安全审计](https://www.dsh.so/security/) · [扫描报告](https://www.dsh.so/security-report/) · [GitHub](https://github.com/ihuajiu/dsh.so)
 
