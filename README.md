@@ -4,29 +4,29 @@
 
 [中文版 (Chinese)](./README.zh-CN.md)
 
-![Plugins](https://img.shields.io/badge/plugins-33754-brightgreen) ![Scanned](https://img.shields.io/badge/scanned-32548-blue) ![Critical](https://img.shields.io/badge/critical-17-red) ![High](https://img.shields.io/badge/high-334-orange) ![Medium](https://img.shields.io/badge/medium-1209-yellow) ![Low](https://img.shields.io/badge/low-30988-green)
+![Plugins](https://img.shields.io/badge/plugins-34542-brightgreen) ![Scanned](https://img.shields.io/badge/scanned-32946-blue) ![Critical](https://img.shields.io/badge/critical-17-red) ![High](https://img.shields.io/badge/high-341-orange) ![Medium](https://img.shields.io/badge/medium-1209-yellow) ![Low](https://img.shields.io/badge/low-31379-green)
 
-**Scan date: 2026-11-15** · 33754 plugins indexed · 32548 scanned (96%)
+**Scan date: 2026-11-15** · 34542 plugins indexed · 32946 scanned (95%)
 
 ## Latest Full Scan
 
 | Level | Count |
 |---|---|
 | 🔴 Critical | 17 |
-| 🟠 High | 334 |
+| 🟠 High | 341 |
 | 🟡 Medium | 1209 |
-| 🟢 Low | 30988 |
-| ⏳ Pending | 1206 |
+| 🟢 Low | 31379 |
+| ⏳ Pending | 1596 |
 
 ## 🔴 Critical Risk — 17 plugins
 
 | Plugin | Stars | Hits |
 |---|---|---|
 | [DeepSeekHarnessRemoteGateway](https://www.dsh.so/artifact/deepseekharnessremotegateway/) | 27 | 5 warning · 15 info |
-| [dsh-agnes-studio](https://www.dsh.so/artifact/dsh-agnes-studio/) | 26 | 3 critical · 1 warning · 6 info |
+| [dsh-agnes-studio](https://www.dsh.so/artifact/dsh-agnes-studio/) | 27 | 3 critical · 1 warning · 6 info |
 | [phone-tunnel-pool](https://www.dsh.so/artifact/phone-tunnel-pool/) | 7 | 16 warning · 30 info |
 | [dsh-plugin-manager](https://www.dsh.so/artifact/dsh-plugin-manager/) | 2 | 9 warning · 6 info |
-| [dsh-lan-access](https://www.dsh.so/artifact/dsh-lan-access-3/) | 2 | 6 warning · 17 info |
+| [dsh-lan-access](https://www.dsh.so/artifact/dsh-lan-access-3/) | 2 | 7 warning · 15 info |
 | [@HAN102300/dsh-opencode-free](https://www.dsh.so/artifact/dsh-opencode-free-3/) | 2 | 1 critical · 1 warning · 4 info |
 | [DSH-Desktop-Huacai](https://www.dsh.so/artifact/dsh-desktop-huacai/) | 1 | 12 warning · 24 info |
 | [@likhonmain/voice-input](https://www.dsh.so/artifact/voice-input/) | 1 | 6 warning · 14 info |
@@ -40,20 +40,20 @@
 | [@Guuu16/dsh-remote](https://www.dsh.so/artifact/dsh-remote-13/) | 0 | 5 warning · 27 info |
 | [@AlannerFranklin/dsh-relay-isolation](https://www.dsh.so/artifact/dsh-relay-isolation/) | 0 | 2 warning · 4 info |
 
-## 🟠 High Risk — 334 plugins (Top 20)
+## 🟠 High Risk — 341 plugins (Top 20)
 
 | Plugin | Stars | Hits |
 |---|---|---|
 | [engram](https://www.dsh.so/artifact/engram/) | 1479 | 1 critical · 1 warning · 8 info |
 | [PiDeck](https://www.dsh.so/artifact/pideck/) | 1212 | clean |
-| [agentguard](https://www.dsh.so/artifact/agentguard/) | 494 | 2 critical · 1 info |
+| [agentguard](https://www.dsh.so/artifact/agentguard/) | 495 | 2 critical · 1 info |
 | [dsh-work](https://www.dsh.so/artifact/dsh-work/) | 493 | 2 info |
 | [deepseek-harness-desktop-app](https://www.dsh.so/artifact/deepseek-harness-desktop-app/) | 493 | 2 info |
 | [claude-paper](https://www.dsh.so/artifact/claude-paper/) | 359 | 5 warning · 2 info |
 | [CreatPPT](https://www.dsh.so/artifact/creatppt/) | 188 | 1 warning · 7 info |
 | [MakoCode](https://www.dsh.so/artifact/makocode/) | 158 | 22 warning · 25 info |
 | [bibigpt-skill](https://www.dsh.so/artifact/bibigpt-skill/) | 141 | 1 warning |
-| [dsh-pentester](https://www.dsh.so/artifact/dsh-pentester/) | 100 | 5 critical · 3 info |
+| [dsh-pentester](https://www.dsh.so/artifact/dsh-pentester/) | 102 | 5 critical · 3 info |
 | [dsh-raw-html-v2](https://www.dsh.so/artifact/dsh-raw-html-v2/) | 94 | 1 critical · 4 warning · 5 info |
 | [deepseek-harness-fnos](https://www.dsh.so/artifact/deepseek-harness-fnos/) | 89 | 1 critical · 12 warning · 20 info |
 | [dsh-balance-plugin](https://www.dsh.so/artifact/dsh-balance-plugin/) | 64 | 1 critical · 2 warning · 5 info |
@@ -69,32 +69,32 @@
 
 1209 plugins with moderate findings. Full list: [reports/full/2026-11-15.md](./reports/full/2026-11-15.md)
 
-## 🟢 Low Risk — 30988 plugins
+## 🟢 Low Risk — 31379 plugins
 
-30988 plugins with no significant findings. Full list: [reports/full/2026-11-15.md](./reports/full/2026-11-15.md)
+31379 plugins with no significant findings. Full list: [reports/full/2026-11-15.md](./reports/full/2026-11-15.md)
 
 ## Today's Changes vs Yesterday
 
 - Critical-risk plugins: 16
-- High-risk plugins: 267
-- Medium-risk plugins: 1104
-- Tier caliber: the effective tier (a dynamic-audit conclusion is authoritative where present; otherwise the static scan tier) — 2135 dynamic conclusions in force (1259 raised / 175 lowered).
+- High-risk plugins: 274
+- Medium-risk plugins: 1102
+- Tier caliber: the effective tier (a dynamic-audit conclusion is authoritative where present; otherwise the static scan tier) — 2133 dynamic conclusions in force (1260 raised / 171 lowered).
 
 ## 7-Day Trend
 
 | Date | Critical | High | Medium | Low |
 |---|---|---|---|---|
-| 2026-11-15 | 17 | 334 | 1209 | 30988 |
+| 2026-11-15 | 17 | 341 | 1209 | 31379 |
 
 ## Report Archive
 
 - 📦 Full scan list (by category): [reports/full/](./reports/full/) — latest: [2026-11-15.md](./reports/full/2026-11-15.md), categories: [by-category.md](./reports/full/by-category.md)
 - 📅 Daily reports: [reports/daily/](./reports/daily/) — latest: [2026-11-15.md](./reports/daily/2026-11-15.md)
-- 🗓️ Weekly reports: [reports/weekly/](./reports/weekly/) — this week: [2026-W46.md](./reports/weekly/2026-W46.md)
+- 🗓️ Weekly reports: [reports/weekly/](./reports/weekly/) — this week: [2026-W47.md](./reports/weekly/2026-W47.md)
 
 ## About dsh.so
 
-**dsh.so** is the DSH plugin registry — 33754 plugins, each verified against the GitHub API and scored across **Verification / Security / Health / Trust**.
+**dsh.so** is the DSH plugin registry — 34542 plugins, each verified against the GitHub API and scored across **Verification / Security / Health / Trust**.
 
 👉 [Browse all plugins](https://www.dsh.so/artifacts/) · [Security audit](https://www.dsh.so/security/) · [Scan report](https://www.dsh.so/security-report/) · [GitHub](https://github.com/ihuajiu/dsh.so)
 
