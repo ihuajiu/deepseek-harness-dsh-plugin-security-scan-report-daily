@@ -4,21 +4,21 @@
 
 [English](./README.md)
 
-![Plugins](https://img.shields.io/badge/plugins-37057-brightgreen) ![Scanned](https://img.shields.io/badge/scanned-34862-blue) ![Critical](https://img.shields.io/badge/critical-17-red) ![High](https://img.shields.io/badge/high-337-orange) ![Medium](https://img.shields.io/badge/medium-1272-yellow) ![Low](https://img.shields.io/badge/low-33236-green)
+![Plugins](https://img.shields.io/badge/plugins-37068-brightgreen) ![Scanned](https://img.shields.io/badge/scanned-36011-blue) ![Critical](https://img.shields.io/badge/critical-16-red) ![High](https://img.shields.io/badge/high-335-orange) ![Medium](https://img.shields.io/badge/medium-1250-yellow) ![Low](https://img.shields.io/badge/low-34410-green)
 
-**扫描日期：2026-11-22** · 收录 37057 个插件 · 已扫描 34862（94%）
+**扫描日期：2026-11-25** · 收录 37068 个插件 · 已扫描 36011（97%）
 
 ## 最新全量扫描
 
 | 等级 | 数量 |
 |---|---|
-| 🔴 Critical 严重 | 17 |
-| 🟠 High 高风险 | 337 |
-| 🟡 Medium 中风险 | 1272 |
-| 🟢 Low 低风险 | 33236 |
-| ⏳ Pending 待扫描 | 2195 |
+| 🔴 Critical 严重 | 16 |
+| 🟠 High 高风险 | 335 |
+| 🟡 Medium 中风险 | 1250 |
+| 🟢 Low 低风险 | 34410 |
+| ⏳ Pending 待扫描 | 1057 |
 
-## 🔴 严重风险 — 17 个
+## 🔴 严重风险 — 16 个
 
 | 插件 | 星级 | 命中 |
 |---|---|---|
@@ -26,7 +26,6 @@
 | [DeepSeekHarnessRemoteGateway](https://www.dsh.so/artifact/deepseekharnessremotegateway/) | 27 | 5 warning · 15 info |
 | [phone-tunnel-pool](https://www.dsh.so/artifact/phone-tunnel-pool/) | 7 | 16 warning · 30 info |
 | [dsh-plugin-manager](https://www.dsh.so/artifact/dsh-plugin-manager/) | 2 | 9 warning · 6 info |
-| [dsh-remote-file-system](https://www.dsh.so/artifact/dsh-remote-file-system/) | 2 | 2 critical · 4 warning |
 | [@HAN102300/dsh-opencode-free](https://www.dsh.so/artifact/dsh-opencode-free-3/) | 2 | 1 critical · 1 warning · 4 info |
 | [DSH-Desktop-Huacai](https://www.dsh.so/artifact/dsh-desktop-huacai/) | 1 | 12 warning · 24 info |
 | [@likhonmain/voice-input](https://www.dsh.so/artifact/voice-input/) | 1 | 6 warning · 14 info |
@@ -40,7 +39,7 @@
 | [@Guuu16/dsh-remote](https://www.dsh.so/artifact/dsh-remote-13/) | 0 | 5 warning · 27 info |
 | [@AlannerFranklin/dsh-relay-isolation](https://www.dsh.so/artifact/dsh-relay-isolation/) | 0 | 2 warning · 4 info |
 
-## 🟠 高风险 — 337 个（Top 20）
+## 🟠 高风险 — 335 个（Top 20）
 
 | 插件 | 星级 | 命中 |
 |---|---|---|
@@ -65,36 +64,36 @@
 | [dsh-science](https://www.dsh.so/artifact/dsh-science/) | 53 | 2 critical · 3 warning · 8 info |
 | [dsh-free-models-hub](https://www.dsh.so/artifact/dsh-free-models-hub/) | 40 | 5 warning · 14 info |
 
-## 🟡 中风险 — 1272 个
+## 🟡 中风险 — 1250 个
 
-共 1272 个插件存在中等级别发现（完整清单见 [reports/full/2026-11-22.md](./reports/full/2026-11-22.md)）。
+共 1250 个插件存在中等级别发现（完整清单见 [reports/full/2026-11-25.md](./reports/full/2026-11-25.md)）。
 
-## 🟢 低风险 — 33236 个
+## 🟢 低风险 — 34410 个
 
-共 33236 个插件未发现明显风险（完整清单见 [reports/full/2026-11-22.md](./reports/full/2026-11-22.md)）。
+共 34410 个插件未发现明显风险（完整清单见 [reports/full/2026-11-25.md](./reports/full/2026-11-25.md)）。
 
 ## 今日变化（对比昨日）
 
-- 严重风险：16
-- 高风险：264
-- 中风险：1101
-- 口径：生效档（有动态审计结论时以动态结论为准，可升可降；无结论沿用静态扫描档）—— 动态结论生效 2163 条（上调 1252 / 下调 205）
+- 严重风险：15
+- 高风险：260
+- 中风险：1086
+- 口径：生效档（有动态审计结论时以动态结论为准，可升可降；无结论沿用静态扫描档）—— 动态结论生效 2140 条（上调 1226 / 下调 212）
 
 ## 最近 7 天趋势
 
 | 日期 | Critical | High | Medium | Low |
 |---|---|---|---|---|
-| 2026-11-22 | 17 | 337 | 1272 | 33236 |
+| 2026-11-25 | 16 | 335 | 1250 | 34410 |
 
 ## 报告档案
 
-- 📦 全量扫描（含按功能分类）：[reports/full/](./reports/full/) — 最新：[2026-11-22.md](./reports/full/2026-11-22.md)，分类：[by-category.md](./reports/full/by-category.md)
-- 📅 每日报告：[reports/daily/](./reports/daily/) — 最新：[2026-11-22.md](./reports/daily/2026-11-22.md)
+- 📦 全量扫描（含按功能分类）：[reports/full/](./reports/full/) — 最新：[2026-11-25.md](./reports/full/2026-11-25.md)，分类：[by-category.md](./reports/full/by-category.md)
+- 📅 每日报告：[reports/daily/](./reports/daily/) — 最新：[2026-11-25.md](./reports/daily/2026-11-25.md)
 - 🗓️ 每周报告：[reports/weekly/](./reports/weekly/) — 本周：[2026-W48.md](./reports/weekly/2026-W48.md)
 
 ## 关于 dsh.so
 
-**dsh.so** 是 DSH 插件注册中心，收录 37057 个插件，每一条都通过 GitHub API 验证真实存在，并从验证 / 安全 / 健康 / 信任四个维度评估。
+**dsh.so** 是 DSH 插件注册中心，收录 37068 个插件，每一条都通过 GitHub API 验证真实存在，并从验证 / 安全 / 健康 / 信任四个维度评估。
 
 👉 [浏览全部插件](https://www.dsh.so/artifacts/) · [安全审计](https://www.dsh.so/security/) · [扫描报告](https://www.dsh.so/security-report/) · [GitHub](https://github.com/ihuajiu/dsh.so)
 
