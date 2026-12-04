@@ -4,9 +4,9 @@
 
 [中文版 (Chinese)](./README.zh-CN.md)
 
-![Plugins](https://img.shields.io/badge/plugins-38695-brightgreen) ![Scanned](https://img.shields.io/badge/scanned-37509-blue) ![Critical](https://img.shields.io/badge/critical-15-red) ![High](https://img.shields.io/badge/high-329-orange) ![Medium](https://img.shields.io/badge/medium-1227-yellow) ![Low](https://img.shields.io/badge/low-35938-green)
+![Plugins](https://img.shields.io/badge/plugins-38848-brightgreen) ![Scanned](https://img.shields.io/badge/scanned-37509-blue) ![Critical](https://img.shields.io/badge/critical-15-red) ![High](https://img.shields.io/badge/high-329-orange) ![Medium](https://img.shields.io/badge/medium-1227-yellow) ![Low](https://img.shields.io/badge/low-35938-green)
 
-**Scan date: 2026-12-04** · 38695 plugins indexed · 37509 scanned (97%)
+**Scan date: 2026-12-04** · 38848 plugins indexed · 37509 scanned (97%)
 
 ## Latest Full Scan
 
@@ -16,7 +16,7 @@
 | 🟠 High | 329 |
 | 🟡 Medium | 1227 |
 | 🟢 Low | 35938 |
-| ⏳ Pending | 1186 |
+| ⏳ Pending | 1339 |
 
 ## 🔴 Critical Risk — 15 plugins
 
@@ -47,7 +47,7 @@
 | [dsh-work](https://www.dsh.so/artifact/dsh-work/) | 495 | 2 info |
 | [deepseek-harness-desktop-app](https://www.dsh.so/artifact/deepseek-harness-desktop-app/) | 495 | 2 info |
 | [claude-paper](https://www.dsh.so/artifact/claude-paper/) | 360 | 5 warning · 2 info |
-| [@realMisakaMikoto/dsh-purge](https://www.dsh.so/artifact/dsh-purge-3/) | 220 | 5 warning · 9 info |
+| [@realMisakaMikoto/dsh-purge](https://www.dsh.so/artifact/dsh-purge-3/) | 238 | 5 warning · 9 info |
 | [CreatPPT](https://www.dsh.so/artifact/creatppt/) | 195 | 1 warning · 7 info |
 | [MakoCode](https://www.dsh.so/artifact/makocode/) | 156 | 22 warning · 25 info |
 | [bibigpt-skill](https://www.dsh.so/artifact/bibigpt-skill/) | 148 | 1 warning |
@@ -75,8 +75,8 @@
 
 - Critical-risk plugins: 14
 - High-risk plugins: 255
-- Medium-risk plugins: 1092
-- Tier caliber: the effective tier (a dynamic-audit conclusion is authoritative where present; otherwise the static scan tier) — 2143 dynamic conclusions in force (1223 raised / 220 lowered).
+- Medium-risk plugins: 1091
+- Tier caliber: the effective tier (a dynamic-audit conclusion is authoritative where present; otherwise the static scan tier) — 2142 dynamic conclusions in force (1222 raised / 220 lowered).
 
 ## 7-Day Trend
 
@@ -92,7 +92,7 @@
 
 ## About dsh.so
 
-**dsh.so** is the DSH plugin registry — 38695 plugins, each verified against the GitHub API and scored across **Verification / Security / Health / Trust**.
+**dsh.so** is the DSH plugin registry — 38848 plugins, each verified against the GitHub API and scored across **Verification / Security / Health / Trust**.
 
 👉 [Browse all plugins](https://www.dsh.so/artifacts/) · [Security audit](https://www.dsh.so/security/) · [Scan report](https://www.dsh.so/security-report/) · [GitHub](https://github.com/ihuajiu/dsh.so)
 
