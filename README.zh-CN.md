@@ -4,9 +4,9 @@
 
 [English](./README.md)
 
-![Plugins](https://img.shields.io/badge/plugins-44649-brightgreen) ![Scanned](https://img.shields.io/badge/scanned-42905-blue) ![Critical](https://img.shields.io/badge/critical-15-red) ![High](https://img.shields.io/badge/high-355-orange) ![Medium](https://img.shields.io/badge/medium-1224-yellow) ![Low](https://img.shields.io/badge/low-41311-green)
+![Plugins](https://img.shields.io/badge/plugins-44904-brightgreen) ![Scanned](https://img.shields.io/badge/scanned-42905-blue) ![Critical](https://img.shields.io/badge/critical-15-red) ![High](https://img.shields.io/badge/high-355-orange) ![Medium](https://img.shields.io/badge/medium-1224-yellow) ![Low](https://img.shields.io/badge/low-41311-green)
 
-**扫描日期：2026-12-22** · 收录 44649 个插件 · 已扫描 42905（96%）
+**扫描日期：2026-12-23** · 收录 44904 个插件 · 已扫描 42905（96%）
 
 ## 最新全量扫描
 
@@ -16,7 +16,7 @@
 | 🟠 High 高风险 | 355 |
 | 🟡 Medium 中风险 | 1224 |
 | 🟢 Low 低风险 | 41311 |
-| ⏳ Pending 待扫描 | 1744 |
+| ⏳ Pending 待扫描 | 1999 |
 
 ## 🔴 严重风险 — 15 个
 
@@ -45,14 +45,14 @@
 | [dsh-tavern](https://www.dsh.so/artifact/dsh-tavern-2/) | 2059 | clean |
 | [@c1overzz/dsh-bili-scroll](https://www.dsh.so/artifact/dsh-bili-scroll/) | 1532 | 7 warning · 16 info |
 | [engram](https://www.dsh.so/artifact/engram/) | 1506 | 1 critical · 1 warning · 8 info |
-| [PiDeck](https://www.dsh.so/artifact/pideck/) | 1293 | clean |
+| [PiDeck](https://www.dsh.so/artifact/pideck/) | 1297 | clean |
 | [dsh-work](https://www.dsh.so/artifact/dsh-work/) | 495 | 2 info |
 | [deepseek-harness-desktop-app](https://www.dsh.so/artifact/deepseek-harness-desktop-app/) | 495 | 2 info |
 | [claude-paper](https://www.dsh.so/artifact/claude-paper/) | 361 | 5 warning · 2 info |
-| [@realMisakaMikoto/dsh-purge](https://www.dsh.so/artifact/dsh-purge-3/) | 310 | 5 warning · 9 info |
+| [@realMisakaMikoto/dsh-purge](https://www.dsh.so/artifact/dsh-purge-3/) | 313 | 5 warning · 9 info |
 | [argo](https://www.dsh.so/artifact/argo/) | 297 | clean |
 | [CreatPPT](https://www.dsh.so/artifact/creatppt/) | 200 | 1 warning · 7 info |
-| [@Yuuyuko-uu/dsh-qq-bridge](https://www.dsh.so/artifact/dsh-qq-bridge-6/) | 197 | 11 warning · 28 info |
+| [@Yuuyuko-uu/dsh-qq-bridge](https://www.dsh.so/artifact/dsh-qq-bridge-6/) | 198 | 11 warning · 28 info |
 | [bibigpt-skill](https://www.dsh.so/artifact/bibigpt-skill/) | 157 | 1 warning |
 | [MakoCode](https://www.dsh.so/artifact/makocode/) | 157 | 22 warning · 25 info |
 | [dsh-raw-html-v2](https://www.dsh.so/artifact/dsh-raw-html-v2/) | 102 | 1 critical · 4 warning · 5 info |
@@ -65,11 +65,11 @@
 
 ## 🟡 中风险 — 1224 个
 
-共 1224 个插件存在中等级别发现（完整清单见 [reports/full/2026-12-22.md](./reports/full/2026-12-22.md)）。
+共 1224 个插件存在中等级别发现（完整清单见 [reports/full/2026-12-23.md](./reports/full/2026-12-23.md)）。
 
 ## 🟢 低风险 — 41311 个
 
-共 41311 个插件未发现明显风险（完整清单见 [reports/full/2026-12-22.md](./reports/full/2026-12-22.md)）。
+共 41311 个插件未发现明显风险（完整清单见 [reports/full/2026-12-23.md](./reports/full/2026-12-23.md)）。
 
 ## 今日变化（对比昨日）
 
@@ -82,17 +82,17 @@
 
 | 日期 | Critical | High | Medium | Low |
 |---|---|---|---|---|
-| 2026-12-22 | 15 | 355 | 1224 | 41311 |
+| 2026-12-23 | 15 | 355 | 1224 | 41311 |
 
 ## 报告档案
 
-- 📦 全量扫描（含按功能分类）：[reports/full/](./reports/full/) — 最新：[2026-12-22.md](./reports/full/2026-12-22.md)，分类：[by-category.md](./reports/full/by-category.md)
-- 📅 每日报告：[reports/daily/](./reports/daily/) — 最新：[2026-12-22.md](./reports/daily/2026-12-22.md)
+- 📦 全量扫描（含按功能分类）：[reports/full/](./reports/full/) — 最新：[2026-12-23.md](./reports/full/2026-12-23.md)，分类：[by-category.md](./reports/full/by-category.md)
+- 📅 每日报告：[reports/daily/](./reports/daily/) — 最新：[2026-12-23.md](./reports/daily/2026-12-23.md)
 - 🗓️ 每周报告：[reports/weekly/](./reports/weekly/) — 最新周报（每周一发布）：[2026-W51.md](./reports/weekly/2026-W51.md)
 
 ## 关于 dsh.so
 
-**dsh.so** 是 DSH 插件注册中心，收录 44649 个插件，每一条都通过 GitHub API 验证真实存在，并从验证 / 安全 / 健康 / 信任四个维度评估。
+**dsh.so** 是 DSH 插件注册中心，收录 44904 个插件，每一条都通过 GitHub API 验证真实存在，并从验证 / 安全 / 健康 / 信任四个维度评估。
 
 👉 [浏览全部插件](https://www.dsh.so/artifacts/) · [安全审计](https://www.dsh.so/security/) · [扫描报告](https://www.dsh.so/security-report/) · [GitHub](https://github.com/ihuajiu/dsh.so)
 
