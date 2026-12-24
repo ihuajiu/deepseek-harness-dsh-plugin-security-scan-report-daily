@@ -4,9 +4,9 @@
 
 [中文版 (Chinese)](./README.zh-CN.md)
 
-![Plugins](https://img.shields.io/badge/plugins-44904-brightgreen) ![Scanned](https://img.shields.io/badge/scanned-42905-blue) ![Critical](https://img.shields.io/badge/critical-15-red) ![High](https://img.shields.io/badge/high-355-orange) ![Medium](https://img.shields.io/badge/medium-1224-yellow) ![Low](https://img.shields.io/badge/low-41311-green)
+![Plugins](https://img.shields.io/badge/plugins-45027-brightgreen) ![Scanned](https://img.shields.io/badge/scanned-42906-blue) ![Critical](https://img.shields.io/badge/critical-15-red) ![High](https://img.shields.io/badge/high-355-orange) ![Medium](https://img.shields.io/badge/medium-1224-yellow) ![Low](https://img.shields.io/badge/low-41312-green)
 
-**Scan date: 2026-12-23** · 44904 plugins indexed · 42905 scanned (96%)
+**Scan date: 2026-12-24** · 45027 plugins indexed · 42906 scanned (95%)
 
 ## Latest Full Scan
 
@@ -15,8 +15,8 @@
 | 🔴 Critical | 15 |
 | 🟠 High | 355 |
 | 🟡 Medium | 1224 |
-| 🟢 Low | 41311 |
-| ⏳ Pending | 1999 |
+| 🟢 Low | 41312 |
+| ⏳ Pending | 2121 |
 
 ## 🔴 Critical Risk — 15 plugins
 
@@ -42,7 +42,7 @@
 
 | Plugin | Stars | Hits |
 |---|---|---|
-| [dsh-tavern](https://www.dsh.so/artifact/dsh-tavern-2/) | 2059 | clean |
+| [dsh-tavern](https://www.dsh.so/artifact/dsh-tavern-2/) | 2075 | clean |
 | [@c1overzz/dsh-bili-scroll](https://www.dsh.so/artifact/dsh-bili-scroll/) | 1532 | 7 warning · 16 info |
 | [engram](https://www.dsh.so/artifact/engram/) | 1506 | 1 critical · 1 warning · 8 info |
 | [PiDeck](https://www.dsh.so/artifact/pideck/) | 1297 | clean |
@@ -65,34 +65,34 @@
 
 ## 🟡 Medium Risk — 1224 plugins
 
-1224 plugins with moderate findings. Full list: [reports/full/2026-12-23.md](./reports/full/2026-12-23.md)
+1224 plugins with moderate findings. Full list: [reports/full/2026-12-24.md](./reports/full/2026-12-24.md)
 
-## 🟢 Low Risk — 41311 plugins
+## 🟢 Low Risk — 41312 plugins
 
-41311 plugins with no significant findings. Full list: [reports/full/2026-12-23.md](./reports/full/2026-12-23.md)
+41312 plugins with no significant findings. Full list: [reports/full/2026-12-24.md](./reports/full/2026-12-24.md)
 
 ## Today's Changes vs Yesterday
 
-- Critical-risk plugins: 13
-- High-risk plugins: 280
-- Medium-risk plugins: 1083
-- Tier caliber: the effective tier (a dynamic-audit conclusion is authoritative where present; otherwise the static scan tier) — 2171 dynamic conclusions in force (1208 raised / 240 lowered).
+- Critical-risk plugins: 6
+- High-risk plugins: 105
+- Medium-risk plugins: 441
+- Tier caliber: the effective tier (a dynamic-audit conclusion is authoritative where present; otherwise the static scan tier) — 888 dynamic conclusions in force (493 raised / 86 lowered).
 
 ## 7-Day Trend
 
 | Date | Critical | High | Medium | Low |
 |---|---|---|---|---|
-| 2026-12-23 | 15 | 355 | 1224 | 41311 |
+| 2026-12-24 | 15 | 355 | 1224 | 41312 |
 
 ## Report Archive
 
-- 📦 Full scan list (by category): [reports/full/](./reports/full/) — latest: [2026-12-23.md](./reports/full/2026-12-23.md), categories: [by-category.md](./reports/full/by-category.md)
-- 📅 Daily reports: [reports/daily/](./reports/daily/) — latest: [2026-12-23.md](./reports/daily/2026-12-23.md)
+- 📦 Full scan list (by category): [reports/full/](./reports/full/) — latest: [2026-12-24.md](./reports/full/2026-12-24.md), categories: [by-category.md](./reports/full/by-category.md)
+- 📅 Daily reports: [reports/daily/](./reports/daily/) — latest: [2026-12-24.md](./reports/daily/2026-12-24.md)
 - 🗓️ Weekly reports: [reports/weekly/](./reports/weekly/) — latest weekly (published Mondays): [2026-W51.md](./reports/weekly/2026-W51.md)
 
 ## About dsh.so
 
-**dsh.so** is the DSH plugin registry — 44904 plugins, each verified against the GitHub API and scored across **Verification / Security / Health / Trust**.
+**dsh.so** is the DSH plugin registry — 45027 plugins, each verified against the GitHub API and scored across **Verification / Security / Health / Trust**.
 
 👉 [Browse all plugins](https://www.dsh.so/artifacts/) · [Security audit](https://www.dsh.so/security/) · [Scan report](https://www.dsh.so/security-report/) · [GitHub](https://github.com/ihuajiu/dsh.so)
 
