@@ -1,6 +1,6 @@
-# 全量扫描清单（按功能分类）— 2026-12-25
+# 全量扫描清单（按功能分类）— 2026-12-26
 
-> dsh.so 插件生态静态安全扫描 · 收录 45052 · 已扫描 42907
+> dsh.so 插件生态静态安全扫描 · 收录 45054 · 已扫描 42907
 
 ## ai — 10049 个
 
@@ -10056,7 +10056,7 @@
 | [@zyvrel/dsh-prompt-optimizer](https://www.dsh.so/artifact/zyvrel-dsh-prompt-optimizer/) | 0 | unknown | — |
 | [@Ginorva/memledger](https://www.dsh.so/artifact/ginorva-memledger/) | 0 | unknown | — |
 
-## developer — 9597 个
+## developer — 9598 个
 
 | 插件 | 星级 | 风险 | 命中 |
 |---|---|---|---|
@@ -19656,6 +19656,7 @@
 | [@B3DDD/dsh-hide-useless-conversations](https://www.dsh.so/artifact/b3ddd-dsh-hide-useless-conversations/) | 0 | unknown | — |
 | [@ggyqjm/dsh-pcb-layout-sandbox](https://www.dsh.so/artifact/ggyqjm-dsh-pcb-layout-sandbox/) | 0 | unknown | — |
 | [@Ginorva/dsh-inline-ask](https://www.dsh.so/artifact/ginorva-dsh-inline-ask/) | 0 | unknown | — |
+| [@ymtao0908-lgtm/dsh-net-boost](https://www.dsh.so/artifact/ymtao0908-lgtm-dsh-net-boost/) | 0 | unknown | — |
 | [@Ginorva/memledger](https://www.dsh.so/artifact/ginorva-memledger/) | 0 | unknown | — |
 
 ## interface — 9561 个
@@ -29224,7 +29225,7 @@
 | [@ouyang_linux/dsh-flow-atlas](https://www.dsh.so/artifact/ouyang-linux-dsh-flow-atlas/) | 0 | unknown | — |
 | [@zhangjingpei/dsh-workspace-expander](https://www.dsh.so/artifact/zhangjingpei-dsh-workspace-expander/) | 0 | unknown | — |
 
-## desktop — 8376 个
+## desktop — 8377 个
 
 | 插件 | 星级 | 风险 | 命中 |
 |---|---|---|---|
@@ -37604,6 +37605,7 @@
 | [@12lai12/dsh-bulk-session-delete](https://www.dsh.so/artifact/12lai12-dsh-bulk-session-delete/) | 0 | unknown | — |
 | [@ouyang_linux/dsh-flow-atlas](https://www.dsh.so/artifact/ouyang-linux-dsh-flow-atlas/) | 0 | unknown | — |
 | [@zhangjingpei/dsh-workspace-expander](https://www.dsh.so/artifact/zhangjingpei-dsh-workspace-expander/) | 0 | unknown | — |
+| [@ymtao0908-lgtm/dsh-net-boost](https://www.dsh.so/artifact/ymtao0908-lgtm-dsh-net-boost/) | 0 | unknown | — |
 
 ## knowledge — 7124 个
 
@@ -55284,7 +55286,7 @@
 | [@ouyang_linux/dsh-flow-atlas](https://www.dsh.so/artifact/ouyang-linux-dsh-flow-atlas/) | 0 | unknown | — |
 | [@ccwsq/dsh-plugin-task-complete-reminder](https://www.dsh.so/artifact/ccwsq-dsh-plugin-task-complete-reminder/) | 0 | unknown | — |
 
-## Data exfiltration — 4647 个
+## Data exfiltration — 4648 个
 
 | 插件 | 星级 | 风险 | 命中 |
 |---|---|---|---|
@@ -59933,6 +59935,7 @@
 | [@x-pay-lab-limited/XPay-DeepSeek-Plugin](https://www.dsh.so/artifact/x-pay-lab-limited-xpay-deepseek-plugin/) | 0 | unknown | — |
 | [@XiaoWang-2006/dsh-token-monitor](https://www.dsh.so/artifact/xiaowang-2006-dsh-token-monitor/) | 0 | unknown | — |
 | [@krotname/dsh-opencode-go-usage](https://www.dsh.so/artifact/krotname-dsh-opencode-go-usage/) | 0 | unknown | — |
+| [@ymtao0908-lgtm/dsh-net-boost](https://www.dsh.so/artifact/ymtao0908-lgtm-dsh-net-boost/) | 0 | unknown | — |
 | [@rockyft/dsh-ami-bundle](https://www.dsh.so/artifact/dsh-ami-bundle/) | 0 | unknown | — |
 | [@wowguoqing/dsh-proxy-switch](https://www.dsh.so/artifact/wowguoqing-dsh-proxy-switch/) | 0 | unknown | — |
 
@@ -88398,7 +88401,7 @@
 | [@Salixialu/dsh-cross-profile](https://www.dsh.so/artifact/salixialu-dsh-cross-profile/) | 0 | unknown | — |
 | [@XTA007/dsh-ai-plugin-manager](https://www.dsh.so/artifact/xta007-dsh-ai-plugin-manager/) | 0 | unknown | — |
 
-## uncategorized — 489 个
+## uncategorized — 490 个
 
 | 插件 | 星级 | 风险 | 命中 |
 |---|---|---|---|
@@ -88890,6 +88893,7 @@
 | [@Sqy24/dsh-usage-monitor](https://www.dsh.so/artifact/sqy24-dsh-usage-monitor/) | 0 | unknown | — |
 | [@DAIpotato252/dsh-dev-kickoff](https://www.dsh.so/artifact/daipotato252-dsh-dev-kickoff/) | 0 | unknown | — |
 | [@BassYes/dsh-vercel-gateway](https://www.dsh.so/artifact/bassyes-dsh-vercel-gateway/) | 0 | unknown | — |
+| [@Mace778/dsh-light-sense](https://www.dsh.so/artifact/mace778-dsh-light-sense/) | 0 | unknown | — |
 | [@wowguoqing/dsh-plugin-remover](https://www.dsh.so/artifact/wowguoqing-dsh-plugin-remover/) | 0 | unknown | — |
 
 ---
