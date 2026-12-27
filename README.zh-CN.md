@@ -6,7 +6,7 @@
 
 ![Plugins](https://img.shields.io/badge/plugins-45054-brightgreen) ![Scanned](https://img.shields.io/badge/scanned-42907-blue) ![Critical](https://img.shields.io/badge/critical-15-red) ![High](https://img.shields.io/badge/high-330-orange) ![Medium](https://img.shields.io/badge/medium-1234-yellow) ![Low](https://img.shields.io/badge/low-41328-green)
 
-**扫描日期：2026-12-26** · 收录 45054 个插件 · 已扫描 42907（95%）
+**扫描日期：2026-12-27** · 收录 45054 个插件 · 已扫描 42907（95%）
 
 ## 最新全量扫描
 
@@ -65,11 +65,11 @@
 
 ## 🟡 中风险 — 1234 个
 
-共 1234 个插件存在中等级别发现（完整清单见 [reports/full/2026-12-26.md](./reports/full/2026-12-26.md)）。
+共 1234 个插件存在中等级别发现（完整清单见 [reports/full/2026-12-27.md](./reports/full/2026-12-27.md)）。
 
 ## 🟢 低风险 — 41328 个
 
-共 41328 个插件未发现明显风险（完整清单见 [reports/full/2026-12-26.md](./reports/full/2026-12-26.md)）。
+共 41328 个插件未发现明显风险（完整清单见 [reports/full/2026-12-27.md](./reports/full/2026-12-27.md)）。
 
 ## 今日变化（对比昨日）
 
@@ -82,12 +82,12 @@
 
 | 日期 | Critical | High | Medium | Low |
 |---|---|---|---|---|
-| 2026-12-26 | 15 | 330 | 1234 | 41328 |
+| 2026-12-27 | 15 | 330 | 1234 | 41328 |
 
 ## 报告档案
 
-- 📦 全量扫描（含按功能分类）：[reports/full/](./reports/full/) — 最新：[2026-12-26.md](./reports/full/2026-12-26.md)，分类：[by-category.md](./reports/full/by-category.md)
-- 📅 每日报告：[reports/daily/](./reports/daily/) — 最新：[2026-12-26.md](./reports/daily/2026-12-26.md)
+- 📦 全量扫描（含按功能分类）：[reports/full/](./reports/full/) — 最新：[2026-12-27.md](./reports/full/2026-12-27.md)，分类：[by-category.md](./reports/full/by-category.md)
+- 📅 每日报告：[reports/daily/](./reports/daily/) — 最新：[2026-12-27.md](./reports/daily/2026-12-27.md)
 - 🗓️ 每周报告：[reports/weekly/](./reports/weekly/) — 最新周报（每周一发布）：[2026-W51.md](./reports/weekly/2026-W51.md)
 
 ## 关于 dsh.so
