@@ -6,7 +6,7 @@
 
 ![Plugins](https://img.shields.io/badge/plugins-45991-brightgreen) ![Scanned](https://img.shields.io/badge/scanned-42907-blue) ![Critical](https://img.shields.io/badge/critical-15-red) ![High](https://img.shields.io/badge/high-331-orange) ![Medium](https://img.shields.io/badge/medium-1228-yellow) ![Low](https://img.shields.io/badge/low-41333-green)
 
-**Scan date: 2026-12-28** · 45991 plugins indexed · 42907 scanned (93%)
+**Scan date: 2026-12-29** · 45991 plugins indexed · 42907 scanned (93%)
 
 ## Latest Full Scan
 
@@ -65,11 +65,11 @@
 
 ## 🟡 Medium Risk — 1228 plugins
 
-1228 plugins with moderate findings. Full list: [reports/full/2026-12-28.md](./reports/full/2026-12-28.md)
+1228 plugins with moderate findings. Full list: [reports/full/2026-12-29.md](./reports/full/2026-12-29.md)
 
 ## 🟢 Low Risk — 41333 plugins
 
-41333 plugins with no significant findings. Full list: [reports/full/2026-12-28.md](./reports/full/2026-12-28.md)
+41333 plugins with no significant findings. Full list: [reports/full/2026-12-29.md](./reports/full/2026-12-29.md)
 
 ## Today's Changes vs Yesterday
 
@@ -82,12 +82,12 @@
 
 | Date | Critical | High | Medium | Low |
 |---|---|---|---|---|
-| 2026-12-28 | 15 | 331 | 1228 | 41333 |
+| 2026-12-29 | 15 | 331 | 1228 | 41333 |
 
 ## Report Archive
 
-- 📦 Full scan list (by category): [reports/full/](./reports/full/) — latest: [2026-12-28.md](./reports/full/2026-12-28.md), categories: [by-category.md](./reports/full/by-category.md)
-- 📅 Daily reports: [reports/daily/](./reports/daily/) — latest: [2026-12-28.md](./reports/daily/2026-12-28.md)
+- 📦 Full scan list (by category): [reports/full/](./reports/full/) — latest: [2026-12-29.md](./reports/full/2026-12-29.md), categories: [by-category.md](./reports/full/by-category.md)
+- 📅 Daily reports: [reports/daily/](./reports/daily/) — latest: [2026-12-29.md](./reports/daily/2026-12-29.md)
 - 🗓️ Weekly reports: [reports/weekly/](./reports/weekly/) — latest weekly (published Mondays): [2026-W52.md](./reports/weekly/2026-W52.md)
 
 ## About dsh.so
