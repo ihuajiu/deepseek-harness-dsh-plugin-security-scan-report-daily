@@ -6,7 +6,7 @@
 
 ![Plugins](https://img.shields.io/badge/plugins-46014-brightgreen) ![Scanned](https://img.shields.io/badge/scanned-42907-blue) ![Critical](https://img.shields.io/badge/critical-15-red) ![High](https://img.shields.io/badge/high-331-orange) ![Medium](https://img.shields.io/badge/medium-1231-yellow) ![Low](https://img.shields.io/badge/low-41330-green)
 
-**Scan date: 2026-12-30** · 46014 plugins indexed · 42907 scanned (93%)
+**Scan date: 2026-12-31** · 46014 plugins indexed · 42907 scanned (93%)
 
 ## Latest Full Scan
 
@@ -65,29 +65,29 @@
 
 ## 🟡 Medium Risk — 1231 plugins
 
-1231 plugins with moderate findings. Full list: [reports/full/2026-12-30.md](./reports/full/2026-12-30.md)
+1231 plugins with moderate findings. Full list: [reports/full/2026-12-31.md](./reports/full/2026-12-31.md)
 
 ## 🟢 Low Risk — 41330 plugins
 
-41330 plugins with no significant findings. Full list: [reports/full/2026-12-30.md](./reports/full/2026-12-30.md)
+41330 plugins with no significant findings. Full list: [reports/full/2026-12-31.md](./reports/full/2026-12-31.md)
 
 ## Today's Changes vs Yesterday
 
 - Critical-risk plugins: 10
-- High-risk plugins: 220
-- Medium-risk plugins: 968
-- Tier caliber: the effective tier (a dynamic-audit conclusion is authoritative where present; otherwise the static scan tier) — 1951 dynamic conclusions in force (1064 raised / 243 lowered).
+- High-risk plugins: 218
+- Medium-risk plugins: 957
+- Tier caliber: the effective tier (a dynamic-audit conclusion is authoritative where present; otherwise the static scan tier) — 1935 dynamic conclusions in force (1054 raised / 240 lowered).
 
 ## 7-Day Trend
 
 | Date | Critical | High | Medium | Low |
 |---|---|---|---|---|
-| 2026-12-30 | 15 | 331 | 1231 | 41330 |
+| 2026-12-31 | 15 | 331 | 1231 | 41330 |
 
 ## Report Archive
 
-- 📦 Full scan list (by category): [reports/full/](./reports/full/) — latest: [2026-12-30.md](./reports/full/2026-12-30.md), categories: [by-category.md](./reports/full/by-category.md)
-- 📅 Daily reports: [reports/daily/](./reports/daily/) — latest: [2026-12-30.md](./reports/daily/2026-12-30.md)
+- 📦 Full scan list (by category): [reports/full/](./reports/full/) — latest: [2026-12-31.md](./reports/full/2026-12-31.md), categories: [by-category.md](./reports/full/by-category.md)
+- 📅 Daily reports: [reports/daily/](./reports/daily/) — latest: [2026-12-31.md](./reports/daily/2026-12-31.md)
 - 🗓️ Weekly reports: [reports/weekly/](./reports/weekly/) — latest weekly (published Mondays): [2026-W52.md](./reports/weekly/2026-W52.md)
 
 ## About dsh.so

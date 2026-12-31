@@ -1,4 +1,4 @@
-# 全量扫描清单（按功能分类）— 2026-12-30
+# 全量扫描清单（按功能分类）— 2026-12-31
 
 > dsh.so 插件生态静态安全扫描 · 收录 46014 · 已扫描 42907
 
@@ -10153,7 +10153,7 @@
 | [@n9-public/dsh-n911-openai-oauth](https://www.dsh.so/artifact/n9-public-dsh-n911-openai-oauth/) | 0 | unknown | — |
 | [@taodbhip/taodb](https://www.dsh.so/artifact/taodb/) | 0 | unknown | — |
 
-## interface — 9846 个
+## interface — 9845 个
 
 | 插件 | 星级 | 风险 | 命中 |
 |---|---|---|---|
@@ -10482,7 +10482,6 @@
 | [dsh-any-background](https://www.dsh.so/artifact/dsh-any-background/) | 69 | 🟢 Low | 2 info |
 | [dsh-sidebar-qa](https://www.dsh.so/artifact/dsh-sidebar-qa/) | 68 | 🟢 Low | clean |
 | [dsh-meow-smooth](https://www.dsh.so/artifact/dsh-meow-smooth/) | 68 | 🟢 Low | 2 warning · 16 info |
-| [@beacon-ai-labs/dsh-explore](https://www.dsh.so/artifact/dsh-explore-beacon-ai-labs/) | 68 | 🟢 Low | clean |
 | [dsh-bottom-info-bar](https://www.dsh.so/artifact/dsh-bottom-info-bar/) | 67 | 🟢 Low | 3 info |
 | [@SAOS-3624/dsh-watch-together](https://www.dsh.so/artifact/dsh-watch-together/) | 67 | 🟢 Low | 2 info |
 | [dsh-timeline](https://www.dsh.so/artifact/dsh-timeline-2/) | 64 | 🟢 Low | clean |
@@ -88863,7 +88862,7 @@
 | [@Generatorss/dsh-deepseek-api-balance](https://www.dsh.so/artifact/generatorss-dsh-deepseek-api-balance/) | 0 | unknown | — |
 | [@mlfc666/dsh-opendesign-provider](https://www.dsh.so/artifact/mlfc666-dsh-opendesign-provider/) | 0 | unknown | — |
 
-## game — 931 个
+## game — 932 个
 
 | 插件 | 星级 | 风险 | 命中 |
 |---|---|---|---|
@@ -88911,6 +88910,7 @@
 | [@gychen-NJU/dsh-game-daily](https://www.dsh.so/artifact/dsh-game-daily/) | 81 | 🟢 Low | 12 warning · 16 info |
 | [unity-plugin](https://www.dsh.so/artifact/unity-plugin/) | 80 | 🟢 Low | 1 info |
 | [instant-games-open-mcp](https://www.dsh.so/artifact/instant-games-open-mcp/) | 79 | 🟢 Low | clean |
+| [@beacon-ai-labs/dsh-explore](https://www.dsh.so/artifact/dsh-explore-beacon-ai-labs/) | 79 | 🟢 Low | clean |
 | [dsh-godot-skill](https://www.dsh.so/artifact/dsh-godot-skill/) | 75 | 🟢 Low | 1 info |
 | [godot-bridge](https://www.dsh.so/artifact/godot-bridge/) | 68 | 🟢 Low | 1 info |
 | [th08](https://www.dsh.so/artifact/th08/) | 65 | 🟢 Low | clean |
